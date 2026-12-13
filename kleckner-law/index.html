@@ -44,8 +44,8 @@
 
   .facts{background:var(--pine);color:#e8efe9}
   .facts .wrap{display:flex;flex-wrap:wrap;gap:0}
-  .facts div{flex:1 1 200px;padding:24px 22px 24px 0}
-  .facts div + div{padding-left:22px;border-left:1px solid rgba(232,239,233,.2)}
+  .facts .wrap > div{flex:1 1 200px;padding:24px 22px 24px 0}
+  .facts .wrap > div + div{padding-left:22px;border-left:1px solid rgba(232,239,233,.2)}
   .facts small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
   .facts span{font-size:17px;font-weight:500}
   .facts a{text-decoration:none;color:#f0d29f}
@@ -101,7 +101,7 @@
     .hero{min-height:560px}
     .hero::after{background:rgba(14,32,27,.7)}
     .hero .alt{display:inline-block;margin:16px 0 0}
-    .facts div,.facts div + div{flex:1 1 50%;padding:18px 12px 18px 0;border-left:0}
+    .facts .wrap > div,.facts .wrap > div + div{flex:1 1 50%;padding:18px 12px 18px 0;border-left:0}
     section{padding:72px 0}
     #defense .grid,.split .grid,#about .grid,#contact .grid{grid-template-columns:1fr;gap:36px}
     .item{grid-template-columns:1fr}
