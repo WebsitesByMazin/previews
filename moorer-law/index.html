@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Law Offices of Larry C. Moorer · Mobile, Alabama</title>
+<meta name="description" content="Law Offices of Larry C. Moorer, downtown Mobile. Criminal defense, including federal cases in the Southern District of Alabama. Licensed since 1981.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --linen:#f8f4ee; --linen-2:#efe7db; --ink:#1f2421; --soft:#5f625c; --line:#dcd2c3;
+    --brick:#9b3d26; --brick-d:#7c2f1c; --oak:#28382f;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--linen);color:var(--ink);font:400 17px/1.7 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Spectral",Georgia,serif;font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+
+  header{position:relative;z-index:2}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px}
+  .mark{text-decoration:none;display:flex;align-items:center;gap:14px}
+  .mark .mono{width:44px;height:44px;border:1.5px solid var(--brick);display:grid;place-items:center;font-family:"Spectral",serif;font-weight:600;font-size:19px;color:var(--brick)}
+  .mark b{display:block;font-family:"Spectral",serif;font-weight:600;font-size:20px;line-height:1.1}
+  .mark small{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-top:3px}
+  nav a{margin-left:26px;text-decoration:none;font-size:15px;color:var(--soft)}
+  nav a:hover{color:var(--ink)}
+  nav .call{color:var(--brick);font-weight:700}
+
+  .hero{padding:24px 0 96px}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brick);margin:0 0 22px}
+  .hero h1{font-size:clamp(44px,5.4vw,70px)}
+  .hero h1 i{font-weight:500;color:var(--brick)}
+  .hero .lede{font-size:19px;color:var(--soft);max-width:500px;margin:26px 0 34px}
+  .btn{display:inline-block;background:var(--brick);color:#fff;text-decoration:none;padding:14px 24px;font-weight:700;font-size:15.5px}
+  .btn:hover{background:var(--brick-d)}
+  .hero .more{margin-left:20px;font-weight:500;text-decoration:none;border-bottom:1px solid var(--ink)}
+  .hero figure{margin:0;position:relative}
+  .hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+  .hero figure figcaption{position:absolute;right:-18px;bottom:28px;background:var(--oak);color:#eef0e8;padding:14px 18px;font-size:13.5px;letter-spacing:.04em}
+
+  .band{background:var(--oak);color:#e9ece4}
+  .band .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+  .band .cell{padding:30px 26px 30px 0}
+  .band .cell + .cell{padding-left:26px;border-left:1px solid rgba(233,236,228,.18)}
+  .band b{display:block;font-family:"Spectral",serif;font-size:36px;font-weight:500;color:#f1c9a9;line-height:1.1}
+  .band span{font-size:14.5px;opacity:.85}
+
+  section{padding:100px 0}
+  .label{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brick);margin:0 0 14px}
+  h2{font-size:clamp(34px,4vw,50px)}
+
+  #practice .head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:54px}
+  #practice .head p{margin:0;color:var(--soft)}
+  .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink)}
+  .area{padding:30px 30px 10px 0}
+  .area + .area{padding-left:30px;border-left:1px solid var(--line)}
+  .area .n{font-family:"Spectral",serif;font-style:italic;color:var(--brick);font-size:20px}
+  .area h3{font-size:25px;margin:8px 0 10px}
+  .area p{margin:0;color:var(--soft)}
+
+  #start{background:var(--linen-2)}
+  #start .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+  #start .intro p{color:var(--soft);max-width:400px}
+  .steps{list-style:none;margin:0;padding:0}
+  .steps li{display:grid;grid-template-columns:60px 1fr;gap:18px;padding:24px 0;border-bottom:1px solid var(--line)}
+  .steps li:first-child{padding-top:0}
+  .steps b{font-family:"Spectral",serif;font-size:40px;font-weight:500;color:var(--brick);line-height:1}
+  .steps h3{font-family:"Public Sans",sans-serif;font-weight:700;font-size:18px;margin-bottom:4px}
+  .steps p{margin:0;color:var(--soft)}
+
+  #about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:center}
+  #about img{width:100%;aspect-ratio:1/1;object-fit:cover}
+  #about p{max-width:580px;margin:0 0 18px}
+  .cv{margin-top:28px;border-top:2px solid var(--ink)}
+  .cv div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .cv small{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);padding-top:3px}
+
+  #reviews{background:var(--oak);color:#eef0e8}
+  #reviews .label{color:#f1c9a9}
+  #reviews .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:46px}
+  #reviews .top p{margin:0;opacity:.75}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+  .quotes figure{margin:0;border-top:1px solid rgba(238,240,232,.3);padding-top:22px}
+  .quotes blockquote{margin:0;font-family:"Spectral",serif;font-size:23px;line-height:1.4}
+  .quotes figcaption{margin-top:14px;font-size:14px;opacity:.7}
+
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+  #contact p{color:var(--soft);max-width:420px}
+  .info{border-top:2px solid var(--ink)}
+  .info div{display:grid;grid-template-columns:100px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .info small{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);padding-top:4px}
+  .info a{color:var(--brick);font-weight:700}
+
+  footer{padding:28px 0 44px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+
+  @media (max-width:860px){
+    nav a:not(.call){display:none}
+    .hero{padding:8px 0 64px}
+    .hero .wrap,#practice .head,#start .wrap,#about .wrap,#contact .wrap{grid-template-columns:1fr;gap:36px}
+    .hero figure figcaption{right:12px;bottom:12px}
+    .hero .more{display:inline-block;margin:16px 0 0}
+    .band .wrap{grid-template-columns:1fr}
+    .band .cell,.band .cell + .cell{padding:20px 0;border-left:0}
+    .band .cell + .cell{border-top:1px solid rgba(233,236,228,.18)}
+    section{padding:72px 0}
+    .areas{grid-template-columns:1fr}
+    .area,.area + .area{padding:26px 0 14px;border-left:0}
+    .area + .area{border-top:1px solid var(--line)}
+    .quotes{grid-template-columns:1fr}
+    .cv div,.info div{grid-template-columns:1fr;gap:4px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#"><span class="mono">LM</span><span><b>Larry C. Moorer</b><small>Attorney at Law · Mobile</small></span></a>
+    <nav>
+      <a href="#practice">Practice</a>
+      <a href="#start">Getting started</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="call" href="tel:+12514320002">251-432-0002</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Criminal defense · Downtown Mobile</p>
+      <h1>Experienced defense, <i>right here</i> in downtown Mobile.</h1>
+      <p class="lede">Criminal defense from an office on North Jackson Street, including federal cases in the Southern District of Alabama. Practicing law in Alabama since 1981.</p>
+      <a class="btn" href="tel:+12514320002">Call 251-432-0002</a>
+      <a class="more" href="#practice">See how he can help</a>
+    </div>
+    <figure>
+      <img src="https://images.unsplash.com/photo-1700919281772-695dd489c2bd?w=1000&q=70&auto=format&fit=crop"
+           srcset="https://images.unsplash.com/photo-1700919281772-695dd489c2bd?w=600&q=65&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1700919281772-695dd489c2bd?w=1000&q=70&auto=format&fit=crop 1000w"
+           sizes="(max-width:860px) 100vw, 42vw" alt="Street lamps and autumn trees along Dauphin Street in downtown Mobile">
+      <figcaption>Dauphin Street, downtown Mobile</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="band">
+  <div class="wrap">
+    <div class="cell"><b>1981</b><span>Licensed to practice in Alabama</span></div>
+    <div class="cell"><b>Federal panel</b><span>Appointed counsel, U.S. District Court, S.D. Alabama</span></div>
+    <div class="cell"><b>4.7 stars</b><span>From 7 reviews on Google</span></div>
+  </div>
+</div>
+
+<section id="practice">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="label">Practice</p>
+        <h2>Criminal defense, handled with care</h2>
+      </div>
+      <p>When you or someone in your family is facing a charge, you need a lawyer who explains the process plainly and works the case from the start.</p>
+    </div>
+    <div class="areas">
+      <div class="area"><span class="n">i.</span><h3>Federal criminal cases</h3><p>He is on the federal court's panel of attorneys appointed to defend criminal cases in the Southern District of Alabama.</p></div>
+      <div class="area"><span class="n">ii.</span><h3>Reviewing the evidence</h3><p>A close look at the charge, the evidence and how it was gathered, so you know where your case really stands.</p></div>
+      <div class="area"><span class="n">iii.</span><h3>Negotiation and trial</h3><p>Pursuing the best realistic outcome, whether that means working out an agreement or taking the case to court.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div class="intro">
+      <p class="label">Getting started</p>
+      <h2>What happens after you call</h2>
+      <p style="margin-top:20px">The office is on North Jackson Street, a short walk from the heart of downtown.</p>
+    </div>
+    <ol class="steps">
+      <li><b>1</b><div><h3>Call the office</h3><p>Share what happened, what you are charged with, and any court dates you already have.</p></div></li>
+      <li><b>2</b><div><h3>Talk through the case</h3><p>Sit down at the office to go over the details and your options.</p></div></li>
+      <li><b>3</b><div><h3>Move forward together</h3><p>He handles the case and keeps you informed at every step.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=900&q=65&auto=format&fit=crop"
+         srcset="https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=600&q=60&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=900&q=65&auto=format&fit=crop 900w"
+         sizes="(max-width:860px) 100vw, 38vw" alt="Rows of law books on library shelves" loading="lazy">
+    <div>
+      <p class="label">About</p>
+      <h2>Larry C. Moorer</h2>
+      <p style="margin-top:24px">Larry Moorer has been licensed to practice law in Alabama since 1981. He earned his law degree at American University's Washington College of Law, and his office has been on North Jackson Street in downtown Mobile.</p>
+      <p>He serves on the federal court's panel of appointed criminal defense attorneys in the Southern District of Alabama. Clients describe him as professional, knowledgeable and helpful, and the office as a friendly one.</p>
+      <div class="cv">
+        <div><small>Law school</small><span>J.D., American University, Washington College of Law</span></div>
+        <div><small>Licensed</small><span>Alabama State Bar, 1981</span></div>
+        <div><small>Panel</small><span>CJA panel attorney, U.S. District Court, S.D. Alabama</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <p class="label">Client reviews</p>
+        <h2>What people say</h2>
+      </div>
+      <p>4.7 stars from 7 reviews on Google</p>
+    </div>
+    <div class="quotes">
+      <figure><blockquote>“The best lawyer in mobile Alabama period”</blockquote><figcaption>James Lee</figcaption></figure>
+      <figure><blockquote>“Very professional and knowledgeable Attorney. (Very helpful)”</blockquote><figcaption>Perry Callier</figcaption></figure>
+      <figure><blockquote>“Awesome service! Very detailed, oriented and helpful!”</blockquote><figcaption>Lindsey Patterson</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="label">Contact</p>
+      <h2>Talk to a lawyer about your case</h2>
+      <p>Call the office, or send an email with a short description of what is going on and the best number to reach you.</p>
+      <a class="btn" href="tel:+12514320002" style="margin-top:10px">Call 251-432-0002</a>
+    </div>
+    <dl class="info">
+      <div><dt><small>Phone</small></dt><dd style="margin:0"><a href="tel:+12514320002">251-432-0002</a></dd></div>
+      <div><dt><small>Email</small></dt><dd style="margin:0"><a href="mailto:lcmoorer@att.net">lcmoorer@att.net</a></dd></div>
+      <div><dt><small>Office</small></dt><dd style="margin:0">107 North Jackson Street<br>Mobile, Alabama 36602</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Design preview, not the official website of the Law Offices of Larry C. Moorer. This page is not legal advice.</div>
+</footer>
+
+</body>
+</html>
