@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Law Office of Brady T. Wyatt III · Dallas Criminal Defense</title>
+<meta name="description" content="Law Office of Brady T. Wyatt III, Oak Lawn, Dallas. Criminal defense in state and federal court.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#12161c;--ink-2:#1b2129;--bone:#efe9df;--bone-2:#e4dccd;--muted:#8b8f95;--brass:#b08d57;--brass-2:#c9a56c;--line:rgba(239,233,223,.14);--dline:#d3c9b8;--text:#2b2a27;--soft:#646058}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bone);color:var(--text);font:400 16px/1.7 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;letter-spacing:-.005em}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+  .hero{position:relative;background:var(--ink);color:var(--bone);overflow:hidden}
+  .hero .photo{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1580536793208-117fdb20ffc1?w=2000&q=70&auto=format&fit=crop") center 60%/cover no-repeat;opacity:.42}
+  .hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,22,28,.96) 0%,rgba(18,22,28,.78) 45%,rgba(18,22,28,.25) 100%)}
+  .hero .inner{position:relative}
+  nav.top{display:flex;justify-content:space-between;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+  .mark{text-decoration:none;line-height:1.15}
+  .mark b{display:block;font-family:"Cormorant Garamond",serif;font-size:23px;font-weight:600}
+  .mark span{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-2)}
+  nav.top .links a{margin-left:26px;text-decoration:none;font-size:14px;color:rgba(239,233,223,.75)}
+  nav.top .links a:hover{color:#fff}
+  nav.top .links a.tel{color:var(--brass-2);font-weight:600}
+  .hero .copy{padding:110px 0 120px;max-width:640px}
+  .kicker{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-2);margin:0 0 24px;font-weight:500}
+  .hero h1{font-size:clamp(44px,6.2vw,82px);font-weight:500}
+  .hero h1 em{font-style:italic;color:var(--brass-2)}
+  .hero p.lede{font-size:18px;color:rgba(239,233,223,.82);margin:26px 0 38px;max-width:520px}
+  .btn{display:inline-block;background:var(--brass);color:#14110b;text-decoration:none;font-weight:600;padding:15px 26px;font-size:15px;border:1px solid var(--brass)}
+  .btn:hover{background:var(--brass-2)}
+  .btn.ghost{background:transparent;color:var(--bone);border-color:rgba(239,233,223,.4);margin-left:12px}
+  .btn.ghost:hover{border-color:var(--bone)}
+
+  .strip{background:var(--ink-2);color:var(--bone)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+  .strip div.c{padding:28px 28px 28px 0}
+  .strip div.c+div.c{padding-left:28px;border-left:1px solid var(--line)}
+  .strip b{display:block;font-family:"Cormorant Garamond",serif;font-size:27px;font-weight:600;color:var(--brass-2)}
+  .strip span{font-size:13.5px;color:rgba(239,233,223,.7)}
+
+  section{padding:104px 0}
+  .label{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8a6a3a;font-weight:600;margin:0 0 14px}
+  h2{font-size:clamp(34px,4.2vw,52px)}
+
+  #practice .grid{display:grid;grid-template-columns:5fr 7fr;gap:80px}
+  #practice .intro p{color:var(--soft);margin:22px 0 0}
+  .list{border-top:1px solid var(--dline)}
+  .item{display:grid;grid-template-columns:220px 1fr;gap:28px;padding:28px 0;border-bottom:1px solid var(--dline)}
+  .item h3{font-size:26px}
+  .item p{margin:0;color:var(--soft)}
+
+  #process{background:var(--bone-2)}
+  #process .head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:54px}
+  #process .head p{max-width:420px;color:var(--soft);margin:0}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .step{background:var(--bone);padding:34px 30px 36px;border-top:3px solid var(--ink)}
+  .step .n{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:20px;color:#8a6a3a}
+  .step h3{font-size:25px;margin:8px 0 10px}
+  .step p{margin:0;color:var(--soft);font-size:15.5px}
+
+  #about .grid{display:grid;grid-template-columns:6fr 5fr;gap:80px;align-items:start}
+  #about p{color:var(--soft);margin:0 0 18px}
+  #about .facts{margin:0;border-top:1px solid var(--dline)}
+  #about .facts div{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:15px 0;border-bottom:1px solid var(--dline);font-size:15.5px}
+  #about dt{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+  #about dd{margin:0}
+  figure.side{margin:0}
+  figure.side img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(.35) contrast(1.05)}
+
+  #reviews{background:var(--ink);color:var(--bone)}
+  #reviews .label{color:var(--brass-2)}
+  #reviews .rv{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;margin-top:46px}
+  #reviews blockquote{margin:0}
+  #reviews .main q{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(25px,2.6vw,33px);line-height:1.3;quotes:"\201C" "\201D"}
+  #reviews cite{display:block;margin-top:18px;font-style:normal;font-size:13.5px;color:rgba(239,233,223,.6)}
+  #reviews .small blockquote{padding:22px 0;border-top:1px solid var(--line)}
+  #reviews .small blockquote:first-child{padding-top:0;border-top:0}
+  #reviews .small q{font-size:17px;color:rgba(239,233,223,.88)}
+  #reviews .src{margin-top:46px;font-size:13.5px;color:rgba(239,233,223,.55)}
+
+  #contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+  #contact p{color:var(--soft)}
+  .card{background:#fff;border:1px solid var(--dline);padding:10px 34px}
+  .card div{display:grid;grid-template-columns:90px 1fr;padding:20px 0;border-bottom:1px solid var(--dline)}
+  .card div:last-child{border-bottom:0}
+  .card dt{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+  .card dd{margin:0;font-size:17px}
+  .card a{text-decoration:none;border-bottom:1px solid var(--dline)}
+  .ctaline{margin-top:10px}
+  .ctaline .btn{background:var(--ink);border-color:var(--ink);color:var(--bone)}
+
+  footer{background:var(--ink);color:rgba(239,233,223,.55);font-size:13px;padding:26px 0}
+
+  @media (max-width:900px){
+    nav.top .links a:not(.tel){display:none}
+    .hero .copy{padding:72px 0 84px}
+    .hero .shade{background:rgba(18,22,28,.82)}
+    .strip .wrap{grid-template-columns:1fr}
+    .strip div.c,.strip div.c+div.c{padding:18px 0;border-left:0;border-top:1px solid var(--line)}
+    .strip div.c:first-child{border-top:0}
+    section{padding:72px 0}
+    #practice .grid,#about .grid,#contact .grid,#reviews .rv{grid-template-columns:1fr;gap:40px}
+    .item{grid-template-columns:1fr;gap:6px}
+    .steps{grid-template-columns:1fr}
+    .btn.ghost{margin:12px 0 0}
+    .card{padding:6px 22px}
+    .card div{grid-template-columns:1fr;gap:2px}
+    figure.side img{aspect-ratio:16/10}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="wrap inner">
+    <nav class="top">
+      <a class="mark" href="#"><b>Brady T. Wyatt III</b><span>Attorney at Law · Dallas</span></a>
+      <div class="links"><a href="#practice">Practice</a><a href="#about">About</a><a href="#reviews">Reviews</a><a class="tel" href="tel:+12145599115">214-559-9115</a></div>
+    </nav>
+    <div class="copy">
+      <p class="kicker">Criminal defense · Oak Lawn, Dallas</p>
+      <h1>Straight answers when you are <em>facing a charge.</em></h1>
+      <p class="lede">Brady Wyatt has defended people accused of crimes in Dallas since 1998, in state court and in federal court. Call, tell him what happened, and get an honest read on where your case stands.</p>
+      <a class="btn" href="tel:+12145599115">Call 214-559-9115</a><a class="btn ghost" href="#process">How it works</a>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="c"><b>Since 1998</b><span>Practicing criminal law in Texas</span></div>
+    <div class="c"><b>State &amp; federal</b><span>On the federal court-appointed panel, Northern District of Texas</span></div>
+    <div class="c"><b>SMU Law</b><span>Juris Doctor, Southern Methodist University</span></div>
+  </div>
+</div>
+
+<section id="practice">
+  <div class="wrap grid">
+    <div class="intro">
+      <p class="label">What he handles</p>
+      <h2>Criminal defense, and only criminal defense</h2>
+      <p>Every case on his desk is a criminal case. That focus means he knows the Dallas courthouses, the prosecutors and the judges, and what tends to move a case toward a dismissal or a better outcome.</p>
+    </div>
+    <div class="list">
+      <div class="item"><h3>Felony charges</h3><p>Serious state charges where the stakes are years, not months. He looks first at how the evidence was gathered and whether it holds up.</p></div>
+      <div class="item"><h3>Misdemeanors</h3><p>Charges that seem small but follow you on background checks. The goal is to keep them off your record wherever the law allows.</p></div>
+      <div class="item"><h3>Federal cases</h3><p>He serves on the court-appointed defense panel for the federal court in Dallas and represents clients charged in federal court.</p></div>
+      <div class="item"><h3>Taking over a case</h3><p>If you already have a lawyer and the case has stalled, you can ask for a second look before your next court date.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="label">Getting started</p><h2>Three steps to a plan</h2></div>
+      <p>Most people call after an arrest or after getting a court notice. Either way, the earlier he sees the case, the more options there are.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">One</span><h3>Call the office</h3><p>Give a short account of what happened, the charge, and any court date you have been given.</p></div>
+      <div class="step"><span class="n">Two</span><h3>Go over the case</h3><p>He reviews the paperwork and the evidence with you and tells you plainly what the realistic outcomes are.</p></div>
+      <div class="step"><span class="n">Three</span><h3>Work the case to the end</h3><p>From the first setting to dismissal, plea or trial, you will know what is happening and what comes next.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap grid">
+    <div>
+      <p class="label">About</p>
+      <h2>Brady Thomas Wyatt III</h2>
+      <p style="margin-top:24px">Brady Wyatt earned his law degree at SMU and has practiced criminal defense in Dallas ever since. His office is on Oak Lawn Avenue, a short drive from the Frank Crowley courthouse and the federal courthouse downtown.</p>
+      <p>Clients describe him as direct and honest about their options, and willing to fight for the best outcome rather than the quickest one.</p>
+      <dl class="facts">
+        <div><dt>Law school</dt><dd>J.D., Southern Methodist University, 1998</dd></div>
+        <div><dt>Licensed</dt><dd>State Bar of Texas, 1998</dd></div>
+        <div><dt>Federal panel</dt><dd>Criminal Justice Act panel, U.S. District Court, Northern District of Texas (Dallas)</dd></div>
+        <div><dt>Recognition</dt><dd>Super Lawyers, 2011 to 2014; D Magazine Best Lawyers in Dallas, 2011 and 2012; The Best Lawyers in America</dd></div>
+      </dl>
+    </div>
+    <figure class="side"><img src="https://images.unsplash.com/photo-1636652968964-22026624a69a?w=1100&q=65&auto=format&fit=crop" alt="Stone columns and steps of a courthouse" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="label">What clients say</p>
+    <h2>From people he has represented</h2>
+    <div class="rv">
+      <blockquote class="main">
+        <q>Best lawyer in Dallas and all surrounding areas by far! I hired Brady to handle two cases of mine and not only did he get the best possible outcome on BOTH but he is very straight forward and will not ever lead you in the wrong direction!</q>
+        <cite>Lindsay Fulmer, Google review</cite>
+      </blockquote>
+      <div class="small">
+        <blockquote><q>Brady Wyatt is simply the best in DFW!</q><cite>RD, Avvo review, 2026</cite></blockquote>
+        <blockquote><q>Sharp, trustworthy, highly recommended</q><cite>Leslie Caron, Avvo review, 2025</cite></blockquote>
+        <blockquote><q>One of the best lawyers I had the privilege of working with</q><cite>Jay Hardin, Google review</cite></blockquote>
+      </div>
+    </div>
+    <p class="src">Reviews are quoted from his public Google and Avvo listings.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap grid">
+    <div>
+      <p class="label">Contact</p>
+      <h2>Talk to Brady about your case</h2>
+      <p>Call the office, or email a short description of the charge, the county, and the best number to reach you.</p>
+      <div class="ctaline"><a class="btn" href="tel:+12145599115">Call 214-559-9115</a></div>
+    </div>
+    <dl class="card">
+      <div><dt>Phone</dt><dd><a href="tel:+12145599115">214-559-9115</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:attywyatt@hotmail.com">attywyatt@hotmail.com</a></dd></div>
+      <div><dt>Office</dt><dd>3300 Oak Lawn Avenue, Suite 600<br>Dallas, Texas 75219</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of the Law Office of Brady T. Wyatt III. This page is not legal advice.</div></footer>
+
+</body>
+</html>

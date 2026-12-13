@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>James D. Gilbert, Attorney at Law · Dublin, Ohio</title>
+<meta name="description" content="James D. Gilbert, criminal defense attorney in Dublin, Ohio, practicing since 1981.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+  :root{--stone:#f1efea;--stone-2:#e6e3db;--white:#fbfaf7;--olive:#4f5a37;--olive-2:#5f6b43;--bark:#2f2c27;--soft:#67635b;--rule:#d4cfc4;--wheat:#c7a96b}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--stone);color:var(--bark);font:400 17px/1.72 "Nunito Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Lora",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  .narrow{max-width:760px}
+
+  header{padding:26px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center}
+  .nm{text-decoration:none}
+  .nm b{font-family:"Lora",serif;font-size:22px;font-weight:600}
+  .nm span{display:block;font-size:13px;color:var(--soft)}
+  header nav a{margin-left:22px;font-size:15px;text-decoration:none;color:var(--soft)}
+  header nav a.ph{color:var(--olive);font-weight:700}
+
+  .hero{padding:70px 0 60px;text-align:center}
+  .tag{display:inline-block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--olive);font-weight:700;border-bottom:2px solid var(--wheat);padding-bottom:6px;margin-bottom:26px}
+  .hero h1{font-size:clamp(38px,5vw,60px);max-width:820px;margin:0 auto}
+  .hero h1 em{font-style:italic;color:var(--olive)}
+  .hero p{max-width:620px;margin:24px auto 34px;color:var(--soft);font-size:18.5px}
+  .btn{display:inline-block;background:var(--olive);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px;font-size:16px}
+  .btn:hover{background:var(--olive-2)}
+  .btn.alt{background:transparent;color:var(--olive);box-shadow:inset 0 0 0 2px var(--olive);margin-left:10px}
+
+  .band{height:420px;background:#6b6a55 url("https://images.unsplash.com/photo-1742743004401-95e638ae6ed7?w=2000&q=70&auto=format&fit=crop") center 55%/cover no-repeat}
+
+  .facts{background:var(--olive);color:#f2f0e6}
+  .facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+  .facts div.c{padding:30px 16px}
+  .facts div.c+div.c{border-left:1px solid rgba(255,255,255,.2)}
+  .facts b{display:block;font-family:"Lora",serif;font-size:26px;color:#fff}
+  .facts span{font-size:14.5px;color:#dcdccb}
+
+  section{padding:96px 0}
+  .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--olive);font-weight:700;margin:0 0 12px}
+  h2{font-size:clamp(30px,3.6vw,42px)}
+  .sub{color:var(--soft);margin:14px 0 0}
+
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:44px}
+  .card{background:var(--white);border:1px solid var(--rule);border-radius:10px;padding:30px 30px 28px}
+  .card h3{font-size:22px;margin-bottom:8px}
+  .card p{margin:0;color:var(--soft);font-size:16px}
+
+  #start{background:var(--stone-2)}
+  .steps{margin:40px 0 0;padding:0;list-style:none}
+  .steps li{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:24px 0;border-top:1px solid var(--rule)}
+  .steps li:last-child{border-bottom:1px solid var(--rule)}
+  .steps .n{width:48px;height:48px;border-radius:50%;background:var(--white);border:2px solid var(--olive);display:grid;place-items:center;font-family:"Lora",serif;font-size:20px;color:var(--olive)}
+  .steps h3{font-size:21px;margin:4px 0 4px}
+  .steps p{margin:0;color:var(--soft)}
+
+  #about .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+  #about img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;width:100%}
+  #about p{margin:0 0 18px}
+  .cv{margin:26px 0 0;padding:0;list-style:none;font-size:16px}
+  .cv li{padding:11px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:120px 1fr;gap:14px}
+  .cv li span{font-weight:700;color:var(--olive);font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;padding-top:2px}
+
+  #reviews{background:var(--white);text-align:center}
+  .q{max-width:760px;margin:40px auto 0}
+  .q p{font-family:"Lora",serif;font-style:italic;font-weight:500;font-size:clamp(23px,2.6vw,30px);line-height:1.45;margin:0}
+  .q cite{display:block;margin-top:16px;font-style:normal;font-size:14.5px;color:var(--soft)}
+  .more{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:54px;text-align:left}
+  .more blockquote{margin:0;background:var(--stone);border-radius:10px;padding:26px 28px}
+  .more p{margin:0}
+  .more cite{display:block;margin-top:12px;font-style:normal;font-size:14px;color:var(--soft)}
+  .srcnote{margin-top:30px;font-size:14px;color:var(--soft)}
+
+  #contact .box{background:var(--olive);color:#fff;border-radius:14px;padding:56px;display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+  #contact .eyebrow{color:var(--wheat)}
+  #contact p{color:#e7e8d9}
+  #contact dl{margin:0;background:var(--white);color:var(--bark);border-radius:10px;padding:8px 28px}
+  #contact dl div{padding:16px 0;border-bottom:1px solid var(--rule)}
+  #contact dl div:last-child{border:0}
+  #contact dt{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);font-weight:700}
+  #contact dd{margin:2px 0 0;font-size:18px}
+  #contact dd a{color:var(--olive);font-weight:700;text-decoration:none}
+  #contact .btn{background:#fff;color:var(--olive)}
+
+  footer{padding:30px 0;font-size:13.5px;color:var(--soft);text-align:center}
+
+  @media (max-width:860px){
+    header nav a:not(.ph){display:none}
+    .hero{padding:40px 0 44px}
+    .band{height:240px}
+    .facts .wrap{grid-template-columns:1fr}
+    .facts div.c+div.c{border-left:0;border-top:1px solid rgba(255,255,255,.2)}
+    .facts div.c{padding:20px 10px}
+    section{padding:66px 0}
+    .cards,.more,#about .grid,#contact .box{grid-template-columns:1fr}
+    #about img{aspect-ratio:16/10}
+    #contact .box{padding:34px 24px;gap:30px}
+    .btn.alt{margin:12px 0 0}
+    .cv li{grid-template-columns:1fr;gap:2px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="nm" href="#"><b>James D. Gilbert</b><span>Attorney at Law · Dublin, Ohio</span></a>
+    <nav><a href="#practice">Practice</a><a href="#about">About</a><a href="#reviews">Reviews</a><a class="ph" href="tel:+16147665423">614-766-5423</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">Criminal defense since 1981</span>
+    <h1>Experienced, honest defense from a lawyer <em>clients come back to.</em></h1>
+    <p>Jim Gilbert has represented people charged with crimes in central Ohio for more than four decades, in the state courts and in federal court in Columbus.</p>
+    <a class="btn" href="tel:+16147665423">Call 614-766-5423</a><a class="btn alt" href="#start">How to get started</a>
+  </div>
+</section>
+
+<div class="band" role="img" aria-label="A tree-lined road in autumn"></div>
+
+<div class="facts">
+  <div class="wrap">
+    <div class="c"><b>1981</b><span>Admitted to practice in Ohio</span></div>
+    <div class="c"><b>Capital University</b><span>Law School, Columbus</span></div>
+    <div class="c"><b>Federal panel</b><span>Southern District of Ohio, Columbus</span></div>
+  </div>
+</div>
+
+<section id="practice">
+  <div class="wrap">
+    <p class="eyebrow">Practice</p>
+    <h2>A practice devoted to criminal defense</h2>
+    <p class="sub" style="max-width:620px">Criminal defense is the whole of his practice. He handles cases in the state courts around Columbus and Dublin and in federal court.</p>
+    <div class="cards">
+      <div class="card"><h3>Felony charges</h3><p>Serious state charges, where careful review of the evidence and the procedure can change the outcome.</p></div>
+      <div class="card"><h3>Misdemeanors</h3><p>Lesser charges that still carry jail time, fines, and a lasting record if they are not handled well.</p></div>
+      <div class="card"><h3>Federal cases</h3><p>He serves on the court-appointed defense panel for the U.S. District Court in Columbus.</p></div>
+      <div class="card"><h3>Ongoing counsel</h3><p>Some clients have relied on him for decades. He is someone to call when a legal problem comes up.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap narrow">
+    <p class="eyebrow">Getting started</p>
+    <h2>How to start</h2>
+    <ul class="steps">
+      <li><span class="n">1</span><div><h3>Call the Dublin office</h3><p>Let him know what you have been charged with, which court, and when you are due there next.</p></div></li>
+      <li><span class="n">2</span><div><h3>Sit down and go over it</h3><p>He reviews the charge and the paperwork with you and explains what to expect.</p></div></li>
+      <li><span class="n">3</span><div><h3>Let him take it from there</h3><p>He handles the case through to its end and keeps you informed along the way.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap grid">
+    <img src="https://images.unsplash.com/photo-1761419772686-6d23f48ee973?w=1100&q=65&auto=format&fit=crop" alt="Large oak trees in a park" loading="lazy">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>James D. Gilbert</h2>
+      <p style="margin-top:20px">Jim Gilbert earned his law degree at Capital University Law School in Columbus and was admitted to the Ohio bar in 1981. He has practiced criminal defense ever since, and today works from an office on Frantz Road in Dublin.</p>
+      <p>Clients and colleagues describe him the same way: knowledgeable, honest, and easy to work with. Some clients have trusted him with their legal matters for more than twenty-five years.</p>
+      <ul class="cv">
+        <li><span>Law school</span>Capital University Law School</li>
+        <li><span>Admitted</span>Ohio, 1981</li>
+        <li><span>Federal</span>Criminal Justice Act panel, Southern District of Ohio</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <h2>What clients say</h2>
+    <blockquote class="q"><p>&ldquo;This guy is the best. Knowledgeable, honest and integrity. Well respected by his peers. Been using Jim for 26 years now.&rdquo;</p><cite>John Hooghe, Google review</cite></blockquote>
+    <div class="more">
+      <blockquote><p>&ldquo;Jim is extremely easy to work with and made everything move smoothly in my case.&rdquo;</p><cite>Client review on Avvo</cite></blockquote>
+      <blockquote><p>&ldquo;Jim/Doc is well known and well respected throughout the legal and general community.&rdquo;</p><cite>Client review on Avvo</cite></blockquote>
+    </div>
+    <p class="srcnote">Quoted from his public Google and Avvo listings.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Talk to Jim about your case</h2>
+        <p style="margin:14px 0 26px">Call the office, or email with the charge, the court, and a good number to reach you.</p>
+        <a class="btn" href="tel:+16147665423">Call 614-766-5423</a>
+      </div>
+      <dl>
+        <div><dt>Phone</dt><dd><a href="tel:+16147665423">614-766-5423</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:gilbertjamesd@gmail.com">gilbertjamesd@gmail.com</a></dd></div>
+        <div><dt>Office</dt><dd>6065 Frantz Road, Suite 105<br>Dublin, Ohio 43017</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of James D. Gilbert, Attorney at Law. This page is not legal advice.</div></footer>
+
+</body>
+</html>
