@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Glenn Adams, P.C. | Attorney at Law, McKinney</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f6f1e7;--ink:#231d18;--oxblood:#6e2420;--muted:#6b6058;--rule:#d9cfbf;--card:#fffdf8;--sky:#1f5f93}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Work Sans",system-ui,sans-serif;font-size:17px;line-height:1.6}
+  img{display:block;max-width:100%}
+  a{color:var(--oxblood)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  header.top{position:absolute;top:0;left:0;right:0;z-index:3}
+  header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+  .mark{font-family:"Libre Caslon Text",serif;font-size:21px;text-decoration:none;color:#fff}
+  .mark span{opacity:.8;font-style:italic;font-size:16px}
+  nav a{margin-left:24px;text-decoration:none;color:#fff;font-size:15px;opacity:.92}
+  nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+  .hero{position:relative;min-height:640px;background:var(--sky);color:#fff;overflow:hidden}
+  .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:75% 40%}
+  .hero .inner{position:relative;z-index:2;padding-top:170px;padding-bottom:150px;max-width:620px}
+  .hero .kicker{font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 16px;opacity:.92}
+  .hero h1{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:clamp(38px,5.6vw,66px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em;text-shadow:0 1px 18px rgba(10,30,50,.35)}
+  .hero p.lede{font-size:19px;max-width:30em;margin:0;text-shadow:0 1px 12px rgba(10,30,50,.4)}
+  .callbar{position:relative;z-index:4;margin-top:-72px}
+  .callbar .card{background:var(--card);border-top:4px solid var(--oxblood);box-shadow:0 18px 40px rgba(35,29,24,.12);display:grid;grid-template-columns:1.1fr 1fr 1fr}
+  .callbar .card>div{padding:24px 28px;border-right:1px solid var(--rule)}
+  .callbar .card>div:last-child{border-right:0}
+  .callbar small{display:block;text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:var(--muted);margin-bottom:4px}
+  .callbar .phone{font-family:"Libre Caslon Text",serif;font-size:30px;color:var(--ink);text-decoration:none}
+  .callbar p{margin:0;font-size:15.5px}
+  .callbar .es{font-family:"Libre Caslon Text",serif;font-style:italic;font-size:19px}
+  section{padding:88px 0}
+  .label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--oxblood);font-weight:600;margin:0 0 10px}
+  h2{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:clamp(28px,3.4vw,38px);margin:0 0 26px;line-height:1.18}
+  .practice-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+  .practice-photo{position:sticky;top:30px}
+  .practice-photo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+  .practice-photo p{font-size:15px;color:var(--muted);margin:12px 0 0;font-style:italic;font-family:"Libre Caslon Text",serif}
+  .practice{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+  .practice div{padding:18px 0;border-bottom:1px solid var(--rule)}
+  .practice h3{font-family:"Libre Caslon Text",serif;font-size:21px;font-weight:700;margin:0 0 4px}
+  .practice p{margin:0;color:#4a4038;font-size:15.5px}
+  .band{position:relative;color:#fff;background:#2b2420;overflow:hidden}
+  .band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;opacity:.42}
+  .band .inner{position:relative;padding:96px 28px}
+  .band .label{color:#f0d9c8}
+  .band h2{color:#fff;max-width:18em}
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+  .steps div{counter-increment:s;background:rgba(246,241,231,.96);color:var(--ink);padding:26px 26px 28px}
+  .steps div::before{content:counter(s);font-family:"Libre Caslon Text",serif;font-size:44px;color:var(--oxblood);display:block;line-height:1;margin-bottom:10px}
+  .steps h3{margin:0 0 6px;font-size:18px;font-weight:600}
+  .steps p{margin:0;color:#4a4038;font-size:15.5px}
+  .about{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:start}
+  .about p{margin:0 0 16px;font-size:18px}
+  .facts{list-style:none;margin:0;padding:28px 30px;background:var(--card);border:1px solid var(--rule);font-size:15.5px}
+  .facts li{padding:12px 0;border-bottom:1px solid var(--rule)}
+  .facts li:last-child{border-bottom:0}
+  .facts b{display:block;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .reviews-sec{background:var(--oxblood);color:#fbefe6}
+  .reviews-sec .label{color:#e9c3b0}
+  .reviews-sec h2{color:#fff}
+  .rating{font-size:15px;margin:-14px 0 30px;opacity:.85}
+  .reviews{display:grid;grid-template-columns:1fr 1fr;gap:26px 40px}
+  blockquote{margin:0;border-top:1px solid rgba(255,255,255,.3);padding:22px 0 0;font-family:"Libre Caslon Text",serif;font-size:20px;line-height:1.5}
+  blockquote cite{display:block;margin-top:10px;font-family:"Work Sans",sans-serif;font-style:normal;font-size:13px;opacity:.8}
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .contact dl{margin:0;background:var(--card);border:1px solid var(--rule);padding:8px 30px 28px}
+  .contact dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:20px}
+  .contact dd{margin:2px 0 0;font-size:19px;font-family:"Libre Caslon Text",serif;overflow-wrap:anywhere}
+  .contact dd a{color:var(--ink)}
+  .btn{display:inline-block;background:var(--oxblood);color:#fff;text-decoration:none;padding:14px 22px;font-weight:500;margin-top:8px}
+  .btn:hover{background:#561b18}
+  footer{padding:30px 0 40px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  @media (max-width:860px){
+    nav{display:none}
+    .hero{min-height:560px}
+    .hero img.bg{object-position:80% 30%}
+    .hero .inner{padding-top:120px;padding-bottom:120px}
+    .callbar .card{grid-template-columns:1fr}
+    .callbar .card>div{border-right:0;border-bottom:1px solid var(--rule)}
+    .practice-wrap,.about,.contact,.reviews{grid-template-columns:1fr;gap:32px}
+    .practice-photo{position:static}
+    .practice-photo img{aspect-ratio:16/10}
+    .practice{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr;gap:16px}
+    section{padding:60px 0}
+    .band .inner{padding:64px 22px}
+    .wrap{padding:0 22px}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#">Glenn Adams, P.C. <span>Attorney at Law</span></a>
+    <nav><a href="#practice">Practice</a><a href="#start">Getting started</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <img class="bg" src="https://images.unsplash.com/photo-1790966680666-2cfbdeacc9c6?w=2000&q=70&auto=format&fit=crop"
+       srcset="https://images.unsplash.com/photo-1790966680666-2cfbdeacc9c6?w=1000&q=65&auto=format&fit=crop 1000w, https://images.unsplash.com/photo-1790966680666-2cfbdeacc9c6?w=2000&q=70&auto=format&fit=crop 2000w"
+       sizes="100vw" alt="Texas and American flags above a white clock tower against a blue sky">
+  <div class="wrap">
+    <div class="inner">
+      <p class="kicker">McKinney, Texas &middot; Practicing since 1993</p>
+      <h1>A Collin County lawyer for the <em>hard days</em>, and the ordinary ones too.</h1>
+      <p class="lede">Criminal defense, family law, juvenile matters, real estate and estate planning, handled personally by Glenn Adams from his office on Central Expressway.</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap callbar">
+  <div class="card">
+    <div><small>Call the office</small><a class="phone" href="tel:+19725164886">972-516-4886</a></div>
+    <div><small>Office</small><p>321 N. Central Expressway, Suite 365<br>McKinney, TX 75070</p></div>
+    <div><small>Languages</small><p class="es">Se habla español.</p></div>
+  </div>
+</div>
+
+<section id="practice">
+  <div class="wrap practice-wrap">
+    <div class="practice-photo">
+      <img src="https://images.unsplash.com/photo-1479142506502-19b3a3b7ff33?w=900&q=65&auto=format&fit=crop" alt="Leather-bound books behind the glass of a wooden bookcase" loading="lazy">
+      <p>One office and one lawyer, for a wide range of everyday legal problems.</p>
+    </div>
+    <div>
+      <p class="label">What we handle</p>
+      <h2>Practice areas</h2>
+      <div class="practice">
+        <div><h3>Criminal defense</h3><p>Misdemeanor and felony charges in Collin County and the surrounding courts.</p></div>
+        <div><h3>DWI</h3><p>Arrests, license issues and what happens at the first court setting.</p></div>
+        <div><h3>Family law</h3><p>Divorce, custody and the protective-order matters that often come with them.</p></div>
+        <div><h3>Juvenile</h3><p>Cases involving minors, where the stakes reach well past the courtroom.</p></div>
+        <div><h3>Real estate</h3><p>Transactions and disputes over property.</p></div>
+        <div><h3>Estate planning</h3><p>Wills and planning so your family isn't left guessing.</p></div>
+        <div><h3>Bankruptcy</h3><p>Options when debt has become unmanageable.</p></div>
+        <div><h3>Business law</h3><p>Practical help for small and family-run businesses.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="start" class="band">
+  <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1800&q=60&auto=format&fit=crop" alt="" loading="lazy">
+  <div class="wrap inner">
+    <p class="label">Getting started</p>
+    <h2>How a first conversation works</h2>
+    <div class="steps">
+      <div><h3>Call or email</h3><p>Tell the office briefly what happened and whether there's a court date coming up.</p></div>
+      <div><h3>Sit down with Glenn</h3><p>Bring any paperwork you have: a citation, a petition, a letter. You'll go through it together.</p></div>
+      <div><h3>Know your next step</h3><p>You'll leave knowing what your options are and what happens next.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <p class="label">About</p>
+      <h2>Harold Glen "Glenn" Adams Jr.</h2>
+      <p>Glenn Adams has practiced law in Texas for more than three decades, with an office in McKinney on Central Expressway. Clients come to him for a criminal charge, a family matter, or help with property and planning.</p>
+      <p>He has been a member of the Collin County Criminal Defense Lawyers Association since 1997, and he works with clients in both English and Spanish.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Licensed</b>State Bar of Texas, 1993</li>
+      <li><b>Education</b>J.D., SMU Dedman School of Law</li>
+      <li><b>Member</b>Collin County Criminal Defense Lawyers Association</li>
+      <li><b>Languages</b>English and Spanish</li>
+    </ul>
+  </div>
+</section>
+
+<section id="reviews" class="reviews-sec">
+  <div class="wrap">
+    <p class="label">From clients</p>
+    <h2>What people say</h2>
+    <p class="rating">4.5 stars from 51 reviews on Google</p>
+    <div class="reviews">
+      <blockquote>“Hands down the best lawyer and fair prices. He will go above and beyond for his clients.”<cite>Ryan N., Google review</cite></blockquote>
+      <blockquote>“I highly recommend Mr. Adams, he has helped my family in different situations.”<cite>Google review</cite></blockquote>
+      <blockquote>“Glenn Adams has extensive expertise in handling civil, family, and domestic abuse cases.”<cite>Saqib, Google review</cite></blockquote>
+      <blockquote>“His prices are amazing and he is very easy to work with!”<cite>Google review</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <p class="label">Contact</p>
+      <h2>Talk to Glenn about your situation.</h2>
+      <p>Calls are the quickest way to reach the office. If you'd rather write, email works too.</p>
+      <a class="btn" href="tel:+19725164886">Call 972-516-4886</a>
+    </div>
+    <dl>
+      <dt>Phone</dt><dd><a href="tel:+19725164886">972-516-4886</a></dd>
+      <dt>Email</dt><dd><a href="mailto:hgadamslaw@gmail.com">hgadamslaw@gmail.com</a></dd>
+      <dt>Office</dt><dd>321 N. Central Expressway, Suite 365<br>McKinney, Texas 75070</dd>
+    </dl>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <span>Glenn Adams, P.C., Attorney at Law &middot; McKinney, Texas</span>
+    <span>Design preview, not the official website of Glenn Adams, P.C. This page is not legal advice.</span>
+  </footer>
+</div>
+</body>
+</html>
