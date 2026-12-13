@@ -94,7 +94,8 @@
   @media (max-width:900px){
     header.bar nav a:not(.call){display:none}
     .logo b + span{display:none}
-    .hero{min-height:auto;display:block;padding-top:220px;background-position:center 80%}
+    .hero{min-height:auto;display:block;padding-top:0;background:var(--cream)}
+    .hero::before{position:static;display:block;height:250px;background:url("https://images.unsplash.com/photo-1654115480560-67642e776a30?w=1000&q=70&auto=format&fit=crop") center 70%/cover no-repeat}
     .panel{margin:0 -28px;padding:34px 28px;box-shadow:none}
     .caption{top:14px;bottom:auto}
     #practice{padding-top:70px}
