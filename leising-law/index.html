@@ -31,7 +31,7 @@
   .mark small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
   nav.top .links a{margin-left:24px;text-decoration:none;font-size:14px;opacity:.85}
   nav.top .links a:hover{opacity:1}
-  nav.top .links a.tel{opacity:1;font-weight:600;border-bottom:2px solid var(--red-2);padding-bottom:2px}
+  nav.top .links a.tel{white-space:nowrap;opacity:1;font-weight:600;border-bottom:2px solid var(--red-2);padding-bottom:2px}
   .hero .copy{margin-top:auto;padding-bottom:76px;display:grid;grid-template-columns:7fr 4fr;gap:60px;align-items:end}
   .hero h1{font-size:clamp(40px,5.6vw,74px)}
   .hero h1 em{color:#f6c9b8}
@@ -104,7 +104,8 @@
   @media (max-width:900px){
     nav.top .links a:not(.tel){display:none}
     header.hero{min-height:auto}
-    .hero .copy{grid-template-columns:1fr;gap:26px;padding:120px 0 60px}
+    .hero .copy{grid-template-columns:1fr;gap:26px;padding:110px 22px 60px}
+    .mark b{font-size:17px}
     .hero .shade{background:linear-gradient(180deg,rgba(15,34,51,.6),rgba(15,34,51,.92))}
     .btn.line{display:table;margin:12px 0 0}
     .creds .wrap{grid-template-columns:1fr 1fr}
