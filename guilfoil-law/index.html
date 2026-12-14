@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Paul J. Guilfoil, Attorney at Law · Ocala, Florida</title>
+<meta name="description" content="Paul J. Guilfoil, attorney in Ocala, Florida since 1984. Criminal defense, civil litigation, and wills, trusts and estates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#f5efe2;--cream-2:#ece3d0;--paper:#fbf8f1;--green:#23382c;--green-2:#2f4a3a;--rust:#9c4a2a;--text:#2a2a25;--soft:#615d52;--line:#d9cdb5}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--text);font:400 17px/1.65 "Source Sans 3",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:400;line-height:1.1;margin:0;font-variation-settings:"opsz" 96}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+  .bar{background:var(--green);color:var(--cream);font-size:14px}
+  .bar .wrap{display:flex;justify-content:space-between;padding-top:9px;padding-bottom:9px;gap:20px}
+  .bar a{text-decoration:none;font-weight:600}
+  nav.top{display:flex;justify-content:space-between;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+  .mark{text-decoration:none}
+  .mark b{font:600 24px "Fraunces",serif;letter-spacing:-.01em}
+  .mark span{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);margin-top:2px}
+  nav.top .links a{margin-left:26px;text-decoration:none;font-size:15px;color:var(--soft)}
+  nav.top .links a:hover{color:var(--text)}
+
+  .hero{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:center;padding:64px 0 84px}
+  .hero .since{display:inline-block;font:italic 400 18px "Fraunces",serif;color:var(--rust);border-bottom:1px solid var(--rust);margin-bottom:26px}
+  .hero h1{font-size:clamp(40px,5.2vw,68px)}
+  .hero h1 em{color:var(--green-2)}
+  .hero p.lede{font-size:19px;color:var(--soft);margin:24px 0 34px;max-width:540px}
+  .btn{display:inline-block;background:var(--green);color:var(--cream);text-decoration:none;font-weight:600;padding:15px 26px;border-radius:2px}
+  .btn:hover{background:var(--green-2)}
+  .btn.soft{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1px var(--green);margin-left:10px}
+  .hero figure{margin:0;position:relative}
+  .hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+  .hero figure::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--rust);z-index:-1}
+  .hero figure{z-index:0}
+
+  section{padding:96px 0}
+  .tag{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);font-weight:600;margin:0 0 14px}
+  h2{font-size:clamp(32px,3.8vw,48px)}
+
+  #practice{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  #practice .head{max-width:640px;margin-bottom:50px}
+  #practice .head p{color:var(--soft);margin:18px 0 0}
+  .rows{border-top:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:90px 300px 1fr;gap:30px;padding:34px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .row .num{font:400 44px "Fraunces",serif;color:var(--line);line-height:1}
+  .row h3{font-size:28px;color:var(--green)}
+  .row p{margin:0;color:var(--soft)}
+  .row ul{margin:12px 0 0;padding-left:18px;color:var(--soft)}
+
+  #start .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+  .st{background:var(--cream-2);padding:32px 28px;border-radius:2px}
+  .st b{display:block;font:italic 400 17px "Fraunces",serif;color:var(--rust);margin-bottom:12px}
+  .st h3{font-size:23px;margin-bottom:10px}
+  .st p{margin:0;color:var(--soft);font-size:16px}
+
+  #about{background:var(--green);color:var(--cream)}
+  #about .tag{color:#e7b49a}
+  #about .grid{display:grid;grid-template-columns:7fr 5fr;gap:80px}
+  #about p{color:rgba(245,239,226,.85);margin:18px 0 0}
+  .timeline{list-style:none;margin:0;padding:0;border-left:1px solid rgba(245,239,226,.25)}
+  .timeline li{position:relative;padding:0 0 26px 26px}
+  .timeline li::before{content:"";position:absolute;left:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:#e7b49a}
+  .timeline b{display:block;font:600 15px "Source Sans 3",sans-serif;letter-spacing:.06em;color:#e7b49a}
+  .timeline span{font-size:16px}
+
+  #reviews .grid{display:grid;grid-template-columns:5fr 6fr;gap:70px;align-items:start}
+  .feature{background:var(--paper);border:1px solid var(--line);padding:40px 38px}
+  .feature q{display:block;quotes:"\201C" "\201D";font:400 27px/1.35 "Fraunces",serif;color:var(--green)}
+  .feature cite,.list cite{display:block;margin-top:16px;font-style:normal;font-size:14px;color:var(--soft)}
+  .list blockquote{margin:0;padding:22px 0;border-bottom:1px solid var(--line)}
+  .list blockquote:first-child{padding-top:0}
+  .list q{quotes:"\201C" "\201D";font-size:18.5px}
+  .src{font-size:14px;color:var(--soft);margin-top:24px}
+
+  #contact{background:var(--cream-2)}
+  #contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:var(--soft)}
+  .info{background:var(--paper);padding:12px 34px;border-left:4px solid var(--rust)}
+  .info div{display:grid;grid-template-columns:96px 1fr;padding:18px 0;border-bottom:1px solid var(--line)}
+  .info div:last-child{border-bottom:0}
+  .info dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);padding-top:3px}
+  .info dd{margin:0;font-size:18px}
+  .info a{text-decoration:none;border-bottom:1px solid var(--line)}
+
+  footer{background:var(--green);color:rgba(245,239,226,.6);font-size:13.5px;padding:24px 0}
+
+  @media (max-width:900px){
+    .bar .wrap span{display:none}
+    nav.top .links{display:none}
+    .hero{grid-template-columns:1fr;gap:44px;padding:40px 0 70px}
+    .hero figure img{aspect-ratio:16/11}
+    .hero figure::after{inset:12px -10px -12px 10px}
+    .btn.soft{display:table;margin:12px 0 0}
+    section{padding:68px 0}
+    .row{grid-template-columns:1fr;gap:6px;padding:26px 0}
+    .row .num{font-size:30px}
+    #start .grid,#about .grid,#reviews .grid,#contact .grid{grid-template-columns:1fr;gap:36px}
+    .feature{padding:28px 24px}
+    .feature q{font-size:23px}
+    .info{padding:6px 20px}
+    .info div{grid-template-columns:1fr;gap:2px}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="wrap"><span>Serving Ocala and Marion County since 1984</span><a href="tel:+13526221485">Call 352-622-1485</a></div></div>
+
+<div class="wrap">
+  <nav class="top">
+    <a class="mark" href="#"><b>Paul J. Guilfoil</b><span>Attorney at Law · Ocala</span></a>
+    <div class="links"><a href="#practice">Practice</a><a href="#start">Getting started</a><a href="#about">About Paul</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <span class="since">An Ocala lawyer since 1984</span>
+      <h1>Steady, experienced counsel <em>when it counts.</em></h1>
+      <p class="lede">Paul Guilfoil has practiced law in Ocala for four decades. He defends people charged with crimes, handles civil disputes, and helps families with wills, trusts and estates, all from his office on SE 12th Terrace.</p>
+      <a class="btn" href="tel:+13526221485">Call 352-622-1485</a><a class="btn soft" href="#practice">See what he handles</a>
+    </div>
+    <figure><img src="https://images.unsplash.com/photo-1751380911319-20134d5f2a5d?w=1100&q=70&auto=format&fit=crop" alt="A horse standing behind a white fence on a farm"></figure>
+  </header>
+</div>
+
+<section id="practice">
+  <div class="wrap">
+    <div class="head">
+      <p class="tag">Areas of practice</p>
+      <h2>Three kinds of work, one lawyer who knows Marion County</h2>
+      <p>Most of Paul's practice is criminal defense, and he also takes on civil cases and estate matters for clients across Ocala and the surrounding area.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><span class="num">01</span><h3>Criminal defense</h3><div><p>Felony and misdemeanor charges, DUI, bond hearings and trials. Clients describe charges dropped, a felony jury verdict of not guilty, and a bond he secured when others said it could not be done.</p></div></div>
+      <div class="row"><span class="num">02</span><h3>Civil litigation</h3><div><p>Disputes that need to be resolved in court, including contract disagreements and injury claims. He will talk through your options with you before you commit to a lawsuit.</p></div></div>
+      <div class="row"><span class="num">03</span><h3>Wills, trusts &amp; estates</h3><div><p>Wills and trusts that make your wishes clear, and help with estate matters when a family needs it.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <p class="tag">Getting started</p>
+    <h2>How to begin</h2>
+    <div class="grid">
+      <div class="st"><b>First</b><h3>Call the office</h3><p>Reach Paul at 352-622-1485. Clients say he is easy to get hold of when you need him.</p></div>
+      <div class="st"><b>Then</b><h3>Talk it through</h3><p>Bring any paperwork you have, such as charging documents, court notices or contracts. He will tell you straight what he thinks.</p></div>
+      <div class="st"><b>After that</b><h3>Move forward together</h3><p>If you hire him, he handles the case from start to finish and keeps you posted every step of the way.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap grid">
+    <div>
+      <p class="tag">About Paul</p>
+      <h2>Paul J. Guilfoil</h2>
+      <p>Paul earned his law degree from the University of Detroit Mercy School of Law and was admitted to The Florida Bar in January 1984. He has run his own practice in Ocala ever since.</p>
+      <p>Over the years he has been active in the local defense bar, including leading the Marion County Association of Criminal Defense Lawyers and serving on the board of the Florida Association of Criminal Defense Lawyers. Clients call him ethical, courteous and a straight shooter.</p>
+    </div>
+    <ul class="timeline">
+      <li><b>1976</b><span>B.A., University of South Florida</span></li>
+      <li><b>1983</b><span>J.D., University of Detroit Mercy School of Law</span></li>
+      <li><b>1984</b><span>Admitted to The Florida Bar; opens his Ocala practice</span></li>
+      <li><b>2010 to 2012</b><span>Board of Directors, Florida Association of Criminal Defense Lawyers</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="tag">Client reviews</p>
+    <h2>In his clients' words</h2>
+    <div class="grid" style="margin-top:44px">
+      <div class="feature"><q>Paul was what an attorney is supposed to be: ethical, courteous and very helpful every step of the way.</q><cite>Bon Homme, Google review</cite></div>
+      <div class="list">
+        <blockquote><q>Got me a bond for an out of state FTA when all said it was impossible. He was a lifesaver!</q><cite>Dawna Noble, Google review</cite></blockquote>
+        <blockquote><q>Amazing attorney that you can reach anytime you need him.</q><cite>Jason Simmons, Google review</cite></blockquote>
+        <blockquote><q>Shining example of one of Ocala's best!</q><cite>John Clifford, Google review</cite></blockquote>
+        <blockquote><q>Very knowledgeable and consistent work ethic.</q><cite>John Angulo, Google review</cite></blockquote>
+      </div>
+    </div>
+    <p class="src">Reviews are quoted from his public Google listing.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap grid">
+    <div>
+      <p class="tag">Contact</p>
+      <h2>Talk with Paul</h2>
+      <p>Call the office to set up a time to talk, or send an email with a short note about your situation and the best number to reach you.</p>
+      <a class="btn" href="tel:+13526221485">Call 352-622-1485</a>
+    </div>
+    <dl class="info">
+      <div><dt>Phone</dt><dd><a href="tel:+13526221485">352-622-1485</a></dd></div>
+      <div><dt>Fax</dt><dd>352-622-5245</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:paulguilfoil@me.com">paulguilfoil@me.com</a></dd></div>
+      <div><dt>Office</dt><dd>23 SE 12th Terrace<br>Ocala, FL 34471</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of Paul J. Guilfoil, Attorney at Law. This page is not legal advice.</div></footer>
+
+</body>
+</html>

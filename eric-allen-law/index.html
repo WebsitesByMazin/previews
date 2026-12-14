@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Law Offices of Eric Allen, P.A. · Estate Planning &amp; Probate, Lakeland</title>
+<meta name="description" content="Law Offices of Eric Allen, P.A. on Robin Road in Lakeland, Florida. Estate planning, trusts and probate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#fbfaf7;--bg-2:#f1efe9;--slate:#2e4a5c;--slate-2:#3c5f75;--sage:#7d9184;--sage-l:#dfe6e0;--text:#283036;--soft:#5d666c;--line:#dcd9d0}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.7 "Karla",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Spectral",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+
+  nav.top{display:flex;justify-content:space-between;align-items:center;padding:28px 0}
+  .mark{text-decoration:none;display:flex;align-items:baseline;gap:12px}
+  .mark b{font:500 22px "Spectral",serif;color:var(--slate)}
+  .mark span{font-size:13px;color:var(--soft)}
+  nav.top .links a{margin-left:28px;text-decoration:none;font-size:15px;color:var(--soft)}
+  nav.top .links a:hover{color:var(--slate)}
+  nav.top .links a.tel{color:var(--slate);font-weight:700}
+
+  .hero{padding:58px 0 0}
+  .hero .t{display:grid;grid-template-columns:7fr 4fr;gap:60px;align-items:end}
+  .hero .pre{font-size:14px;color:var(--sage);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 20px}
+  .hero h1{font-size:clamp(40px,5.4vw,70px);color:var(--slate)}
+  .hero h1 i{color:var(--sage)}
+  .hero .t p{margin:0 0 24px;color:var(--soft);font-size:18px}
+  .btn{display:inline-block;background:var(--slate);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:15px 26px;border-radius:40px}
+  .btn:hover{background:var(--slate-2)}
+  .band{margin-top:60px;position:relative}
+  .band img{width:100%;height:440px;object-fit:cover;border-radius:6px}
+  .band .note{position:absolute;right:28px;bottom:-34px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px 26px;max-width:340px;box-shadow:0 10px 30px rgba(40,48,54,.08)}
+  .band .note b{display:block;font:500 20px "Spectral",serif;color:var(--slate)}
+  .band .note span{font-size:15px;color:var(--soft)}
+
+  section{padding:110px 0}
+  .kick{font-size:13px;color:var(--sage);font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 12px}
+  h2{font-size:clamp(32px,3.6vw,46px);color:var(--slate)}
+
+  #services .head{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-bottom:50px}
+  #services .head p{margin:0;color:var(--soft);align-self:end}
+  .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .svc div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:32px 28px}
+  .svc h3{font-size:25px;color:var(--slate);margin-bottom:10px}
+  .svc p{margin:0;color:var(--soft);font-size:16px}
+  .svc ul{margin:14px 0 0;padding:0;list-style:none;font-size:15px}
+  .svc li{padding:7px 0;border-top:1px solid var(--bg-2)}
+
+  #start{background:var(--sage-l)}
+  #start .grid{display:grid;grid-template-columns:4fr 7fr;gap:70px}
+  #start .grid > div:first-child p{color:var(--soft)}
+  .path{counter-reset:p}
+  .path div{counter-increment:p;position:relative;padding:0 0 30px 62px}
+  .path div::before{content:counter(p);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--slate);color:#fff;display:grid;place-items:center;font:500 18px "Spectral",serif}
+  .path div::after{content:"";position:absolute;left:19.5px;top:46px;bottom:6px;width:1px;background:var(--sage)}
+  .path div:last-child::after{display:none}
+  .path h3{font-size:22px;color:var(--slate);margin:6px 0 6px}
+  .path p{margin:0;color:var(--soft)}
+
+  #about .grid{display:grid;grid-template-columns:6fr 5fr;gap:80px;align-items:start}
+  #about p{color:var(--soft);margin:18px 0 0}
+  .panel{background:var(--bg-2);border-radius:6px;padding:30px 32px}
+  .panel div{padding:14px 0;border-bottom:1px solid var(--line)}
+  .panel div:first-child{padding-top:0}
+  .panel div:last-child{border-bottom:0;padding-bottom:0}
+  .panel dt{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--sage);font-weight:700}
+  .panel dd{margin:4px 0 0}
+
+  #reviews{background:var(--slate);color:#f3f2ee}
+  #reviews .kick{color:#b9cbbf}
+  #reviews h2{color:#fff}
+  .rgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;margin-top:46px}
+  .rgrid blockquote{margin:0;background:rgba(255,255,255,.06);border-radius:6px;padding:30px 30px}
+  .rgrid .big{grid-row:span 2}
+  .rgrid q{quotes:"\201C" "\201D";font:400 19px/1.55 "Spectral",serif}
+  .rgrid .big q{font-size:23px}
+  .rgrid cite{display:block;margin-top:16px;font-style:normal;font-size:14px;color:rgba(243,242,238,.65)}
+  #reviews .src{margin-top:30px;font-size:14px;color:rgba(243,242,238,.6)}
+
+  #contact .box{display:grid;grid-template-columns:1fr 1fr;gap:60px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:54px}
+  #contact p{color:var(--soft)}
+  .ci div{display:grid;grid-template-columns:90px 1fr;padding:16px 0;border-bottom:1px solid var(--bg-2)}
+  .ci div:last-child{border-bottom:0}
+  .ci dt{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--sage);font-weight:700;padding-top:3px}
+  .ci dd{margin:0;font-size:17.5px}
+  .ci a{text-decoration:none;border-bottom:1px solid var(--line)}
+
+  footer{border-top:1px solid var(--line);color:var(--soft);font-size:13.5px;padding:26px 0;margin-top:10px}
+
+  @media (max-width:900px){
+    nav.top .links a:not(.tel){display:none}
+    .mark span{display:none}
+    .hero{padding:24px 0 0}
+    .hero .t{grid-template-columns:1fr;gap:24px}
+    .band img{height:280px}
+    .band .note{position:static;max-width:none;margin-top:14px;box-shadow:none}
+    section{padding:70px 0}
+    #services .head,#start .grid,#about .grid,#contact .box{grid-template-columns:1fr;gap:30px}
+    .svc,.rgrid{grid-template-columns:1fr}
+    .rgrid .big{grid-row:auto}
+    #contact .box{padding:30px 22px}
+    .ci div{grid-template-columns:1fr;gap:2px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <nav class="top">
+    <a class="mark" href="#"><b>Law Offices of Eric Allen, P.A.</b><span>Lakeland, Florida</span></a>
+    <div class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a class="tel" href="tel:+18636657220">863-665-7220</a></div>
+  </nav>
+
+  <header class="hero">
+    <div class="t">
+      <div>
+        <p class="pre">Estate planning · Trusts · Probate</p>
+        <h1>Plan ahead with care, and get <i>clear answers</i> when a family needs them most.</h1>
+      </div>
+      <div>
+        <p>Eric Allen helps Lakeland families put their wishes in writing and guides them through probate and trust matters after a loss, with every step explained in plain terms.</p>
+        <a class="btn" href="tel:+18636657220">Call 863-665-7220</a>
+      </div>
+    </div>
+    <div class="band">
+      <img src="https://images.unsplash.com/photo-1674858766243-fa24ff6a6004?w=2000&q=70&auto=format&fit=crop" alt="A duck resting on calm water">
+      <div class="note"><b>A Florida lawyer since 1997</b><span>Office on Robin Road in Lakeland.</span></div>
+    </div>
+  </header>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kick">How the office helps</p>
+        <h2>Planning for the future, and help when it arrives</h2>
+      </div>
+      <p>Clients come to the office to set up their own estate plans, and come back when they need help settling the estate or trust of someone they love.</p>
+    </div>
+    <div class="svc">
+      <div><h3>Estate planning</h3><p>Documents that say what you want to happen and who should handle it.</p><ul><li>Wills</li><li>Trusts</li><li>Reviewing an existing plan</li></ul></div>
+      <div><h3>Probate</h3><p>Guidance through the court process of settling an estate, so the family knows what comes next and why.</p><ul><li>What to expect, step by step</li><li>Options explained before you choose</li></ul></div>
+      <div><h3>Trusts after a loss</h3><p>Help for the person left to carry out a trust, from understanding the document to finishing the job.</p><ul><li>Explaining the trust's terms</li><li>Working through each task with you</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap grid">
+    <div>
+      <p class="kick">Getting started</p>
+      <h2>Your first visit</h2>
+      <p>Most people come in with questions, not answers. That is exactly where the conversation should start.</p>
+    </div>
+    <div class="path">
+      <div><h3>Call to set a time</h3><p>Reach the office at 863-665-7220 and let them know whether you are planning ahead or handling a loved one's estate.</p></div>
+      <div><h3>Sit down and talk it through</h3><p>Eric walks you through how things work and the options that fit your family, in enough detail that you can make an educated decision.</p></div>
+      <div><h3>Let the office handle the paperwork</h3><p>Eric and his paralegal, Janet Bailey, prepare what is needed and keep you updated until it is finished.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap grid">
+    <div>
+      <p class="kick">About Eric</p>
+      <h2>Eric Allen</h2>
+      <p>Eric earned his law degree from Brigham Young University's J. Reuben Clark Law School and was admitted to The Florida Bar in 1997. He practices from his own office on Robin Road in Lakeland.</p>
+      <p>Clients describe the office as professional, knowledgeable and friendly, and say they leave understanding their choices. Some come back years later, first for their own planning and then for help with a relative's estate.</p>
+    </div>
+    <dl class="panel">
+      <div><dt>Law school</dt><dd>J. Reuben Clark Law School, Brigham Young University</dd></div>
+      <div><dt>Admitted</dt><dd>The Florida Bar, 1997</dd></div>
+      <div><dt>Firm</dt><dd>Law Offices of Eric Allen, P.A.</dd></div>
+      <div><dt>Office</dt><dd>620 Robin Road, Lakeland</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="kick">Reviews</p>
+    <h2>What clients have said</h2>
+    <div class="rgrid">
+      <blockquote class="big"><q>I met Eric Allen and his paralegal, Janet Bailey, in 2024 for my estate planning. Explained in detail everything so I was able to make an educated decision. Very professional, knowledgeable and friendly. Now they're helping me through my deceased aunt's estate and trust.</q><cite>Cindy Phillips, Google review</cite></blockquote>
+      <blockquote><q>Detail explanations about probate legal proceedings, estate and trust laws and other options that allowed our family to understand and prepare.</q><cite>Samuel Sostre, Google review</cite></blockquote>
+      <blockquote><q>Extremely helpful, knowledgeable employees. Very impressed by their experience and willingness to help.</q><cite>Sara Gray, Google review</cite></blockquote>
+    </div>
+    <p class="src">Reviews are quoted from the office's public Google listing.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <p class="kick">Contact</p>
+        <h2>Start the conversation</h2>
+        <p>Call to set up a time to talk, or send an email with a little about what you need and the best way to reach you.</p>
+        <a class="btn" href="tel:+18636657220">Call 863-665-7220</a>
+      </div>
+      <dl class="ci">
+        <div><dt>Phone</dt><dd><a href="tel:+18636657220">863-665-7220</a></dd></div>
+        <div><dt>Fax</dt><dd>863-248-2957</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:allenlawfirm@tampabay.rr.com">allenlawfirm@tampabay.rr.com</a></dd></div>
+        <div><dt>Office</dt><dd>620 Robin Road<br>Lakeland, FL 33803</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of the Law Offices of Eric Allen, P.A. This page is not legal advice.</div></footer>
+
+</body>
+</html>
