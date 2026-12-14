@@ -23,11 +23,12 @@
   .hero .photo{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1618868460441-b90c903942f9?w=2000&q=70&auto=format&fit=crop") center 45%/cover no-repeat}
   .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,34,51,.55) 0%,rgba(15,34,51,.35) 35%,rgba(15,34,51,.92) 100%)}
   .hero > *{position:relative}
+  .hero > .wrap{width:100%}
   nav.top{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
   .mark{text-decoration:none;display:flex;align-items:center;gap:14px}
   .mark i{width:40px;height:40px;border:1.5px solid var(--sand);display:grid;place-items:center;font:italic 400 19px "Libre Caslon Text",serif;font-style:italic}
   .mark b{display:block;font:400 19px "Libre Caslon Text",serif}
-  .mark span{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+  .mark small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
   nav.top .links a{margin-left:24px;text-decoration:none;font-size:14px;opacity:.85}
   nav.top .links a:hover{opacity:1}
   nav.top .links a.tel{opacity:1;font-weight:600;border-bottom:2px solid var(--red-2);padding-bottom:2px}
@@ -130,7 +131,7 @@
   <div class="photo"></div><div class="shade"></div>
   <div class="wrap">
     <nav class="top">
-      <a class="mark" href="#"><i>L</i><span><b>Daniel M. Leising, P.A.</b><span>Criminal Defense · Daytona Beach</span></span></a>
+      <a class="mark" href="#"><i>L</i><span><b>Daniel M. Leising, P.A.</b><small>Criminal Defense · Daytona Beach</small></span></a>
       <div class="links"><a href="#practice">Practice</a><a href="#about">About Dan</a><a href="#reviews">Reviews</a><a class="tel" href="tel:+13864531657">386-453-1657</a></div>
     </nav>
   </div>
