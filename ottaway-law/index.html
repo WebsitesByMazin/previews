@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ottaway Law Office · Granbury, Texas</title>
+<meta name="description" content="Ottaway Law Office on West Pearl Street in Granbury, Texas. Criminal defense with attorney Andrew Ottaway.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--stone:#efe8db;--stone-2:#e2d7c4;--brick:#7c2d1f;--brick-2:#9b3a28;--night:#24201c;--ink:#2b2622;--soft:#665d55;--line:#d3c6b0;--gold:#c99a3e}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--stone);color:var(--ink);font:400 17px/1.7 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;font-weight:700;margin:0;line-height:1.05}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+
+  .hdr{background:var(--brick);color:var(--stone)}
+  .hdr .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+  .hdr .nm{font-family:"Zilla Slab",serif;font-weight:700;font-size:22px;text-decoration:none}
+  .hdr nav a{margin-left:24px;font-size:14.5px;font-weight:500;text-decoration:none;color:rgba(239,232,219,.8)}
+  .hdr nav a.p{color:var(--stone);font-weight:600;border:1px solid rgba(239,232,219,.5);padding:7px 14px;border-radius:3px}
+
+  .hero{position:relative;color:#fff;background:var(--night)}
+  .hero .img{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1754270704102-93e9f5479629?w=2200&q=70&auto=format&fit=crop") center 40%/cover no-repeat}
+  .hero .img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(36,32,28,.92) 0%,rgba(36,32,28,.55) 55%,rgba(36,32,28,.25) 100%)}
+  .hero .wrap{position:relative;padding-top:190px;padding-bottom:70px}
+  .hero .loc{font-weight:600;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 16px}
+  .hero h1{font-size:clamp(46px,7vw,90px);max-width:880px}
+  .hero p{font-size:19.5px;max-width:620px;color:rgba(255,255,255,.85);margin:22px 0 32px}
+  .btn{display:inline-block;background:var(--gold);color:var(--night);font-weight:600;text-decoration:none;padding:15px 26px;border-radius:3px;font-size:16px}
+  .btn:hover{background:#dbae54}
+  .lnk{display:inline-block;margin-left:20px;color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold)}
+
+  section{padding:96px 0}
+  .k{font-weight:600;font-size:13.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--brick-2);margin:0 0 12px}
+  h2{font-size:clamp(34px,4.4vw,54px)}
+
+  #practice .grid{display:grid;grid-template-columns:5fr 7fr;gap:70px;align-items:start}
+  #practice .grid > div:first-child p{color:var(--soft)}
+  .cards{display:grid;gap:18px}
+  .card{background:#fff;border-left:6px solid var(--brick);padding:28px 30px}
+  .card h3{font-size:25px;margin-bottom:8px}
+  .card p{margin:0;color:var(--soft)}
+
+  #start{background:var(--night);color:var(--stone)}
+  #start .k{color:var(--gold)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:50px;margin-top:52px}
+  .steps div{position:relative;padding-left:0}
+  .steps .num{font-family:"Zilla Slab",serif;font-weight:700;font-size:72px;line-height:.9;color:rgba(201,154,62,.35);display:block;margin-bottom:10px}
+  .steps h3{font-size:26px;margin-bottom:10px}
+  .steps p{margin:0;color:rgba(239,232,219,.75)}
+
+  #about .grid{display:grid;grid-template-columns:6fr 5fr;gap:70px;align-items:center}
+  #about p{color:var(--soft);margin:0 0 18px}
+  .facts{border-top:3px solid var(--brick)}
+  .facts div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .facts dt{font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+  .facts dd{margin:0;text-align:right}
+
+  #reviews{background:var(--stone-2)}
+  .rv{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+  .rv blockquote{margin:0;background:var(--stone);padding:36px 36px;border-radius:3px;position:relative}
+  .rv blockquote::before{content:"\201C";font-family:"Zilla Slab",serif;font-size:90px;line-height:.6;color:var(--brick);display:block;height:34px}
+  .rv q{quotes:none;font-family:"Zilla Slab",serif;font-weight:500;font-size:clamp(21px,2.3vw,26px);line-height:1.4}
+  .rv cite{display:block;margin-top:14px;font-style:normal;font-size:14.5px;color:var(--soft)}
+  .rsrc{margin-top:28px;font-size:15px;color:var(--soft)}
+
+  #contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:var(--soft)}
+  .cb{background:#fff;padding:10px 32px;border-top:6px solid var(--brick)}
+  .cb div{padding:18px 0;border-bottom:1px solid var(--line)}
+  .cb div:last-child{border-bottom:0}
+  .cb dt{font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--brick-2)}
+  .cb dd{margin:3px 0 0;font-size:18px}
+  .cb a{text-decoration:none;border-bottom:2px solid var(--gold)}
+
+  footer{background:var(--night);color:rgba(239,232,219,.5);font-size:14px;padding:22px 0}
+
+  @media (max-width:900px){
+    .hdr nav a:not(.p){display:none}
+    .hero .wrap{padding-top:120px;padding-bottom:54px}
+    .lnk{display:table;margin:18px 0 0}
+    section{padding:68px 0}
+    #practice .grid,.steps,#about .grid,.rv,#contact .grid{grid-template-columns:1fr;gap:30px}
+    .rv blockquote{padding:28px 24px}
+    .facts div{flex-direction:column;gap:2px}
+    .facts dd{text-align:left}
+    .cb{padding:6px 22px}
+  }
+</style>
+</head>
+<body>
+
+<div class="hdr"><div class="wrap">
+  <a class="nm" href="#">Ottaway Law Office</a>
+  <nav><a href="#practice">Practice</a><a href="#about">About</a><a href="#reviews">Reviews</a><a class="p" href="tel:+18175737823">817-573-7823</a></nav>
+</div></div>
+
+<header class="hero">
+  <div class="img" role="img" aria-label="A historic stone courthouse with a clock tower"></div>
+  <div class="wrap">
+    <p class="loc">Granbury · Hood County, Texas</p>
+    <h1>A defense lawyer who picks up the phone.</h1>
+    <p>Andrew Ottaway defends people charged with crimes, in Texas state court and in federal court, from his office on West Pearl Street in Granbury.</p>
+    <a class="btn" href="tel:+18175737823">Call 817-573-7823</a><a class="lnk" href="#start">How to get started</a>
+  </div>
+</header>
+
+<section id="practice">
+  <div class="wrap grid">
+    <div>
+      <p class="k">Practice</p>
+      <h2>Criminal defense, state and federal</h2>
+      <p>If you have been arrested, charged or contacted by investigators, talk to a lawyer before you talk to anyone else.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><h3>State criminal charges</h3><p>Arrests and charges in Texas courts, from the first setting through a plea or trial.</p></div>
+      <div class="card"><h3>Federal cases</h3><p>Andrew is on the panel of attorneys the federal court in Fort Worth appoints to defend people in federal criminal cases.</p></div>
+      <div class="card"><h3>Advice you can use</h3><p>Clients say he answers their calls quickly and gives them clear advice about what to do next.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <p class="k">Getting started</p>
+    <h2>How it works</h2>
+    <div class="steps">
+      <div><span class="num">1</span><h3>Call the office</h3><p>Reach the office at 817-573-7823 and set up a time to talk about your case.</p></div>
+      <div><span class="num">2</span><h3>Bring your papers</h3><p>Bring anything you were given, like bond papers, a citation or a court notice, and tell him what happened.</p></div>
+      <div><span class="num">3</span><h3>Get a straight answer</h3><p>He explains what you are facing and how he would approach it, so you can decide what to do.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap grid">
+    <div>
+      <p class="k">About</p>
+      <h2>Andrew Ottaway</h2>
+      <p style="margin-top:24px">Andrew Ottaway is a criminal defense attorney in Granbury, Texas. Along with his state court work, he is a member of the Criminal Justice Act panel for the Fort Worth Division of the U.S. District Court for the Northern District of Texas.</p>
+      <p>People who know his work say he helps a lot of people, and clients remember that he called them back fast.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Practice</dt><dd>Criminal defense</dd></div>
+      <div><dt>Federal panel</dt><dd>CJA panel, Fort Worth Division</dd></div>
+      <div><dt>Office</dt><dd>1405 W. Pearl St., Granbury</dd></div>
+      <div><dt>Phone</dt><dd>817-573-7823</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="k">Client reviews</p>
+    <h2>What people say</h2>
+    <div class="rv">
+      <blockquote><q>Ottaway answered my calls fast and gave me the best advice.</q><cite>Google review</cite></blockquote>
+      <blockquote><q>Nice guy... used to have [an office] next to him and could see he helps a lot of people.</q><cite>Google review</cite></blockquote>
+    </div>
+    <p class="rsrc">Reviews are quoted from the office's public Google listing.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap grid">
+    <div>
+      <p class="k">Contact</p>
+      <h2>Call Andrew today</h2>
+      <p>Tell the office a little about your situation and set up a time to talk. You can also email a short description and the best number to reach you.</p>
+      <a class="btn" href="tel:+18175737823">Call 817-573-7823</a>
+    </div>
+    <dl class="cb">
+      <div><dt>Phone</dt><dd><a href="tel:+18175737823">817-573-7823</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:ottaway9@swbell.net">ottaway9@swbell.net</a></dd></div>
+      <div><dt>Office</dt><dd>1405 W. Pearl St.<br>Granbury, TX 76048</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of Ottaway Law Office. This page is not legal advice.</div></footer>
+
+</body>
+</html>
