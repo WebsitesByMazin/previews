@@ -37,8 +37,8 @@
 
   .facts{background:var(--navy-2);color:var(--bone)}
   .facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-  .facts div{padding:28px 24px;border-left:1px solid rgba(243,239,230,.12)}
-  .facts div:first-child{border-left:0;padding-left:0}
+  .facts .wrap>div{padding:28px 24px;border-left:1px solid rgba(243,239,230,.12)}
+  .facts .wrap>div:first-child{border-left:0;padding-left:0}
   .facts b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:38px;color:var(--brass-l);line-height:1}
   .facts span{font-size:15px;color:rgba(243,239,230,.7)}
 
@@ -92,8 +92,8 @@
     header .bg::after{background:rgba(18,28,43,.78)}
     .intro{padding:56px 0 76px}
     .facts .wrap{grid-template-columns:1fr 1fr}
-    .facts div{padding:20px 0 20px 18px}
-    .facts div:nth-child(odd){border-left:0;padding-left:0}
+    .facts .wrap>div{padding:20px 0 20px 18px}
+    .facts .wrap>div:nth-child(odd){border-left:0;padding-left:0}
     section{padding:70px 0}
     #defense .grid,#about .grid,.rq,#contact .grid,.three{grid-template-columns:1fr;gap:36px}
     .three{gap:0}
