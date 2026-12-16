@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Law Office of Ryan J. Peters · Live Oak, Florida</title>
+<meta name="description" content="The Law Office of Ryan J. Peters on Parshley Street in Live Oak, Florida. Family law, criminal defense and civil litigation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+  :root{--char:#1c1d1f;--char-2:#2a2b2e;--rust:#c4672b;--rust-l:#e08a4c;--stone:#f2efea;--paper:#faf8f4;--ink:#222326;--soft:#63646a;--line:#dcd7cf}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.7 "Literata",Georgia,serif;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3,.sans{font-family:"Archivo",system-ui,sans-serif;font-weight:800;line-height:1.02;margin:0;letter-spacing:-.015em}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  .k{font-family:"Archivo",sans-serif;font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--rust);margin:0 0 14px}
+
+  header{background:var(--char);color:var(--paper)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid rgba(250,248,244,.1)}
+  .logo{text-decoration:none;font-family:"Archivo",sans-serif;font-weight:800;font-size:21px;letter-spacing:.01em}
+  .logo span{color:var(--rust-l)}
+  .nav a.ph{font-family:"Archivo",sans-serif;font-weight:700;text-decoration:none;font-size:16px;background:var(--rust);color:#fff;padding:9px 16px}
+  .hero{display:grid;grid-template-columns:7fr 5fr;gap:60px;align-items:stretch;padding:70px 0 0}
+  .hero .t{padding-bottom:80px}
+  .hero h1{font-size:clamp(46px,6.4vw,86px)}
+  .hero h1 span{color:var(--rust-l)}
+  .hero p{font-size:20px;color:rgba(250,248,244,.78);margin:26px 0 34px;max-width:560px}
+  .hero .pic{background:url("https://images.unsplash.com/photo-1697170871485-dbce607d4476?w=1000&q=70&auto=format&fit=crop") center/cover no-repeat;min-height:480px}
+  .btn{display:inline-block;font-family:"Archivo",sans-serif;font-weight:700;text-decoration:none;font-size:17px;padding:15px 26px;background:var(--rust);color:#fff}
+  .btn:hover{background:var(--rust-l)}
+  .btn.alt{background:transparent;border:1px solid rgba(250,248,244,.45);margin-left:10px}
+
+  .areas-strip{background:var(--rust);color:#fff}
+  .areas-strip .wrap{display:flex;gap:44px;padding:18px 28px;font-family:"Archivo",sans-serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;flex-wrap:wrap}
+
+  section{padding:100px 0}
+  h2{font-size:clamp(38px,4.6vw,60px)}
+
+  #practice .head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}
+  #practice .head p{margin:0;color:var(--soft)}
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:54px;background:var(--line)}
+  .tiles div{background:var(--paper);padding:38px 32px}
+  .tiles .n{font-family:"Archivo",sans-serif;font-weight:800;font-size:15px;color:var(--rust)}
+  .tiles h3{font-size:30px;margin:14px 0 14px}
+  .tiles p{margin:0;color:var(--soft);font-size:17px}
+
+  #start{background:var(--stone)}
+  #start .grid{display:grid;grid-template-columns:5fr 7fr;gap:70px}
+  #start .grid>div:first-child p{color:var(--soft)}
+  .st div{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:24px 0;border-top:1px solid var(--line)}
+  .st div:last-child{border-bottom:1px solid var(--line)}
+  .st b{font-family:"Archivo",sans-serif;font-weight:800;font-size:36px;color:var(--rust);line-height:1}
+  .st h3{font-size:24px;margin-bottom:6px}
+  .st p{margin:0;color:var(--soft);font-size:17px}
+
+  #about .grid{display:grid;grid-template-columns:7fr 5fr;gap:72px;align-items:start}
+  #about p{color:var(--soft)}
+  .facts{background:var(--char);color:var(--paper);padding:14px 30px}
+  .facts div{padding:16px 0;border-bottom:1px solid rgba(250,248,244,.12)}
+  .facts div:last-child{border:0}
+  .facts dt{font-family:"Archivo",sans-serif;font-weight:700;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--rust-l)}
+  .facts dd{margin:3px 0 0}
+
+  #reviews{background:var(--char-2);color:var(--paper)}
+  .rq{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:50px}
+  .rq blockquote{margin:0}
+  .rq q{display:block;font-style:italic;font-size:clamp(22px,2.4vw,28px);line-height:1.45;quotes:"\201C" "\201D"}
+  .rq cite{display:block;margin-top:16px;font-style:normal;font-family:"Archivo",sans-serif;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:rgba(250,248,244,.5)}
+  .rn{margin-top:46px;color:rgba(250,248,244,.55);font-size:15px}
+
+  #contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+  #contact p{color:var(--soft)}
+  .cl div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .cl div:first-child{border-top:3px solid var(--char)}
+  .cl dt{font-family:"Archivo",sans-serif;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+  .cl dd{margin:0;text-align:right}
+  .cl a{text-decoration:none;border-bottom:2px solid var(--rust)}
+
+  footer{background:var(--char);color:rgba(250,248,244,.5);font-size:14px;padding:22px 0}
+
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr;gap:0;padding-top:44px}
+    .hero .t{padding-bottom:44px}
+    .hero .pic{min-height:300px;margin:0 -28px}
+    .btn.alt{margin:12px 0 0}
+    .areas-strip .wrap{gap:10px 26px}
+    section{padding:70px 0}
+    #practice .head,.tiles,#start .grid,#about .grid,.rq,#contact .grid{grid-template-columns:1fr;gap:34px}
+    .tiles{gap:2px}
+    .cl div{flex-direction:column;gap:2px}
+    .cl dd{text-align:left}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <a class="logo" href="#">Ryan J. Peters <span>Law</span></a>
+      <a class="ph" href="tel:+13863621551">386-362-1551</a>
+    </div>
+    <div class="hero">
+      <div class="t">
+        <p class="k">Attorney · Live Oak, Florida</p>
+        <h1>Prepared for <span>every hearing.</span></h1>
+        <p>Ryan J. Peters has practiced law in Florida since 2007. From his office on Parshley Street in Live Oak, he handles family law, criminal defense and civil cases, and does the work behind the scenes so you walk into court ready.</p>
+        <a class="btn" href="tel:+13863621551">Call 386-362-1551</a><a class="btn alt" href="#practice">Practice areas</a>
+      </div>
+      <div class="pic" role="img" aria-label="Cypress trees hung with Spanish moss above dark water"></div>
+    </div>
+  </div>
+</header>
+
+<div class="areas-strip"><div class="wrap">
+  <span>Family law</span><span>Criminal defense</span><span>Civil litigation</span>
+</div></div>
+
+<section id="practice">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="k">Practice</p>
+        <h2>What the office handles</h2>
+      </div>
+      <p>Whatever brings you in, you will get an honest look at your situation and an attorney who has done his homework.</p>
+    </div>
+    <div class="tiles">
+      <div><span class="n">01</span><h3>Family law</h3><p>Divorce, custody and time-sharing, child support, and changes to existing orders when circumstances change.</p></div>
+      <div><span class="n">02</span><h3>Criminal defense</h3><p>Representation after an arrest or charge, from the first court date through resolution of the case.</p></div>
+      <div><span class="n">03</span><h3>Civil litigation</h3><p>Disputes that end up in court, handled with careful preparation and clear advice about your options.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap grid">
+    <div>
+      <p class="k">Getting started</p>
+      <h2>Your first steps</h2>
+      <p style="margin-top:20px">The sooner the office hears about your case, the more time there is to prepare.</p>
+    </div>
+    <div class="st">
+      <div><b>1</b><div><h3>Call the office</h3><p>Call 386-362-1551 and give a short description of what is going on. The staff will set up a time to meet.</p></div></div>
+      <div><b>2</b><div><h3>Bring your paperwork</h3><p>Court notices, citations, orders or letters all help. Bring what you have, even if you are not sure it matters.</p></div></div>
+      <div><b>3</b><div><h3>Go over the plan</h3><p>You will talk through the facts, what to expect, and how Mr. Peters would approach your case.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap grid">
+    <div>
+      <p class="k">About</p>
+      <h2>Ryan Jennings Peters</h2>
+      <p style="margin-top:24px">Ryan Peters earned his law degree from Nova Southeastern University's Shepard Broad College of Law in 2006 and was admitted to The Florida Bar in 2007. His practice in Live Oak covers family law, criminal law and civil litigation.</p>
+      <p>Clients say he is thorough and well prepared, and they often mention the friendly staff who help them through the process.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Law school</dt><dd>Nova Southeastern University, Shepard Broad College of Law, 2006</dd></div>
+      <div><dt>Admitted</dt><dd>The Florida Bar, 2007</dd></div>
+      <div><dt>Office</dt><dd>110 Parshley St. SW, Suite A, Live Oak</dd></div>
+      <div><dt>Access</dt><dd>Wheelchair-accessible entrance</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="k">Client reviews</p>
+    <h2>What clients say</h2>
+    <div class="rq">
+      <blockquote><q>I was impressed how well prepared Mr Peters was for the hearing. He did his homework and the case was won.</q><cite>Google review</cite></blockquote>
+      <blockquote><q>We are blessed to have him.</q><cite>Google review</cite></blockquote>
+    </div>
+    <p class="rn">4.3 average from 24 reviews on the office's public Google listing.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap grid">
+    <div>
+      <p class="k">Contact</p>
+      <h2>Talk to the office</h2>
+      <p>Call to set up a time to go over your case, or send an email with a short description and the best number to reach you.</p>
+      <a class="btn" href="tel:+13863621551">Call 386-362-1551</a>
+    </div>
+    <dl class="cl">
+      <div><dt>Phone</dt><dd><a href="tel:+13863621551">386-362-1551</a></dd></div>
+      <div><dt>Fax</dt><dd>386-362-1561</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:rjplaw@windstream.net">rjplaw@windstream.net</a></dd></div>
+      <div><dt>Office</dt><dd>110 Parshley St. SW, Suite A<br>Live Oak, FL 32064</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of The Law Office of Ryan J. Peters. This page is not legal advice.</div></footer>
+
+</body>
+</html>
