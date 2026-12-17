@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Law Offices of Charles Daniel Sikes, P.A. · Starke, Florida</title>
+<meta name="description" content="The Law Offices of Charles Daniel Sikes, P.A., on McMahon Street in Starke, Florida. General practice, mediation and trial work for Bradford County.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--slate:#1d2623;--moss:#4d5b3e;--bark:#6b4f36;--fog:#eef0ec;--ink:#1b2220;--soft:#5d6661;--line:#d5dad3;--leaf:#a9b98b}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:#fff;color:var(--ink);font:400 17px/1.7 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 26px}
+  .k{font-size:12.5px;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--moss);margin:0 0 14px}
+
+  .hero{position:relative;color:#fff;background:#1d2623 url("https://images.unsplash.com/photo-1649184416259-0c9193db4f83?w=1800&q=70&auto=format&fit=crop") center 55%/cover no-repeat}
+  .hero::before{content:"";position:absolute;inset:0;background:rgba(18,24,22,.62)}
+  .hero > *{position:relative}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:22px 26px;max-width:1140px;margin:0 auto;gap:16px}
+  .brand{text-decoration:none;font-family:"DM Serif Display",serif;font-size:23px;line-height:1.1}
+  .brand small{display:block;font-family:"IBM Plex Sans",sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+  .nav nav{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500}
+  .nav nav a{text-decoration:none}
+  .nav .tel{border:1px solid rgba(255,255,255,.5);padding:9px 16px;white-space:nowrap}
+  .hero .body{max-width:1140px;margin:0 auto;padding:110px 26px 120px}
+  .hero .k{color:var(--leaf)}
+  .hero h1{font-size:clamp(42px,6vw,76px);max-width:780px}
+  .hero p{font-size:19px;max-width:560px;margin:24px 0 34px;color:rgba(255,255,255,.85)}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 26px;background:#fff;color:var(--slate)}
+  .btn:hover{background:var(--fog)}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);margin-left:10px}
+
+  section{padding:96px 0}
+  h2{font-size:clamp(34px,4.4vw,54px);color:var(--slate)}
+  .lede{color:var(--soft);max-width:620px;margin:16px 0 0}
+
+  #practice .grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:0;margin-top:50px;border:1px solid var(--line)}
+  #practice .grid > div{padding:36px 32px;border-left:1px solid var(--line)}
+  #practice .grid > div:first-child{border-left:0;background:var(--fog)}
+  #practice h3{font-size:28px;color:var(--slate);margin-bottom:12px}
+  #practice p{margin:0;color:var(--soft)}
+  .num{font-size:13px;font-weight:600;color:var(--bark);letter-spacing:.1em;margin-bottom:14px;display:block}
+
+  #start{background:var(--slate);color:#fff}
+  #start h2{color:#fff}
+  #start .k{color:var(--leaf)}
+  #start .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+  #start .lede{color:rgba(255,255,255,.7)}
+  .seq div{display:grid;grid-template-columns:54px 1fr;gap:18px;padding:24px 0;border-top:1px solid rgba(255,255,255,.15)}
+  .seq div:first-child{border-top:0;padding-top:0}
+  .seq span{font-family:"DM Serif Display",serif;font-size:34px;color:var(--leaf);line-height:1}
+  .seq h3{font-size:23px;margin-bottom:6px}
+  .seq p{margin:0;color:rgba(255,255,255,.72)}
+
+  #about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  #about p{color:var(--soft)}
+  .card{border-top:3px solid var(--bark);background:var(--fog);padding:8px 30px}
+  .card div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .card div:last-child{border:0}
+  .card dt{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--bark)}
+  .card dd{margin:3px 0 0}
+
+  #reviews{background:var(--fog)}
+  .rv{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:46px}
+  .rv blockquote{margin:0;background:#fff;padding:30px 28px;border-left:3px solid var(--moss)}
+  .rv q{display:block;font-size:18px;quotes:"\201C" "\201D"}
+  .rv cite{display:block;margin-top:14px;font-style:normal;font-size:13px;color:var(--soft)}
+  .rv .wide{grid-column:span 1}
+  .meta{margin-top:30px;font-size:15px;color:var(--soft)}
+
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:var(--soft)}
+  #contact .btn{background:var(--slate);color:#fff}
+  .ct div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .ct dt{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--moss)}
+  .ct dd{margin:0;text-align:right}
+  .ct a{text-decoration:none;border-bottom:1.5px solid var(--moss)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0;font-size:13.5px;color:var(--soft)}
+
+  @media (max-width:900px){
+    .nav nav a:not(.tel){display:none}
+    .brand{font-size:20px}
+    .hero .body{padding:64px 26px 76px}
+    .btn.ghost{margin:12px 0 0}
+    section{padding:66px 0}
+    #practice .grid{grid-template-columns:1fr}
+    #practice .grid > div{border-left:0;border-top:1px solid var(--line)}
+    #practice .grid > div:first-child{border-top:0}
+    #start .wrap,#about .wrap,.rv,#contact .wrap{grid-template-columns:1fr;gap:32px}
+    .ct div{flex-direction:column;gap:2px}
+    .ct dd{text-align:left}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="nav">
+    <a class="brand" href="#">Charles Daniel Sikes, P.A.<small>Law Offices · Starke, Florida</small></a>
+    <nav>
+      <a href="#practice">Practice</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:+19049642020">904-964-2020</a>
+    </nav>
+  </div>
+  <div class="body" role="img" aria-label="Background: cypress trees standing in still, dark water">
+    <p class="k">Bradford County</p>
+    <h1>Fair, practical counsel from an office on McMahon Street.</h1>
+    <p>Dan Sikes and his staff help people in Starke and the surrounding area settle disputes, work through mediation and, when it comes to it, take a case to trial.</p>
+    <a class="btn" href="tel:+19049642020">Call 904-964-2020</a><a class="btn ghost" href="#start">How to start</a>
+  </div>
+</div>
+
+<section id="practice">
+  <div class="wrap">
+    <p class="k">Practice</p>
+    <h2>How the office can help</h2>
+    <p class="lede">A general practice that looks for the fastest fair way to resolve a problem.</p>
+    <div class="grid">
+      <div><span class="num">01</span><h3>Mediation</h3><p>Help sorting out a disagreement quickly and fairly, so families and neighbors can move on without the cost of a long fight.</p></div>
+      <div><span class="num">02</span><h3>Trial work</h3><p>Representation in court when a matter cannot be settled.</p></div>
+      <div><span class="num">03</span><h3>General practice</h3><p>Advice on everyday legal problems, and a clear view of your options.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div>
+      <p class="k">Getting started</p>
+      <h2>What happens first</h2>
+      <p class="lede">The first step is a phone call. From there, the office will tell you what it needs to see.</p>
+    </div>
+    <div class="seq">
+      <div><span>1</span><div><h3>Call the office</h3><p>Call 904-964-2020 and explain briefly what is going on. The staff will set up a time to talk.</p></div></div>
+      <div><span>2</span><div><h3>Gather your papers</h3><p>Bring letters, notices, contracts or court documents that relate to your matter.</p></div></div>
+      <div><span>3</span><div><h3>Choose a path</h3><p>Talk through whether mediation, a settlement or court makes the most sense for you, and what each would involve.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="k">About</p>
+      <h2>Charles Daniel "Dan" Sikes</h2>
+      <p style="margin-top:22px">Dan Sikes is a member of The Florida Bar and leads The Law Offices of Charles Daniel Sikes, P.A., on McMahon Street in Starke.</p>
+      <p>Clients describe him as fair and knowledgeable about the law, and say his office handled their matters quickly and professionally. Reviewers also mention a friendly, helpful team.</p>
+    </div>
+    <dl class="card">
+      <div><dt>Firm</dt><dd>The Law Offices of Charles Daniel Sikes, P.A.</dd></div>
+      <div><dt>Bar</dt><dd>Member of The Florida Bar</dd></div>
+      <div><dt>Office</dt><dd>817 McMahon Street, Starke</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="k">Reviews</p>
+    <h2>What clients have said</h2>
+    <div class="rv">
+      <blockquote><q>Dan helped sort out our case very quickly and professionally. He's fair, and he saved my family a lot of money.</q><cite>Google review</cite></blockquote>
+      <blockquote><q>Fantastic group of people, very nice and helpful.</q><cite>Google review</cite></blockquote>
+      <blockquote><q>Knows the law in and out.</q><cite>Google review</cite></blockquote>
+    </div>
+    <p class="meta">4.2 average from 20 reviews on the office's public Google listing.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="k">Contact</p>
+      <h2>Talk to the office</h2>
+      <p>Call to set up a time, or email a short note about your matter and the best number to reach you.</p>
+      <a class="btn" href="tel:+19049642020">Call 904-964-2020</a>
+    </div>
+    <dl class="ct">
+      <div><dt>Phone</dt><dd><a href="tel:+19049642020">904-964-2020</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:dan.sikes30@gmail.com">dan.sikes30@gmail.com</a></dd></div>
+      <div><dt>Office</dt><dd>817 McMahon Street<br>Starke, FL 32091</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of The Law Offices of Charles Daniel Sikes, P.A. This page is not legal advice.</div></footer>
+
+</body>
+</html>

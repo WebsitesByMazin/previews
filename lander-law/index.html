@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lindsey B. Lander, Attorney at Law · Trenton, Florida</title>
+<meta name="description" content="Lindsey B. Lander, Attorney at Law, P.A., on SW 1st Avenue in Trenton, Florida. Estate planning, real estate and legal matters for Gilchrist County.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--deep:#0f3b3e;--teal:#1f6f6b;--spring:#7cc4bb;--sand:#f3efe6;--sand-2:#e8e1d2;--ink:#1e2b2c;--soft:#596766;--line:#d8d1c2}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:var(--sand);color:var(--ink);font:400 17.5px/1.7 "Karla",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:600;line-height:1.1;margin:0;letter-spacing:-.01em}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 26px}
+  .tag{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--teal);margin:0 0 14px}
+
+  .bar{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;max-width:1120px;margin:0 auto}
+  .logo{text-decoration:none;line-height:1.15}
+  .logo b{display:block;font-family:"Fraunces",serif;font-weight:600;font-size:23px;color:var(--deep)}
+  .logo span{font-size:13px;color:var(--soft);letter-spacing:.06em}
+  .bar nav{display:flex;gap:26px;align-items:center;font-weight:500;font-size:15.5px}
+  .bar nav a{text-decoration:none}
+  .bar nav .ph{background:var(--deep);color:var(--sand);padding:10px 18px;border-radius:999px;white-space:nowrap}
+
+  .hero{display:grid;grid-template-columns:.9fr 1.1fr;min-height:560px}
+  .hero .pic{background:#0f3b3e url("https://images.unsplash.com/photo-1619549868808-85e186501875?w=1200&q=70&auto=format&fit=crop") center 70%/cover no-repeat}
+  .hero .txt{background:var(--deep);color:var(--sand);padding:80px 70px;display:flex;flex-direction:column;justify-content:center}
+  .hero .tag{color:var(--spring)}
+  .hero h1{font-size:clamp(40px,5vw,66px);font-weight:400}
+  .hero h1 em{font-style:italic;color:var(--spring)}
+  .hero p{color:rgba(243,239,230,.8);font-size:19px;margin:24px 0 34px;max-width:520px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:999px;background:var(--spring);color:var(--deep)}
+  .btn:hover{background:#97d3cb}
+  .btn.out{background:transparent;border:1.5px solid rgba(243,239,230,.45);color:var(--sand);margin-left:10px}
+
+  .strip{background:var(--sand-2)}
+  .strip .wrap{display:flex;justify-content:space-between;gap:20px;padding:24px 26px;font-size:15.5px;color:var(--soft)}
+  .strip b{color:var(--deep);font-family:"Fraunces",serif;font-size:21px;font-weight:600;margin-right:6px}
+
+  section{padding:96px 0}
+  h2{font-size:clamp(34px,4.2vw,52px);color:var(--deep)}
+  .intro{color:var(--soft);max-width:620px;margin:16px 0 0}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+  .card{background:#fff;border-radius:14px;padding:34px 30px;border:1px solid var(--line)}
+  .card h3{font-size:27px;color:var(--deep);margin-bottom:10px}
+  .card p{margin:0;color:var(--soft);font-size:16.5px}
+  .card ul{margin:16px 0 0;padding:0;list-style:none;font-size:15.5px}
+  .card li{padding:7px 0;border-top:1px dashed var(--line)}
+
+  #start .g{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+  .tl{border-left:2px solid var(--spring);margin:0;padding:0 0 0 34px;list-style:none}
+  .tl li{position:relative;padding-bottom:34px}
+  .tl li:last-child{padding-bottom:0}
+  .tl li::before{content:"";position:absolute;left:-42px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--sand);border:3px solid var(--teal)}
+  .tl h3{font-size:24px;color:var(--deep);margin-bottom:6px}
+  .tl p{margin:0;color:var(--soft)}
+
+  #about{background:#fff}
+  #about .g{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:start}
+  #about p{color:var(--soft)}
+  .box{background:var(--sand);border-radius:14px;padding:12px 30px}
+  .box div{padding:15px 0;border-bottom:1px solid var(--line)}
+  .box div:last-child{border:0}
+  .box dt{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--teal)}
+  .box dd{margin:3px 0 0}
+
+  #reviews .big{font-family:"Fraunces",serif;font-size:clamp(26px,3.2vw,38px);line-height:1.35;color:var(--deep);max-width:900px;margin:30px 0 0;quotes:"\201C" "\201D"}
+  .sub{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:44px}
+  .sub q{display:block;font-size:19px;color:var(--ink);quotes:"\201C" "\201D"}
+  .sub blockquote{margin:0;padding:24px 0 0;border-top:1px solid var(--line)}
+  cite{display:block;margin-top:10px;font-style:normal;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+  .note{margin-top:40px;font-size:15px;color:var(--soft)}
+
+  #contact{background:var(--deep);color:var(--sand)}
+  #contact h2{color:var(--sand)}
+  #contact .tag{color:var(--spring)}
+  #contact .g{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:rgba(243,239,230,.75)}
+  .cl div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid rgba(243,239,230,.18)}
+  .cl dt{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--spring)}
+  .cl dd{margin:0;text-align:right}
+  .cl a{text-decoration:none;border-bottom:1.5px solid var(--spring)}
+
+  footer{padding:22px 0;font-size:13.5px;color:var(--soft)}
+
+  @media (max-width:900px){
+    .bar nav a:not(.ph){display:none}
+    .logo b{font-size:20px}
+    .bar{gap:12px}
+    .hero{grid-template-columns:1fr;min-height:0}
+    .hero .pic{height:280px}
+    .hero .txt{padding:50px 26px}
+    .btn.out{margin:12px 0 0}
+    .strip .wrap{flex-direction:column;gap:6px}
+    section{padding:68px 0}
+    .cards,#start .g,#about .g,.sub,#contact .g{grid-template-columns:1fr;gap:30px}
+    .cl div{flex-direction:column;gap:2px}
+    .cl dd{text-align:left}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <a class="logo" href="#"><b>Lindsey B. Lander</b><span>Attorney at Law, P.A. · Trenton</span></a>
+  <nav>
+    <a href="#practice">Practice</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="ph" href="tel:+13524631025">352-463-1025</a>
+  </nav>
+</div>
+
+<div class="hero">
+  <div class="pic" role="img" aria-label="Clear blue spring water at the edge of a cypress forest in North Florida"></div>
+  <div class="txt">
+    <p class="tag">Estate planning · Real estate</p>
+    <h1>Clear answers for <em>Gilchrist County</em> families.</h1>
+    <p>From his office on SW 1st Avenue in Trenton, Lindsey Lander helps people plan their estates, handle real estate matters and work through legal problems, and takes the time to explain each step.</p>
+    <div><a class="btn" href="tel:+13524631025">Call 352-463-1025</a><a class="btn out" href="#start">How it works</a></div>
+  </div>
+</div>
+
+<div class="strip"><div class="wrap">
+  <span><b>5.0</b>average from 22 Google reviews</span>
+  <span><b>Trenton</b>330 SW 1st Avenue</span>
+  <span><b>Open</b>weekdays until 5 PM</span>
+</div></div>
+
+<section id="practice">
+  <div class="wrap">
+    <p class="tag">Practice</p>
+    <h2>How Lindsey can help</h2>
+    <p class="intro">Clients come to the office for planning ahead, for property, and for help when a matter turns into a dispute.</p>
+    <div class="cards">
+      <div class="card"><h3>Estate planning</h3><p>Planning for your family's future and helping relatives settle estate matters with care.</p>
+        <ul><li>Estate plans</li><li>Estate matters for family members</li></ul></div>
+      <div class="card"><h3>Real estate</h3><p>Help with buying, selling and other questions about homes and land.</p>
+        <ul><li>Real estate transactions</li><li>Property questions</li></ul></div>
+      <div class="card"><h3>Cases and disputes</h3><p>Representation when a problem needs to be resolved, handled efficiently and with honest advice.</p>
+        <ul><li>Case representation</li><li>Clear, honest guidance</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap g">
+    <div>
+      <p class="tag">Getting started</p>
+      <h2>What to expect</h2>
+      <p class="intro">Reviewers say the office is friendly and that fees are fair. It starts with a call.</p>
+    </div>
+    <ol class="tl">
+      <li><h3>Call the office</h3><p>Call 352-463-1025 and tell the staff what you need help with. They will set up a time to meet.</p></li>
+      <li><h3>Sit down together</h3><p>Bring deeds, wills, letters or court papers that relate to your situation, and go over your questions.</p></li>
+      <li><h3>Leave with a plan</h3><p>You will know your options, what the work involves, and what happens next.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap g">
+    <div>
+      <p class="tag">About</p>
+      <h2>Lindsey B. Lander</h2>
+      <p style="margin-top:22px">Lindsey Lander is a member in good standing of The Florida Bar and runs his own practice, Lindsey B. Lander, Attorney at Law, P.A., in Trenton, the county seat of Gilchrist County.</p>
+      <p>Reviewers describe him as knowledgeable, professional, honest and responsive, and say he takes the time to explain everything clearly. Several mention a friendly, helpful staff.</p>
+    </div>
+    <dl class="box">
+      <div><dt>Firm</dt><dd>Lindsey B. Lander, Attorney at Law, P.A.</dd></div>
+      <div><dt>Bar</dt><dd>Member of The Florida Bar</dd></div>
+      <div><dt>Office</dt><dd>330 SW 1st Ave., Trenton</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="tag">Client reviews</p>
+    <h2>In clients' words</h2>
+    <q class="big">He is knowledgeable, professional, and takes the time to explain everything clearly.</q>
+    <div class="sub">
+      <blockquote><q>Mr. Lander provides outstanding legal services at fair prices.</q><cite>Google review</cite></blockquote>
+      <blockquote><q>Mr. Lander and staff were friendly and helpful.</q><cite>Google review</cite></blockquote>
+    </div>
+    <p class="note">5.0 average from 22 reviews on the office's public Google listing.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap g">
+    <div>
+      <p class="tag">Contact</p>
+      <h2>Reach the office</h2>
+      <p>Call to set up a time to meet, or send an email with a short note about what you need and the best number to reach you.</p>
+      <a class="btn" href="tel:+13524631025">Call 352-463-1025</a>
+    </div>
+    <dl class="cl">
+      <div><dt>Phone</dt><dd><a href="tel:+13524631025">352-463-1025</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:llanderlaw@gmail.com">llanderlaw@gmail.com</a></dd></div>
+      <div><dt>Office</dt><dd>330 SW 1st Ave.<br>Trenton, FL 32693</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of Lindsey B. Lander, Attorney at Law, P.A. This page is not legal advice.</div></footer>
+
+</body>
+</html>
