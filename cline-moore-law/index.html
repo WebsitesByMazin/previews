@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>G. Cline Moore, Attorney at Law, P.A. · Perry, Florida</title>
+<meta name="description" content="G. Cline Moore, Attorney at Law, P.A., in Perry, Florida. Personal injury, criminal defense, family law, estate planning and trial work for Taylor County.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#14213a;--navy-2:#1d2f50;--rust:#b5562b;--rust-2:#d0703f;--bone:#f4f1ea;--ink:#1a1f2a;--soft:#555c69;--line:#dcd8cf}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:#fff;color:var(--ink);font:400 18px/1.7 "Source Serif 4",Georgia,serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Libre Franklin",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0;letter-spacing:-.02em}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 26px}
+  .lbl{font-family:"Libre Franklin",sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rust);margin:0 0 16px}
+
+  .hero{position:relative;min-height:640px;display:flex;flex-direction:column;color:#fff;background:#14213a url("https://images.unsplash.com/photo-1788894801744-bfea3323f3e9?w=1900&q=70&auto=format&fit=crop") center 40%/cover no-repeat}
+  .hero::before{content:"";position:absolute;inset:0;background:rgba(12,20,36,.55)}
+  .hero > *{position:relative}
+  .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 26px;max-width:1160px;margin:0 auto;width:100%}
+  .mark{text-decoration:none;font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:21px;letter-spacing:-.01em;line-height:1.15}
+  .mark small{display:block;font-weight:500;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+  .top nav{display:flex;gap:28px;align-items:center;font-family:"Libre Franklin",sans-serif;font-weight:500;font-size:15px}
+  .top nav a{text-decoration:none}
+  .top nav .ph{background:var(--rust);padding:10px 18px;white-space:nowrap;font-weight:700}
+  .hero .copy{margin-top:auto;max-width:1160px;width:100%;margin-left:auto;margin-right:auto;padding:0 26px 90px}
+  .hero .lbl{color:#f0b48f}
+  .hero h1{font-size:clamp(44px,6.4vw,84px);max-width:880px}
+  .hero p{font-size:20px;max-width:580px;margin:22px 0 34px;color:rgba(255,255,255,.86)}
+  .btn{display:inline-block;text-decoration:none;font-family:"Libre Franklin",sans-serif;font-weight:700;font-size:16px;padding:16px 28px;background:var(--rust);color:#fff}
+  .btn:hover{background:var(--rust-2)}
+  .btn.line{background:transparent;border:2px solid rgba(255,255,255,.6);margin-left:10px}
+
+  section{padding:100px 0}
+  h2{font-size:clamp(34px,4.6vw,56px);color:var(--navy)}
+  .intro{color:var(--soft);max-width:640px;margin:18px 0 0}
+
+  #practice .head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}
+  .areas{display:grid;grid-template-columns:repeat(2,1fr);gap:0 60px;margin-top:56px}
+  .area{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:26px 0;border-top:1px solid var(--line)}
+  .area span{font-family:"Libre Franklin",sans-serif;font-weight:800;color:var(--rust);font-size:15px;padding-top:4px}
+  .area h3{font-size:23px;color:var(--navy);margin-bottom:6px;letter-spacing:-.01em}
+  .area p{margin:0;color:var(--soft);font-size:17px}
+
+  #start{background:var(--navy);color:#fff}
+  #start h2{color:#fff}
+  #start .lbl{color:#f0b48f}
+  #start .intro{color:rgba(255,255,255,.72)}
+  .row{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:54px}
+  .row div{background:var(--navy-2);padding:34px 30px;border-top:4px solid var(--rust)}
+  .row b{font-family:"Libre Franklin",sans-serif;font-size:44px;font-weight:800;color:var(--rust-2);line-height:1;display:block;margin-bottom:18px}
+  .row h3{font-size:22px;margin-bottom:8px}
+  .row p{margin:0;color:rgba(255,255,255,.74);font-size:17px}
+
+  #about .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:76px;align-items:start}
+  #about p{color:var(--soft)}
+  .creds{background:var(--bone);padding:10px 32px}
+  .creds div{padding:18px 0;border-bottom:1px solid var(--line)}
+  .creds div:last-child{border:0}
+  .creds dt{font-family:"Libre Franklin",sans-serif;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--rust)}
+  .creds dd{margin:4px 0 0}
+
+  #reviews{background:var(--bone)}
+  .rv{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;margin-top:48px}
+  .rv blockquote{margin:0;background:#fff;padding:32px 30px}
+  .rv q{display:block;font-size:19px;line-height:1.6;quotes:"\201C" "\201D"}
+  .rv cite{display:block;margin-top:16px;font-style:normal;font-family:"Libre Franklin",sans-serif;font-size:13px;font-weight:500;color:var(--soft)}
+  .stat{margin-top:32px;font-size:16px;color:var(--soft)}
+
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:76px;align-items:center}
+  #contact p{color:var(--soft)}
+  .info div{display:flex;justify-content:space-between;gap:20px;padding:19px 0;border-bottom:2px solid var(--navy)}
+  .info div:first-child{border-top:2px solid var(--navy)}
+  .info dt{font-family:"Libre Franklin",sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);padding-top:3px}
+  .info dd{margin:0;text-align:right}
+  .info a{text-decoration:none;border-bottom:2px solid var(--rust)}
+
+  footer{background:var(--navy);color:rgba(255,255,255,.6);padding:22px 0;font-size:13.5px;font-family:"Libre Franklin",sans-serif}
+
+  @media (max-width:900px){
+    .top nav a:not(.ph){display:none}
+    .mark{font-size:18px}
+    .hero{min-height:560px}
+    .hero .copy{padding-bottom:60px}
+    .btn.line{margin:12px 0 0}
+    section{padding:68px 0}
+    #practice .head,.areas,.row,#about .wrap,.rv,#contact .wrap{grid-template-columns:1fr;gap:30px}
+    .areas{gap:0}
+    .info div{flex-direction:column;gap:2px}
+    .info dd{text-align:left}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero" role="img" aria-label="A pine trunk beside a path through the woods">
+  <div class="top">
+    <a class="mark" href="#">G. Cline Moore<small>Attorney at Law, P.A. · Perry</small></a>
+    <nav>
+      <a href="#practice">Practice</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="ph" href="tel:+18505843300">850-584-3300</a>
+    </nav>
+  </div>
+  <div class="copy">
+    <p class="lbl">Perry, Florida</p>
+    <h1>A good person and a great attorney, right here in Perry.</h1>
+    <p>Cline Moore has practiced law in Florida since 1997, handling injury claims, criminal defense, family matters, estate plans and trials for people in Perry and Taylor County.</p>
+    <a class="btn" href="tel:+18505843300">Call 850-584-3300</a><a class="btn line" href="#start">How to start</a>
+  </div>
+</div>
+
+<section id="practice">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="lbl">Practice</p>
+        <h2>The work he takes on</h2>
+      </div>
+      <p class="intro">A general practice with trial experience, so one office can help with most of the legal problems people in a small town run into.</p>
+    </div>
+    <div class="areas">
+      <div class="area"><span>01</span><div><h3>Personal injury</h3><p>Claims after a car crash or other accident, including wrongful death cases.</p></div></div>
+      <div class="area"><span>02</span><div><h3>Criminal defense</h3><p>Representation for people facing criminal charges.</p></div></div>
+      <div class="area"><span>03</span><div><h3>Family law</h3><p>Help with family law matters.</p></div></div>
+      <div class="area"><span>04</span><div><h3>Estate planning</h3><p>Wills and plans that put your wishes in writing.</p></div></div>
+      <div class="area"><span>05</span><div><h3>Real estate and business</h3><p>Real estate disputes and corporate matters for local owners.</p></div></div>
+      <div class="area"><span>06</span><div><h3>Civil litigation and trials</h3><p>Civil lawsuits, and representation in court when a case goes to trial.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <p class="lbl">Getting started</p>
+    <h2>Three steps to begin</h2>
+    <p class="intro">It starts with a phone call. You do not need to have everything figured out before you call.</p>
+    <div class="row">
+      <div><b>1</b><h3>Call the office</h3><p>Call 850-584-3300 and give a short summary of what happened.</p></div>
+      <div><b>2</b><h3>Sit down and talk</h3><p>Bring any papers you have, like police reports, letters, medical bills or court notices.</p></div>
+      <div><b>3</b><h3>Get a plan</h3><p>Leave knowing your options and what the next step is.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="lbl">About</p>
+      <h2>Cline Moore</h2>
+      <p style="margin-top:22px">G. Cline Moore earned his bachelor's degree from Florida State University in 1992 and his law degree from Mercer University School of Law in 1997, the same year he was admitted to The Florida Bar.</p>
+      <p>He runs his own firm, G. Cline Moore, Attorney at Law, P.A., in Perry. Clients call him a good person and a great attorney, and say they would recommend him to anyone who needs help.</p>
+    </div>
+    <dl class="creds">
+      <div><dt>Admitted</dt><dd>The Florida Bar, 1997</dd></div>
+      <div><dt>Law school</dt><dd>Mercer University School of Law, J.D.</dd></div>
+      <div><dt>College</dt><dd>Florida State University, B.S.</dd></div>
+      <div><dt>Firm</dt><dd>G. Cline Moore, Attorney at Law, P.A.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="lbl">Reviews</p>
+    <h2>From his clients</h2>
+    <div class="rv">
+      <blockquote><q>If the best was a person it would be this guy! Absolutely amazing! Highly recommended to anyone that's in need.</q><cite>Google review</cite></blockquote>
+      <blockquote><q>Good person and great attorney. Those two normally don't go hand-in-hand.</q><cite>Google review</cite></blockquote>
+    </div>
+    <p class="stat">5.0 average from 5 reviews on the firm's public Google listing.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="lbl">Contact</p>
+      <h2>Call the office</h2>
+      <p>Call to set up a time to talk, or email a short description of your situation and the best number to reach you.</p>
+      <a class="btn" href="tel:+18505843300">Call 850-584-3300</a>
+    </div>
+    <dl class="info">
+      <div><dt>Phone</dt><dd><a href="tel:+18505843300">850-584-3300</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:cline@fairpoint.net">cline@fairpoint.net</a></dd></div>
+      <div><dt>Office</dt><dd>411 N. Washington Street<br>Perry, FL 32347</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of G. Cline Moore, Attorney at Law, P.A. This page is not legal advice.</div></footer>
+
+</body>
+</html>

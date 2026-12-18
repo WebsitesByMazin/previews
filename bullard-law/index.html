@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rhett Bullard, P.A. · Attorney · Live Oak, Florida</title>
+<meta name="description" content="Rhett Bullard, P.A., on Ohio Avenue South in Live Oak, Florida. Family law, personal injury, business matters and civil trials for Suwannee County.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--brick:#8a3324;--brick-2:#a4412f;--char:#262422;--warm:#f3ede4;--warm-2:#e9e0d2;--ink:#24211e;--soft:#635c54;--line:#d9cfc0}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:var(--warm);color:var(--ink);font:400 17px/1.7 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Spectral",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 26px}
+  .over{font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--brick);margin:0 0 14px}
+
+  .topbar{background:var(--char);color:var(--warm)}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:18px;padding-bottom:18px}
+  .logo{text-decoration:none;font-family:"Spectral",serif;font-weight:600;font-size:23px;line-height:1.15}
+  .logo span{display:block;font-family:"Public Sans",sans-serif;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(243,237,228,.65)}
+  .topbar nav{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500}
+  .topbar nav a{text-decoration:none}
+  .topbar nav .num{background:var(--brick);padding:9px 16px;white-space:nowrap}
+
+  .hero{display:grid;grid-template-columns:1fr 1fr;min-height:580px;background:var(--brick);color:#fff}
+  .hero .img{background:#3a2a22 url("https://images.unsplash.com/photo-1473755504818-b72b6dfdc226?w=1300&q=70&auto=format&fit=crop") center/cover no-repeat}
+  .hero .txt{padding:84px 64px;display:flex;flex-direction:column;justify-content:center}
+  .hero .over{color:#f1c9b8}
+  .hero h1{font-size:clamp(40px,5vw,64px)}
+  .hero h1 i{font-weight:500}
+  .hero p{font-size:19px;color:rgba(255,255,255,.85);margin:24px 0 34px;max-width:500px}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 26px;background:var(--warm);color:var(--brick)}
+  .btn:hover{background:#fff}
+  .btn.ol{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);margin-left:10px}
+
+  section{padding:96px 0}
+  h2{font-size:clamp(34px,4.4vw,54px);color:var(--char)}
+  .lead{color:var(--soft);max-width:620px;margin:16px 0 0}
+
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px}
+  .tile{background:#fff;padding:32px 28px;border-bottom:4px solid var(--brick)}
+  .tile.big{grid-column:span 2;background:var(--char);color:var(--warm);border-bottom-color:var(--brick-2)}
+  .tile h3{font-size:27px;margin-bottom:10px;color:var(--char)}
+  .tile.big h3{color:#fff}
+  .tile p{margin:0;color:var(--soft)}
+  .tile.big p{color:rgba(243,237,228,.75);max-width:520px}
+
+  #start{background:var(--warm-2)}
+  #start .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+  .path > div{display:grid;grid-template-columns:62px 1fr;gap:18px;padding:24px 0;border-top:1px solid var(--line)}
+  .path > div:first-child{border-top:0;padding-top:0}
+  .path b{font-family:"Spectral",serif;font-size:40px;line-height:1;color:var(--brick)}
+  .path h3{font-size:23px;margin-bottom:6px}
+  .path p{margin:0;color:var(--soft)}
+
+  #about .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}
+  #about p{color:var(--soft)}
+  .sheet{background:#fff;padding:10px 30px;border-left:4px solid var(--brick)}
+  .sheet div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .sheet div:last-child{border:0}
+  .sheet dt{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--brick)}
+  .sheet dd{margin:3px 0 0}
+
+  #reviews{background:var(--char);color:var(--warm)}
+  #reviews h2{color:#fff}
+  #reviews .over{color:#e7a991}
+  .qs{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px;margin-top:48px}
+  .qs blockquote{margin:0;border-top:1px solid rgba(243,237,228,.25);padding-top:22px}
+  .qs q{display:block;font-family:"Spectral",serif;font-weight:500;font-size:20px;line-height:1.55;quotes:"\201C" "\201D"}
+  .qs cite{display:block;margin-top:14px;font-style:normal;font-size:13.5px;color:rgba(243,237,228,.6)}
+
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:var(--soft)}
+  #contact .btn{background:var(--brick);color:#fff}
+  .list div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .list dt{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--brick);padding-top:2px}
+  .list dd{margin:0;text-align:right}
+  .list a{text-decoration:none;border-bottom:1.5px solid var(--brick)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0;font-size:13.5px;color:var(--soft)}
+
+  @media (max-width:900px){
+    .topbar nav a:not(.num){display:none}
+    .logo{font-size:19px}
+    .hero{grid-template-columns:1fr;min-height:0}
+    .hero .img{height:260px}
+    .hero .txt{padding:52px 26px 60px}
+    .btn.ol{margin:12px 0 0}
+    section{padding:66px 0}
+    .tiles{grid-template-columns:1fr}
+    .tile.big{grid-column:auto}
+    #start .wrap,#about .wrap,.qs,#contact .wrap{grid-template-columns:1fr;gap:32px}
+    .list div{flex-direction:column;gap:2px}
+    .list dd{text-align:left}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#">Rhett Bullard, P.A.<span>Attorney at Law · Live Oak</span></a>
+    <nav>
+      <a href="#practice">Practice</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="num" href="tel:+13863622040">386-362-2040</a>
+    </nav>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="img" role="img" aria-label="Rows of old books on wooden shelves"></div>
+  <div class="txt">
+    <p class="over">Live Oak, Florida</p>
+    <h1>Honest legal help, <i>right in downtown Live Oak.</i></h1>
+    <p>Rhett Bullard has practiced law in Florida since 1999. He helps families, local businesses and people who have been hurt, and he answers your questions along the way.</p>
+    <div><a class="btn" href="tel:+13863622040">Call 386-362-2040</a><a class="btn ol" href="#start">How to start</a></div>
+  </div>
+</div>
+
+<section id="practice">
+  <div class="wrap">
+    <p class="over">Practice</p>
+    <h2>What the firm handles</h2>
+    <p class="lead">A general practice with courtroom experience, serving Live Oak and Suwannee County.</p>
+    <div class="tiles">
+      <div class="tile big"><h3>Family law</h3><p>Divorce and custody, handled with care for how hard these cases are. Clients say he looks for ways to reach a favorable custody arrangement and keeps them informed.</p></div>
+      <div class="tile"><h3>Personal injury</h3><p>Help after an injury caused by someone else.</p></div>
+      <div class="tile"><h3>Business matters</h3><p>Legal help for local business owners, from everyday questions to disputes.</p></div>
+      <div class="tile"><h3>Civil trials</h3><p>Representation in court when a case cannot be settled.</p></div>
+      <div class="tile"><h3>Local government</h3><p>Legal work for city, county and local government matters.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div>
+      <p class="over">Getting started</p>
+      <h2>How a case begins</h2>
+      <p class="lead">You can start with one phone call. Bring your questions, all of them.</p>
+    </div>
+    <div class="path">
+      <div><b>1</b><div><h3>Call the office</h3><p>Call 386-362-2040 and set up a time to meet.</p></div></div>
+      <div><b>2</b><div><h3>Meet and explain</h3><p>Bring court papers, letters, contracts or anything else related to your situation.</p></div></div>
+      <div><b>3</b><div><h3>Know your options</h3><p>Leave with a clear idea of how your case could go and what comes next.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="over">About</p>
+      <h2>Rhett Bullard</h2>
+      <p style="margin-top:22px">Rhett Bullard earned his bachelor's degree from Florida State University in 1995 and his law degree from Stetson University College of Law in 1999. He was admitted to The Florida Bar in 1999 and is also admitted to practice in the U.S. District Court for the Middle District of Florida.</p>
+      <p>His firm, Rhett Bullard, P.A., is at 100 Ohio Avenue South in downtown Live Oak. Clients describe him as honest, organized and punctual, and several say they have come back to him more than once.</p>
+    </div>
+    <dl class="sheet">
+      <div><dt>Admitted</dt><dd>The Florida Bar, 1999</dd></div>
+      <div><dt>Federal court</dt><dd>U.S. District Court, Middle District of Florida</dd></div>
+      <div><dt>Law school</dt><dd>Stetson University College of Law, J.D.</dd></div>
+      <div><dt>College</dt><dd>Florida State University, B.S.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="over">Reviews</p>
+    <h2>In clients' words</h2>
+    <div class="qs">
+      <blockquote><q>Rhett Bullard is that rare breed of lawyer who is honest. He helped me with my divorce and found ways to secure a favorable custody arrangement. He was always willing to answer any question I had.</q><cite>Google review</cite></blockquote>
+      <blockquote><q>He has helped me with business related issues in the past and present, resulting in success for my business. He is very organized and punctual.</q><cite>Google review</cite></blockquote>
+      <blockquote><q>Good people with good ethics... rare in a law firm.</q><cite>Google review</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="over">Contact</p>
+      <h2>Reach the office</h2>
+      <p>Call to set up a meeting, or email a short note about your situation and the best number to reach you.</p>
+      <a class="btn" href="tel:+13863622040">Call 386-362-2040</a>
+    </div>
+    <dl class="list">
+      <div><dt>Phone</dt><dd><a href="tel:+13863622040">386-362-2040</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:rhettbullardpa@hotmail.com">rhettbullardpa@hotmail.com</a></dd></div>
+      <div><dt>Office</dt><dd>100 Ohio Avenue South<br>Live Oak, FL 32064</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of Rhett Bullard, P.A. This page is not legal advice.</div></footer>
+
+</body>
+</html>

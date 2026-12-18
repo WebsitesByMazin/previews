@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Marlin Feagle, Attorney at Law · Lake City, Florida</title>
+<meta name="description" content="Marlin Feagle, Attorney at Law, on NE Madison Street in Lake City, Florida. Practicing law in Florida since 1974.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--pine:#23382e;--olive:#5f6b3a;--cream:#f6f1e6;--paper:#fbf8f1;--ink:#22261f;--soft:#5e6157;--line:#ddd5c3;--gold:#a8823f}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:var(--paper);color:var(--ink);font:400 18px/1.7 "Source Sans 3",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 26px}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);margin:0 0 14px}
+
+  header{border-bottom:1px solid var(--line);background:var(--paper)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:20px;padding-bottom:20px}
+  .name{text-decoration:none;font-family:"Libre Caslon Text",serif;font-size:22px;color:var(--pine);line-height:1.2}
+  .name span{display:block;font-family:"Source Sans 3",sans-serif;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+  header nav{display:flex;gap:28px;align-items:center;font-size:16px;font-weight:600}
+  header nav a{text-decoration:none}
+  header nav .call{color:var(--pine);border-bottom:2px solid var(--gold);padding-bottom:2px;white-space:nowrap}
+
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;padding-top:80px;padding-bottom:90px}
+  .hero h1{font-size:clamp(40px,5.2vw,64px);color:var(--pine)}
+  .hero h1 i{color:var(--olive)}
+  .hero p.lead{font-size:20px;color:var(--soft);margin:26px 0 34px;max-width:520px}
+  .photo{aspect-ratio:4/5;background:#2b3a2f url("https://images.unsplash.com/photo-1684970233624-760817437b8a?w=1200&q=70&auto=format&fit=crop") center/cover no-repeat;border:10px solid #fff;box-shadow:0 1px 0 var(--line),0 20px 40px -24px rgba(35,56,46,.45)}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 26px;background:var(--pine);color:var(--cream)}
+  .btn:hover{background:#2f4a3d}
+  .btn.plain{background:transparent;color:var(--pine);padding-left:14px}
+
+  .since{background:var(--pine);color:var(--cream)}
+  .since .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:34px;padding-bottom:34px}
+  .since b{display:block;font-family:"Libre Caslon Text",serif;font-weight:400;font-size:30px;color:#fff}
+  .since span{font-size:15px;color:rgba(246,241,230,.72)}
+
+  section{padding:96px 0}
+  h2{font-size:clamp(32px,4vw,48px);color:var(--pine)}
+  .sub{color:var(--soft);max-width:640px;margin:16px 0 0}
+
+  .help{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border-top:2px solid var(--pine)}
+  .help div{padding:32px 28px 8px 0}
+  .help div + div{padding-left:28px;border-left:1px solid var(--line)}
+  .help h3{font-size:24px;color:var(--pine);margin-bottom:10px}
+  .help p{margin:0;color:var(--soft)}
+
+  #start{background:var(--cream)}
+  #start .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px}
+  .steps{margin:0;padding:0;list-style:none;counter-reset:s}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .steps li:first-child{padding-top:0}
+  .steps li::before{content:counter(s,upper-roman) ".";font-family:"Libre Caslon Text",serif;font-size:24px;color:var(--gold)}
+  .steps h3{font-size:22px;color:var(--pine);margin-bottom:4px}
+  .steps p{margin:0;color:var(--soft)}
+
+  #about .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}
+  #about p{color:var(--soft)}
+  .facts{margin:0;background:#fff;border:1px solid var(--line);padding:6px 28px}
+  .facts div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .facts div:last-child{border:0}
+  .facts dt{font-size:12.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--olive)}
+  .facts dd{margin:4px 0 0}
+
+  #reviews{border-top:1px solid var(--line)}
+  .quotes{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px;margin-top:46px}
+  .quotes figure{margin:0}
+  .quotes blockquote{margin:0;font-family:"Libre Caslon Text",serif;font-style:italic;font-size:20px;line-height:1.55;color:var(--pine)}
+  .quotes figcaption{margin-top:14px;font-size:14px;color:var(--soft)}
+  .quotes figure:first-child blockquote{font-size:24px}
+  .note{margin-top:34px;font-size:15px;color:var(--soft)}
+
+  #contact{background:var(--pine);color:var(--cream)}
+  #contact h2{color:#fff}
+  #contact .eyebrow{color:#c9b98a}
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:rgba(246,241,230,.78)}
+  #contact .btn{background:var(--cream);color:var(--pine)}
+  .ct{margin:0}
+  .ct div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:17px 0;border-bottom:1px solid rgba(246,241,230,.18)}
+  .ct dt{font-size:12.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:#c9b98a;padding-top:3px}
+  .ct dd{margin:0}
+  .ct a{text-decoration:none;border-bottom:1px solid rgba(246,241,230,.5)}
+
+  footer{padding:22px 0;font-size:13.5px;color:var(--soft)}
+
+  @media (max-width:900px){
+    header nav a:not(.call){display:none}
+    .name{font-size:19px}
+    .hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:50px;padding-bottom:60px}
+    .photo{aspect-ratio:4/3}
+    section{padding:66px 0}
+    .since .wrap{grid-template-columns:1fr;gap:14px}
+    .help{grid-template-columns:1fr}
+    .help div,.help div + div{padding:26px 0;border-left:0;border-bottom:1px solid var(--line)}
+    #start .wrap,#about .wrap,.quotes,#contact .wrap{grid-template-columns:1fr;gap:34px}
+    .ct div{grid-template-columns:1fr;gap:2px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="name" href="#">Marlin Feagle<span>Attorney at Law · Lake City</span></a>
+    <nav>
+      <a href="#help">How he helps</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="call" href="tel:+13867527191">386-752-7191</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Lake City, Florida</p>
+      <h1>A Lake City lawyer who <i>cares about the people</i> he represents.</h1>
+      <p class="lead">Marlin Feagle has practiced law in Florida since 1974, from an office on NE Madison Street. If you have a legal problem, call and talk it through with him.</p>
+      <a class="btn" href="tel:+13867527191">Call 386-752-7191</a><a class="btn plain" href="#start">How to start &rarr;</a>
+    </div>
+    <div class="photo" role="img" aria-label="An old oak tree hung with Spanish moss"></div>
+  </div>
+</div>
+
+<div class="since">
+  <div class="wrap">
+    <div><b>1974</b><span>Practicing law in Florida</span></div>
+    <div><b>NE Madison St.</b><span>Office in Lake City</span></div>
+    <div><b>5.0</b><span>Rating from Google reviews</span></div>
+  </div>
+</div>
+
+<section id="help">
+  <div class="wrap">
+    <p class="eyebrow">How he can help</p>
+    <h2>Straight answers, handled promptly</h2>
+    <p class="sub">Clients say he is able to handle almost any issue, and that he takes care of things promptly. Here is what working with him looks like.</p>
+    <div class="help">
+      <div><h3>Listen first</h3><p>Explain what is going on in your own words. He will ask the questions that matter and tell you where you stand.</p></div>
+      <div><h3>Honest advice</h3><p>A clear, plain view of your options, from someone who has spent five decades practicing law in Florida.</p></div>
+      <div><h3>Follow through</h3><p>Once you decide how to go forward, he and his office handle the matter and keep it moving.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Getting started</p>
+      <h2>What happens first</h2>
+      <p class="sub">Most matters begin with a short phone call to the office.</p>
+    </div>
+    <ol class="steps">
+      <li><div><h3>Call the office</h3><p>Call 386-752-7191 and describe your situation briefly. The office will find a time to talk.</p></div></li>
+      <li><div><h3>Bring what you have</h3><p>Letters, notices, contracts or court papers that relate to your matter help him see the whole picture.</p></div></li>
+      <li><div><h3>Decide on next steps</h3><p>Talk through your options together, then choose the path that makes sense for you.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>Marlin Feagle</h2>
+      <p style="margin-top:22px">Marlin Feagle is a member in good standing of The Florida Bar and has been licensed to practice in Florida since 1974. He studied law at the University of Florida.</p>
+      <p>His office is at 153 NE Madison Street in Lake City. People who have known him for years describe him as an excellent attorney and a good man who cares about the people he represents.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Licensed</dt><dd>Florida, since 1974</dd></div>
+      <div><dt>Law school</dt><dd>University of Florida</dd></div>
+      <div><dt>Bar status</dt><dd>Member in good standing, The Florida Bar</dd></div>
+      <div><dt>Office</dt><dd>153 NE Madison Street, Lake City</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <h2>What people say</h2>
+    <div class="quotes">
+      <figure><blockquote>&ldquo;I have known Marlin Feagle for over 40 years. He is an excellent attorney. He is also a good man and cares about the people he represents.&rdquo;</blockquote><figcaption>Google review</figcaption></figure>
+      <figure><blockquote>&ldquo;Wonderful person cares about people.&rdquo;</blockquote><figcaption>Google review</figcaption></figure>
+      <figure><blockquote>&ldquo;Great place, great people, wonderful service. Able to handle almost any issue promptly.&rdquo;</blockquote><figcaption>Google review</figcaption></figure>
+    </div>
+    <p class="note">5.0 average from 8 reviews on the office's public Google listing.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Talk with Marlin Feagle</h2>
+      <p>Call the office to set up a time, or send a short email about your matter and the best number to reach you.</p>
+      <a class="btn" href="tel:+13867527191">Call 386-752-7191</a>
+    </div>
+    <dl class="ct">
+      <div><dt>Phone</dt><dd><a href="tel:+13867527191">386-752-7191</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:leagle@bellsouth.net">leagle@bellsouth.net</a></dd></div>
+      <div><dt>Office</dt><dd>153 NE Madison Street<br>Lake City, FL 32055</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of Marlin Feagle, Attorney at Law. This page is not legal advice.</div></footer>
+
+</body>
+</html>
