@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Green &amp; Green, P.A. · Crystal River, Florida</title>
+<meta name="description" content="Green & Green, P.A. in Plantation Village on Fort Island Trail, Crystal River. Wills, powers of attorney and real estate title work for Citrus County families.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--spring:#0f5c63;--deep:#0b3a40;--glass:#d9ece9;--mist:#f3f8f7;--sand:#efe7d6;--ink:#17282a;--soft:#4f6366;--line:#cfe0dd}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:#fff;color:var(--ink);font:400 17px/1.7 "Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 26px}
+  .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--spring);margin:0 0 12px}
+
+  .bar{position:absolute;top:0;left:0;right:0;z-index:2}
+  .bar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px;color:#fff}
+  .brand{text-decoration:none;font-family:"Newsreader",serif;font-size:26px;font-weight:600}
+  .brand em{font-style:normal;font-family:"Manrope",sans-serif;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.8;display:block;margin-top:-2px}
+  .bar nav{display:flex;gap:26px;align-items:center;font-weight:600;font-size:15px}
+  .bar nav a{text-decoration:none}
+  .bar nav .ph{border:1.5px solid rgba(255,255,255,.7);padding:8px 15px;border-radius:999px;white-space:nowrap}
+
+  .hero{position:relative;min-height:640px;background:var(--deep) url("https://images.unsplash.com/photo-1668225105798-77c4f67c3596?w=1900&q=70&auto=format&fit=crop") center/cover no-repeat;color:#fff;display:flex;align-items:center}
+  .hero::before{content:"";position:absolute;inset:0;background:rgba(8,40,44,.5)}
+  .hero .wrap{position:relative;width:100%}
+  .hero .eyebrow{color:#bfe6e0}
+  .hero h1{font-size:clamp(40px,5.4vw,70px);max-width:760px;font-weight:500}
+  .hero p{font-size:19px;max-width:560px;color:rgba(255,255,255,.9);margin:22px 0 32px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:999px;background:#fff;color:var(--deep)}
+  .btn:hover{background:var(--glass)}
+  .btn.alt{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7);margin-left:10px}
+
+  section{padding:100px 0}
+  h2{font-size:clamp(34px,4.2vw,50px);color:var(--deep);font-weight:500}
+  .sub{color:var(--soft);max-width:600px;margin:14px 0 0}
+
+  .work{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;margin-top:48px}
+  .work .main{background:var(--mist);border:1px solid var(--line);border-radius:14px;padding:40px}
+  .work .main h3{font-size:34px;color:var(--deep);margin-bottom:12px}
+  .work .main ul{margin:18px 0 0;padding:0;list-style:none}
+  .work .main li{padding:10px 0;border-top:1px solid var(--line)}
+  .work .stack{display:grid;gap:28px}
+  .work .item{border:1px solid var(--line);border-radius:14px;padding:30px}
+  .work .item h3{font-size:26px;color:var(--deep);margin-bottom:8px}
+  .work p{margin:0;color:var(--soft)}
+
+  #begin{background:var(--sand)}
+  #begin .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px}
+  ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+  ol.steps li{counter-increment:s;display:grid;grid-template-columns:54px 1fr;gap:14px;padding:22px 0;border-bottom:1px solid #ddd2bb}
+  ol.steps li::before{content:counter(s);font-family:"Newsreader",serif;font-size:38px;line-height:1;color:var(--spring)}
+  ol.steps h3{font-size:22px;margin-bottom:4px}
+  ol.steps p{margin:0;color:var(--soft)}
+
+  #about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  #about p{color:var(--soft)}
+  .pill{display:inline-block;background:var(--glass);color:var(--deep);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px;margin:0 8px 8px 0}
+  .pullbox{background:var(--deep);color:#fff;border-radius:14px;padding:44px}
+  .pullbox q{display:block;font-family:"Newsreader",serif;font-size:26px;line-height:1.4;quotes:"\201C" "\201D"}
+  .pullbox cite{display:block;margin-top:16px;font-style:normal;font-size:14px;color:#a9d6cf}
+
+  #reviews{background:var(--mist)}
+  .three{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+  .three blockquote{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}
+  .three q{display:block;font-family:"Newsreader",serif;font-size:20px;line-height:1.5;quotes:"\201C" "\201D"}
+  .three cite{display:block;margin-top:12px;font-style:normal;font-size:14px;color:var(--soft)}
+
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+  #contact p{color:var(--soft)}
+  #contact .btn{background:var(--spring);color:#fff}
+  .lines div{padding:18px 0;border-bottom:1px solid var(--line)}
+  .lines span{display:block;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--spring)}
+  .lines a{text-decoration:none;border-bottom:1.5px solid var(--spring)}
+
+  footer{padding:24px 0 30px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+
+  @media (max-width:880px){
+    .bar nav a:not(.ph){display:none}
+    .brand{font-size:21px}
+    .hero{min-height:560px}
+    .btn.alt{margin:12px 0 0}
+    .btn:has(+ .btn.alt){margin-right:10px}
+    section{padding:68px 0}
+    .work,#begin .wrap,#about .wrap,.three,#contact .wrap{grid-template-columns:1fr;gap:28px}
+    .work .main,.pullbox{padding:30px 24px}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <a class="brand" href="#">Green &amp; Green, P.A.<em>Crystal River</em></a>
+    <nav>
+      <a href="#work">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="ph" href="tel:+13527954500">352-795-4500</a>
+    </nav>
+  </div>
+</div>
+
+<div class="hero" role="img" aria-label="Clear spring water ringed by trees near Crystal River">
+  <div class="wrap">
+    <p class="eyebrow">Citrus County, Florida</p>
+    <h1>Straight answers for wills, family paperwork and property.</h1>
+    <p>Green &amp; Green, P.A. has helped Crystal River families with wills, powers of attorney and real estate matters for years.</p>
+    <a class="btn" href="tel:+13527954500">Call 352-795-4500</a><a class="btn alt" href="#begin">How to begin</a>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2>How we help</h2>
+    <p class="sub">A small office that takes care with the details, so the documents you rely on say what you mean.</p>
+    <div class="work">
+      <div class="main">
+        <h3>Wills and family planning</h3>
+        <p>Documents that make things easier for the people you love.</p>
+        <ul>
+          <li>Wills</li>
+          <li>Powers of attorney</li>
+        </ul>
+      </div>
+      <div class="stack">
+        <div class="item"><h3>Real estate and title</h3><p>Title and property work for buying, selling or transferring real estate in Citrus County.</p></div>
+        <div class="item"><h3>Honest advice</h3><p>Clients say Mr. Green tells you plainly where you stand, so you can decide what to do next.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="begin">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Getting started</p>
+      <h2>Simple to begin</h2>
+      <p class="sub">Most people start with a phone call and a short visit.</p>
+    </div>
+    <ol class="steps">
+      <li><div><h3>Call the office</h3><p>Call 352-795-4500 to set a time that works for you.</p></div></li>
+      <li><div><h3>Visit Plantation Village</h3><p>The office is in Plantation Village on West Fort Island Trail. Bring any existing documents or deeds.</p></div></li>
+      <li><div><h3>Review and sign</h3><p>We go over each document with you, answer your questions and get everything signed properly.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>James D. Green</h2>
+      <p style="margin-top:20px">James David Green earned his law degree from Florida Coastal School of Law in 1999 and has been a member of The Florida Bar since 2000. He practices with Green &amp; Green, P.A. in Crystal River.</p>
+      <p>Clients describe him as professional, personable and thorough, and several say their families have come back to the office for years.</p>
+      <div style="margin-top:14px"><span class="pill">Florida Bar since 2000</span><span class="pill">Florida Coastal School of Law</span></div>
+    </div>
+    <blockquote class="pullbox"><q>Mr. Green has been my attorney for over 20 years, he is very professional, personable and tells you straight up. I have sent many other people to him and they all have stated the same thing.</q><cite>Google review</cite></blockquote>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <h2>From our clients</h2>
+    <div class="three">
+      <blockquote><q>Green and Green have assisted my family for years with wills, power of attorneys and more. They are very reasonable on their prices and very knowledgeable at what they do.</q><cite>Google review</cite></blockquote>
+      <blockquote><q>The service is extremely professional, accurate and thorough.</q><cite>Google review</cite></blockquote>
+      <blockquote><q>Great service, great attention to detail, easy to communicate with.</q><cite>Google review</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Get in touch</h2>
+      <p>Call to set up a visit, or email a short note about what you need and the best way to reach you.</p>
+      <a class="btn" href="tel:+13527954500">Call 352-795-4500</a>
+    </div>
+    <div class="lines">
+      <div><span>Phone</span><a href="tel:+13527954500">352-795-4500</a></div>
+      <div><span>Email</span><a href="mailto:jdglaw@tampabay.rr.com">jdglaw@tampabay.rr.com</a></div>
+      <div><span>Office</span>9030 W Fort Island Trail, Suite 5<br>Plantation Village, Crystal River, FL 34429</div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of Green &amp; Green, P.A. This page is not legal advice.</div></footer>
+
+</body>
+</html>
