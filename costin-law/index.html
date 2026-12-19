@@ -27,7 +27,7 @@
   .nav nav a{text-decoration:none}
   .nav nav .call{background:var(--navy);color:#fff;padding:9px 16px;border-radius:2px;white-space:nowrap}
 
-  .photo{height:420px;background:var(--gulf) url("https://images.unsplash.com/photo-1703556891187-a576fdfa3a73?w=1900&q=70&auto=format&fit=crop") center 60%/cover no-repeat}
+  .photo{height:360px;background:var(--gulf) url("https://images.unsplash.com/photo-1703556891187-a576fdfa3a73?w=1900&q=70&auto=format&fit=crop") center 60%/cover no-repeat}
   .intro{background:var(--navy);color:#fff}
   .intro .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;padding-top:66px;padding-bottom:70px;align-items:end}
   .intro .kicker{color:#f0b59e}
@@ -36,7 +36,8 @@
   .intro p{color:rgba(255,255,255,.82);font-size:18px;margin:0 0 26px}
   .btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:2px;background:var(--coral);color:#fff}
   .btn:hover{background:#b35a3d}
-  .btn.plain{background:transparent;border:1.5px solid rgba(255,255,255,.55);margin-left:10px}
+  .btn.plain{background:transparent;border:1.5px solid rgba(255,255,255,.55)}
+  .acts{display:flex;flex-wrap:wrap;gap:10px}
 
   section{padding:96px 0}
   h2{font-size:clamp(34px,4.4vw,52px);color:var(--navy)}
@@ -51,8 +52,8 @@
 
   #closing{background:var(--sand)}
   #closing .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
-  .nums div{display:grid;grid-template-columns:70px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
-  .nums div:first-child{padding-top:0}
+  .nums > div{display:grid;grid-template-columns:70px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .nums > div:first-child{padding-top:0}
   .nums b{font-family:"DM Serif Display",serif;font-weight:400;font-size:46px;line-height:1;color:var(--coral)}
   .nums h3{font-size:24px;color:var(--navy);margin-bottom:4px}
   .nums p{margin:0;color:var(--soft)}
@@ -88,8 +89,6 @@
     .logo span{display:none}
     .photo{height:240px}
     .intro .wrap{grid-template-columns:1fr;gap:20px;padding-top:44px;padding-bottom:52px}
-    .btn.plain{margin:12px 0 0}
-    .btn:has(+ .btn.plain){margin-right:10px}
     section{padding:66px 0}
     .cols,#closing .wrap,#firm .wrap,.q3,#contact .wrap{grid-template-columns:1fr;gap:28px}
     .rows div{flex-direction:column;gap:2px}
@@ -121,7 +120,7 @@
     </div>
     <div>
       <p>Costin &amp; Costin helps buyers, sellers, agents and families with real estate closings, property matters, probate and trusts.</p>
-      <a class="btn" href="tel:+18502271159">Call the office</a><a class="btn plain" href="#closing">How a closing works</a>
+      <div class="acts"><a class="btn" href="tel:+18502271159">Call the office</a><a class="btn plain" href="#closing">How a closing works</a></div>
     </div>
   </div>
 </div>
