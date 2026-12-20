@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Johnston &amp; Sasser, P.A. · Brooksville, Florida</title>
+<meta name="description" content="Johnston & Sasser, P.A. on South Brooksville Avenue in downtown Brooksville. Real estate, business, estates and elder law for Hernando County.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1c2b45;--deep:#121d31;--brick:#9e3b2b;--brick2:#83301f;--linen:#f5f1ea;--white:#fffdf9;--ink:#1a2130;--soft:#59606d;--line:#dcd5c8}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:var(--white);color:var(--ink);font:400 17px/1.7 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Crimson Pro",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 26px}
+  .over{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--brick);margin:0 0 12px}
+
+  .util{background:var(--deep);color:rgba(255,255,255,.75);font-size:13.5px}
+  .util .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px}
+  .util a{text-decoration:none;color:#fff;font-weight:600}
+  .head .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;padding-bottom:22px}
+  .firm{text-decoration:none;font-family:"Crimson Pro",serif;font-size:31px;font-weight:700;color:var(--navy);letter-spacing:-.01em;line-height:1}
+  .firm em{font-style:normal;color:var(--brick)}
+  .firm small{display:block;font-family:"Public Sans",sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:6px}
+  .head nav{display:flex;gap:28px;font-weight:500;font-size:15px}
+  .head nav a{text-decoration:none}
+
+  .hero{display:grid;grid-template-columns:1fr 1fr;min-height:540px;border-top:1px solid var(--line)}
+  .hero .txt{background:var(--linen);padding:80px 60px 80px max(26px,calc((100vw - 1140px)/2 + 26px));display:flex;flex-direction:column;justify-content:center}
+  .hero h1{font-size:clamp(38px,4.6vw,60px);color:var(--navy)}
+  .hero p{color:var(--soft);font-size:18.5px;max-width:500px;margin:22px 0 32px}
+  .hero .img{background:#4b5446 url("https://images.unsplash.com/photo-1646606790077-5a4606511485?w=1300&q=70&auto=format&fit=crop") center/cover no-repeat}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 24px;background:var(--brick);color:#fff}
+  .btn:hover{background:var(--brick2)}
+  .btn.alt{background:var(--navy);margin-left:10px}
+
+  section{padding:96px 0}
+  h2{font-size:clamp(34px,4.4vw,54px);color:var(--navy)}
+  .lede{color:var(--soft);max-width:640px;margin:14px 0 0}
+
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:50px}
+  .tiles div{padding:30px 26px 28px;background:var(--linen);border-bottom:4px solid var(--navy)}
+  .tiles div:nth-child(2){border-bottom-color:var(--brick)}
+  .tiles div:nth-child(4){border-bottom-color:var(--brick)}
+  .tiles h3{font-size:25px;color:var(--navy);margin-bottom:10px}
+  .tiles p{margin:0;color:var(--soft);font-size:16px}
+
+  #begin{background:var(--navy);color:#fff}
+  #begin h2{color:#fff}
+  #begin .over{color:#f0a796}
+  #begin .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+  .stp{display:grid;grid-template-columns:1fr 1fr;gap:34px 40px}
+  .stp h3{font-size:23px;margin-bottom:6px}
+  .stp h3 span{color:#f0a796;margin-right:8px}
+  .stp p{margin:0;color:rgba(255,255,255,.78)}
+
+  #about .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}
+  #about p{color:var(--soft)}
+  .tbl{border-top:3px solid var(--navy)}
+  .tbl div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+  .tbl dt{font-weight:700;color:var(--navy)}
+  .tbl dd{margin:0;color:var(--soft)}
+
+  #kind{background:var(--linen)}
+  .kind{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:44px}
+  .kind blockquote{margin:0;background:var(--white);padding:30px 32px;border-left:4px solid var(--brick)}
+  .kind p{margin:0;font-family:"Crimson Pro",serif;font-size:22px;line-height:1.45;color:var(--ink)}
+  .kind cite{display:block;margin-top:12px;font-style:normal;font-size:13.5px;color:var(--soft)}
+
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:var(--soft)}
+  .box{border:1px solid var(--line);padding:10px 30px}
+  .box div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .box div:last-child{border-bottom:0}
+  .box span{display:block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--brick)}
+  .box a{text-decoration:none;border-bottom:1.5px solid var(--brick)}
+
+  footer{background:var(--deep);color:rgba(255,255,255,.65);padding:24px 0 28px;font-size:13.5px}
+
+  @media (max-width:900px){
+    .util span{display:none}
+    .head nav{display:none}
+    .firm{font-size:26px}
+    .hero{grid-template-columns:1fr;min-height:0}
+    .hero .img{height:250px;order:-1}
+    .hero .txt{padding:46px 26px 56px}
+    .btn.alt{margin:12px 0 0}
+    section{padding:66px 0}
+    .tiles{grid-template-columns:1fr 1fr}
+    #begin .wrap,#about .wrap,.kind,#contact .wrap{grid-template-columns:1fr;gap:30px}
+    .stp{grid-template-columns:1fr;gap:24px}
+  }
+  @media (max-width:560px){.tiles{grid-template-columns:1fr}.tbl div{grid-template-columns:1fr;gap:2px}}
+</style>
+</head>
+<body>
+
+<div class="util">
+  <div class="wrap"><span>29 S Brooksville Ave, downtown Brooksville</span><a href="tel:+13527965123">Call 352-796-5123</a></div>
+</div>
+
+<div class="head">
+  <div class="wrap">
+    <a class="firm" href="#">Johnston <em>&amp;</em> Sasser<small>Attorneys · Brooksville, Florida</small></a>
+    <nav>
+      <a href="#practice">Practice</a>
+      <a href="#begin">Getting started</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="txt">
+    <p class="over">Hernando County</p>
+    <h1>Real estate, business and estate matters, handled close to home.</h1>
+    <p>A downtown Brooksville law firm that helps families and business owners with property, estates and the planning that goes with them.</p>
+    <div><a class="btn" href="tel:+13527965123">Call 352-796-5123</a><a class="btn alt" href="#practice">See practice areas</a></div>
+  </div>
+  <div class="img" role="img" aria-label="A street lined with oak trees covered in Spanish moss"></div>
+</div>
+
+<section id="practice">
+  <div class="wrap">
+    <p class="over">Practice</p>
+    <h2>Where the firm can help</h2>
+    <p class="lede">Clients say the attorneys explain their options in detail and help them find the right way to finish a matter.</p>
+    <div class="tiles">
+      <div><h3>Real estate</h3><p>Property transactions, title questions and commercial real estate matters.</p></div>
+      <div><h3>Estates and probate</h3><p>Wills, estate planning and help settling the affairs of a loved one.</p></div>
+      <div><h3>Business law</h3><p>Advice for local business owners on the legal side of running a company.</p></div>
+      <div><h3>Elder law and land use</h3><p>Planning for older clients and guidance on land use questions in Hernando County.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="begin">
+  <div class="wrap">
+    <div>
+      <p class="over">Getting started</p>
+      <h2>How a first visit works</h2>
+    </div>
+    <div class="stp">
+      <div><h3><span>1</span>Call the office</h3><p>Call 352-796-5123 and briefly explain what you need.</p></div>
+      <div><h3><span>2</span>Bring your documents</h3><p>Deeds, contracts, an existing will or any letters you have received.</p></div>
+      <div><h3><span>3</span>Ask your questions</h3><p>Go over your situation and the different ways to handle it.</p></div>
+      <div><h3><span>4</span>Choose a path</h3><p>Leave with a clear plan and an idea of what happens next.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="over">About</p>
+      <h2>Darryl W. Johnston</h2>
+      <p style="margin-top:22px">Darryl Johnston earned his law degree at Stetson University College of Law and was admitted to The Florida Bar in 1988. He is a member of the Bar's Real Property, Probate and Trust, Business Law, and Environmental and Land Use Law sections.</p>
+      <p>The firm's office is on South Brooksville Avenue, a short walk from the Hernando County courthouse, and clients often mention the friendly staff who follow up quickly with answers.</p>
+    </div>
+    <dl class="tbl">
+      <div><dt>Admitted</dt><dd>The Florida Bar, 1988</dd></div>
+      <div><dt>Law school</dt><dd>Stetson University College of Law</dd></div>
+      <div><dt>Bar sections</dt><dd>Real Property, Probate and Trust · Business Law · Environmental and Land Use Law · Solo and Small Firm</dd></div>
+      <div><dt>Office</dt><dd>Downtown Brooksville</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="kind">
+  <div class="wrap">
+    <p class="over">Reviews</p>
+    <h2>What clients say</h2>
+    <div class="kind">
+      <blockquote><p>Great attorneys, helpful, gave us different avenues to go to complete our case. Ladies in office polite and will get back to you quickly if you have questions.</p><cite>Google review</cite></blockquote>
+      <blockquote><p>Answered all our questions in detail. Very helpful and informative. I would definitely refer to others!</p><cite>Google review</cite></blockquote>
+      <blockquote><p>Excellent job on helping with the affairs of my father's estate. I highly recommend.</p><cite>Google review</cite></blockquote>
+      <blockquote><p>Good communication, efficient, effective, on time, fair price.</p><cite>Google review</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="over">Contact</p>
+      <h2>Talk with the firm</h2>
+      <p>Call to set up a consultation, or send a short email with the best number to reach you.</p>
+      <a class="btn" href="tel:+13527965123">Call 352-796-5123</a>
+    </div>
+    <div class="box">
+      <div><span>Phone</span><a href="tel:+13527965123">352-796-5123</a></div>
+      <div><span>Email</span><a href="mailto:dwj@djohnstonlaw.com">dwj@djohnstonlaw.com</a></div>
+      <div><span>Office</span>29 S Brooksville Ave<br>Brooksville, FL 34601</div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of Johnston &amp; Sasser, P.A. This page is not legal advice.</div></footer>
+
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>J. Daniel Marsee, P.A. · Family Law, Mediation and Wills · Lake City, Florida</title>
+<meta name="description" content="J. Daniel Marsee, P.A., on East Duval Street in Lake City. Family law, mediation, adoption and wills for Columbia County families.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--sage:#5d7158;--moss:#3e4f3b;--plum:#6d3b4c;--cream:#f7f3ea;--oat:#ece4d4;--ink:#22261f;--soft:#5e6259;--line:#dcd4c3}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:var(--cream);color:var(--ink);font:400 17px/1.72 "Mulish",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Lora",Georgia,serif;font-weight:600;line-height:1.14;margin:0}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 26px}
+  .pre{font-size:12.5px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--plum);margin:0 0 12px}
+
+  .nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;padding-bottom:22px}
+  .mark{text-decoration:none;font-family:"Lora",serif;font-weight:600;font-size:24px;color:var(--moss)}
+  .mark span{display:block;font-family:"Mulish",sans-serif;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+  .nav nav{display:flex;gap:26px;align-items:center;font-weight:600;font-size:15px}
+  .nav nav a{text-decoration:none}
+  .nav nav .call{background:var(--plum);color:#fff;padding:9px 16px;border-radius:999px;white-space:nowrap}
+
+  .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:30px;padding-bottom:90px}
+  .hero h1{font-size:clamp(36px,4.5vw,56px);color:var(--moss)}
+  .hero h1 i{font-style:italic;color:var(--plum);font-weight:500}
+  .hero p{color:var(--soft);font-size:18.5px;margin:22px 0 32px;max-width:500px}
+  .pic{aspect-ratio:4/5;border-radius:220px 220px 8px 8px;background:var(--sage) url("https://images.unsplash.com/photo-1781988116622-28da9b140957?w=1100&q=70&auto=format&fit=crop") center/cover no-repeat}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px;background:var(--moss);color:#fff}
+  .btn:hover{background:#2f3d2c}
+  .btn.soft{background:transparent;color:var(--moss);border:1.5px solid var(--moss);margin-left:10px}
+
+  section{padding:92px 0}
+  h2{font-size:clamp(32px,4vw,48px);color:var(--moss)}
+  .lede{color:var(--soft);max-width:620px;margin:14px 0 0}
+
+  #help{background:var(--oat)}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:46px}
+  .grid div{background:var(--cream);padding:32px 32px 30px;border-radius:8px}
+  .grid h3{font-size:26px;color:var(--moss);margin-bottom:8px}
+  .grid p{margin:0;color:var(--soft)}
+  .grid .main{background:var(--sage);color:#fff;grid-row:span 2;display:flex;flex-direction:column;justify-content:flex-end}
+  .grid .main h3{color:#fff;font-size:32px}
+  .grid .main p{color:rgba(255,255,255,.86)}
+  .grid .main ul{margin:16px 0 0;padding-left:18px;color:rgba(255,255,255,.86)}
+
+  #start .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+  .path div{display:grid;grid-template-columns:60px 1fr;gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
+  .path div:first-child{padding-top:0}
+  .path b{font-family:"Lora",serif;font-style:italic;font-weight:500;font-size:34px;color:var(--plum);line-height:1}
+  .path h3{font-size:22px;color:var(--moss);margin-bottom:4px}
+  .path p{margin:0;color:var(--soft)}
+
+  #about{background:var(--moss);color:#fff}
+  #about h2{color:#fff}
+  #about .pre{color:#e7c3cf}
+  #about .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:start}
+  #about p{color:rgba(255,255,255,.84)}
+  .list div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+  .list span{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#e7c3cf}
+
+  .rv{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 56px;margin-top:44px}
+  .rv blockquote{margin:0;padding-top:18px;border-top:2px solid var(--plum)}
+  .rv p{margin:0;font-family:"Lora",serif;font-size:21px;line-height:1.5;color:var(--ink)}
+  .rv cite{display:block;margin-top:10px;font-style:normal;font-size:13.5px;color:var(--soft)}
+
+  #contact{background:var(--oat)}
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:var(--soft)}
+  .ct{background:var(--cream);border-radius:8px;padding:12px 30px}
+  .ct div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .ct div:last-child{border-bottom:0}
+  .ct span{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--plum)}
+  .ct a{text-decoration:none;border-bottom:1.5px solid var(--plum)}
+
+  footer{padding:24px 0 30px;font-size:13.5px;color:var(--soft)}
+
+  @media (max-width:900px){
+    .nav nav a:not(.call){display:none}
+    .mark{font-size:20px}
+    .hero .wrap{grid-template-columns:1fr;gap:30px;padding-bottom:60px}
+    .pic{aspect-ratio:auto;height:280px;border-radius:140px 140px 8px 8px;order:-1}
+    .btn.soft{margin:12px 0 0}
+    section{padding:64px 0}
+    .grid{grid-template-columns:1fr}
+    .grid .main{grid-row:auto}
+    #start .wrap,#about .wrap,.rv,#contact .wrap{grid-template-columns:1fr;gap:30px}
+  }
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="wrap">
+    <a class="mark" href="#">J. Daniel Marsee, P.A.<span>Lake City, Florida</span></a>
+    <nav>
+      <a href="#help">Practice</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="call" href="tel:+13867582080">386-758-2080</a>
+    </nav>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="pre">Family law · Mediation · Wills</p>
+      <h1>Steady help with divorce, custody and <i>family</i> plans.</h1>
+      <p>Daniel Marsee has practiced law in Florida since 1981 and helps Columbia County families with divorce, custody, adoption, mediation and wills.</p>
+      <a class="btn" href="tel:+13867582080">Call 386-758-2080</a><a class="btn soft" href="#start">How to get started</a>
+    </div>
+    <div class="pic" role="img" aria-label="A large oak tree standing in a field of wildflowers"></div>
+  </div>
+</div>
+
+<section id="help">
+  <div class="wrap">
+    <p class="pre">Practice</p>
+    <h2>How he can help</h2>
+    <p class="lede">A one-attorney practice on East Duval Street, so you work with the lawyer who knows your file.</p>
+    <div class="grid">
+      <div class="main">
+        <h3>Family law</h3>
+        <p>Help with the family matters that bring most people through the door.</p>
+        <ul>
+          <li>Divorce</li>
+          <li>Child custody and paternity</li>
+          <li>Adoption</li>
+        </ul>
+      </div>
+      <div><h3>Mediation</h3><p>A neutral way to work through a dispute and reach an agreement without a long fight in court.</p></div>
+      <div><h3>Wills</h3><p>Simple, clear wills so your wishes are written down and your family knows the plan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div>
+      <p class="pre">Getting started</p>
+      <h2>What the first steps look like</h2>
+      <p class="lede">Family cases feel overwhelming at first. A clear starting point helps.</p>
+    </div>
+    <div class="path">
+      <div><b>1</b><div><h3>Call the office</h3><p>Call 386-758-2080 and share a little about your situation.</p></div></div>
+      <div><b>2</b><div><h3>Gather your papers</h3><p>Bring any court orders, filings, letters or prior agreements you have.</p></div></div>
+      <div><b>3</b><div><h3>Sit down together</h3><p>Talk through your goals, your options and how the process works.</p></div></div>
+      <div style="border-bottom:0"><b>4</b><div><h3>Know the next step</h3><p>Leave with a plan and a clear idea of what comes next.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="pre">About</p>
+      <h2>J. Daniel Marsee</h2>
+      <p style="margin-top:22px">Daniel Marsee earned his law degree at the University of Florida Levin College of Law and was admitted to The Florida Bar in 1981. His practice, J. Daniel Marsee, P.A., is on East Duval Street in Lake City.</p>
+      <p>Clients describe him as personable, knowledgeable and pleasant to work with. One client mentions the office itself, in an older house that anyone who likes classic architecture will appreciate.</p>
+    </div>
+    <div class="list">
+      <div><span>Admitted</span>The Florida Bar, 1981</div>
+      <div><span>Law school</span>University of Florida</div>
+      <div><span>Practice</span>Family, adoption, mediation, wills, civil litigation</div>
+      <div style="border-bottom:0"><span>Office</span>Lake City, Columbia County</div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="pre">Reviews</p>
+    <h2>What clients say</h2>
+    <div class="rv">
+      <blockquote><p>Mr Marsee was a good attorney. Was able to accomplish everything I requested. He was a very pleasant person, which made everything easier to deal with.</p><cite>Google review</cite></blockquote>
+      <blockquote><p>Friendly helpful law office, so grateful to Mr Daniel Marsee.</p><cite>Google review</cite></blockquote>
+      <blockquote><p>Mr Marsee is a personable and seems very knowledgeable.</p><cite>Google review</cite></blockquote>
+      <blockquote><p>I have had the pleasure to work with him for a few years.</p><cite>Google review</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="pre">Contact</p>
+      <h2>Talk with Daniel Marsee</h2>
+      <p>Call to set up a time to talk, or send a short email with the best number to reach you. Please keep private details for your meeting.</p>
+      <a class="btn" href="tel:+13867582080">Call 386-758-2080</a>
+    </div>
+    <div class="ct">
+      <div><span>Phone</span><a href="tel:+13867582080">386-758-2080</a></div>
+      <div><span>Email</span><a href="mailto:marseedan@gmail.com">marseedan@gmail.com</a></div>
+      <div><span>Office</span>636 E Duval St, Suite B<br>Lake City, FL 32055</div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of J. Daniel Marsee, P.A. This page is not legal advice.</div></footer>
+
+</body>
+</html>
