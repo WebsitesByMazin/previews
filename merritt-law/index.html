@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>John I. Merritt, Attorney at Law · Eustis, Florida</title>
+<meta name="description" content="John I. Merritt, attorney on East Orange Avenue in Eustis. Probate, family law and real property matters, with more than fifty years in practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1e3550;--night:#13233a;--lake:#4d7ea0;--mist:#eef3f6;--white:#fcfdfd;--brass:#a88a4f;--ink:#1c232b;--soft:#56616c;--line:#d6dfe6}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:var(--white);color:var(--ink);font:400 17px/1.72 "Karla",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 26px}
+  .eb{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin:0 0 12px}
+
+  header{border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding-top:26px;padding-bottom:20px}
+  .mark{text-decoration:none;font-family:"Cormorant Garamond",serif;font-size:32px;font-weight:700;color:var(--navy)}
+  .mark span{font-family:"Karla",sans-serif;font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-left:12px}
+  nav{display:flex;gap:26px;font-weight:500;font-size:15.5px}
+  nav a{text-decoration:none}
+  nav .tel{color:var(--lake);font-weight:700}
+
+  .top{position:relative;height:500px;background:var(--night) url("https://images.unsplash.com/photo-1708925373367-3015297c4f12?w=1900&q=70&auto=format&fit=crop") center 60%/cover no-repeat}
+  .top .box{position:absolute;left:max(26px,calc((100vw - 1080px)/2 + 26px));bottom:-60px;width:min(600px,calc(100% - 52px));background:var(--white);padding:44px 46px 40px;box-shadow:0 18px 40px rgba(19,35,58,.12)}
+  .top h1{font-size:clamp(36px,4.4vw,54px);color:var(--night)}
+  .top p{color:var(--soft);margin:18px 0 28px;font-size:18px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 24px;background:var(--navy);color:#fff}
+  .btn:hover{background:var(--night)}
+  .btn.line{background:transparent;color:var(--navy);border:1.5px solid var(--navy);margin-left:10px}
+
+  section{padding:96px 0}
+  .first{padding-top:150px}
+  h2{font-size:clamp(34px,4vw,50px);color:var(--night)}
+  .sub{color:var(--soft);max-width:620px;margin:14px 0 0}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:48px;border:1px solid var(--line)}
+  .two div{padding:34px 34px 30px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .two div:nth-child(2n){border-right:0}
+  .two div:nth-last-child(-n+2){border-bottom:0}
+  .two h3{font-size:30px;color:var(--navy);margin-bottom:8px}
+  .two p{margin:0;color:var(--soft)}
+
+  #begin{background:var(--mist)}
+  .row4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:46px}
+  .row4 div{background:var(--white);padding:28px 24px;border-top:3px solid var(--lake)}
+  .row4 b{display:block;font-family:"Cormorant Garamond",serif;font-size:20px;color:var(--brass);margin-bottom:6px}
+  .row4 h3{font-size:24px;color:var(--night);margin-bottom:6px}
+  .row4 p{margin:0;color:var(--soft);font-size:16px}
+
+  #about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+  .years{background:var(--navy);color:#fff;padding:40px 34px}
+  .years strong{display:block;font-family:"Cormorant Garamond",serif;font-size:72px;line-height:1;color:#e3cf9f}
+  .years p{margin:10px 0 0;color:rgba(255,255,255,.8)}
+  .years ul{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.18)}
+  .years li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15.5px}
+  #about p.t{color:var(--soft)}
+
+  #reviews{border-top:1px solid var(--line)}
+  .q{display:grid;grid-template-columns:repeat(2,1fr);gap:34px 60px;margin-top:44px}
+  .q p{margin:0;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;line-height:1.35;color:var(--night)}
+  .q span{display:block;margin-top:8px;font-size:13.5px;color:var(--soft)}
+
+  #contact{background:var(--night);color:#fff}
+  #contact h2{color:#fff}
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:rgba(255,255,255,.8)}
+  #contact .btn{background:#fff;color:var(--night)}
+  .det div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+  .det div:last-child{border-bottom:0}
+  .det span{display:block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#e3cf9f}
+  .det a{text-decoration:none;border-bottom:1px solid var(--lake)}
+
+  footer{padding:24px 0 28px;font-size:13.5px;color:var(--soft);text-align:center}
+
+  @media (max-width:900px){
+    .mark{font-size:26px}
+    .mark span{display:block;margin:2px 0 0}
+    nav a:not(.tel){display:none}
+    .top{height:260px}
+    .top .box{position:static;width:auto;box-shadow:none;padding:38px 26px 0}
+    .btn.line{margin:12px 0 0}
+    section{padding:64px 0}
+    .first{padding-top:64px}
+    .two,.row4,#about .wrap,.q,#contact .wrap{grid-template-columns:1fr;gap:28px}
+    .two{gap:0}
+    .two div{border-right:0;border-bottom:1px solid var(--line)}
+    .two div:nth-last-child(-n+2){border-bottom:1px solid var(--line)}
+    .two div:last-child{border-bottom:0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#">John I. Merritt<span>Attorney at Law · Eustis</span></a>
+    <nav>
+      <a href="#practice">Practice</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:+13523572932">352-357-2932</a>
+    </nav>
+  </div>
+</header>
+
+<div class="top" role="img" aria-label="A quiet Florida lake framed by trees at dusk">
+  <div class="box">
+    <p class="eb">Lake County, Florida</p>
+    <h1>Good, honest advice from a lawyer with more than fifty years of practice.</h1>
+    <p>John Merritt has practiced law in Florida since 1970. His Eustis office helps families with probate, family matters and property questions.</p>
+    <a class="btn" href="tel:+13523572932">Call 352-357-2932</a><a class="btn line" href="#begin">Getting started</a>
+  </div>
+</div>
+
+<section id="practice" class="first">
+  <div class="wrap">
+    <p class="eb">Practice</p>
+    <h2>Where he can help</h2>
+    <p class="sub">The matters families in Eustis and the rest of Lake County bring to his office most.</p>
+    <div class="two">
+      <div><h3>Probate and estates</h3><p>Guidance for families settling a loved one's estate, from the first questions through the court process.</p></div>
+      <div><h3>Family law</h3><p>Advice and representation for family matters, given plainly so you understand your choices.</p></div>
+      <div><h3>Deeds and property</h3><p>Help with deeds and other real property paperwork, handled with care.</p></div>
+      <div><h3>Legal advice</h3><p>A place to bring a legal question and get a straight answer, whether you're a new client or one of many years.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="begin">
+  <div class="wrap">
+    <p class="eb">Getting started</p>
+    <h2>How to get started</h2>
+    <p class="sub">The staff will help you from the first call.</p>
+    <div class="row4">
+      <div><b>One</b><h3>Call</h3><p>Call 352-357-2932 and share a little about your situation.</p></div>
+      <div><b>Two</b><h3>Visit</h3><p>Meet at the office at 1500 East Orange Avenue in Eustis.</p></div>
+      <div><b>Three</b><h3>Bring papers</h3><p>Wills, deeds, court notices or letters about the matter.</p></div>
+      <div><b>Four</b><h3>Next steps</h3><p>Leave with honest advice and a clear sense of what comes next.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="years">
+      <strong>1970</strong>
+      <p>Member of The Florida Bar since 1970</p>
+      <ul>
+        <li>University of Florida College of Law</li>
+        <li>Probate, family and property matters</li>
+        <li>1500 E Orange Ave, Eustis</li>
+      </ul>
+    </div>
+    <div>
+      <p class="eb">About</p>
+      <h2>John I. Merritt</h2>
+      <p class="t" style="margin-top:22px">John Merritt earned his law degree at the University of Florida and has been a member of The Florida Bar since 1970. His practice is on East Orange Avenue in Eustis.</p>
+      <p class="t">Clients describe him as a very honest man who gives good advice, and many have kept him as their attorney for a long time. They also mention a friendly, helpful office staff who make the process easier.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="eb">Reviews</p>
+    <h2>What clients say</h2>
+    <div class="q">
+      <div><p>Mr. Merritt is a very honest man. He has advised me a couple times and has been very helpful.</p><span>Google review</span></div>
+      <div><p>John has been my attorney for a long time.</p><span>Google review</span></div>
+      <div><p>Good honest advice.</p><span>Google review</span></div>
+      <div><p>Great staff! Always willing to help!</p><span>Google review</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="eb">Contact</p>
+      <h2>Talk with John Merritt</h2>
+      <p>Call the office to set up a visit, or send a short email with the best number to reach you.</p>
+      <a class="btn" href="tel:+13523572932">Call 352-357-2932</a>
+    </div>
+    <div class="det">
+      <div><span>Phone</span><a href="tel:+13523572932">352-357-2932</a></div>
+      <div><span>Email</span><a href="mailto:johnimerritt@embarqmail.com">johnimerritt@embarqmail.com</a></div>
+      <div><span>Office</span>1500 E Orange Ave<br>Eustis, FL 32726</div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of John I. Merritt. This page is not legal advice.</div></footer>
+
+</body>
+</html>

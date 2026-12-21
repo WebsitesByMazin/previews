@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jeffrey A. Berndt, Attorney at Law · Columbus, Ohio</title>
+<meta name="description" content="Jeffrey A. Berndt, criminal defense attorney on South High Street in Columbus. Criminal defense in state and federal court, and gun rights restoration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--char:#1d1f22;--slate:#2b2f34;--brick:#a5432c;--rust:#c45a3c;--bone:#f4f1ec;--paper:#fbfaf7;--ink:#1b1c1e;--soft:#5c6066;--line:#dedad2}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:var(--paper);color:var(--ink);font:400 16.5px/1.7 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Archivo Narrow","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.005em}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 26px}
+  .lbl{font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--rust);margin:0 0 12px}
+
+  header{background:var(--char);color:#fff}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
+  .nm{text-decoration:none;font-family:"Archivo Narrow",sans-serif;font-size:27px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+  .nm span{color:var(--rust)}
+  nav{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500}
+  nav a{text-decoration:none;color:#d9d6d0}
+  nav .tel{background:var(--brick);color:#fff;padding:9px 16px;font-weight:600}
+
+  .hero{background:var(--char) url("https://images.unsplash.com/photo-1578455451341-4abd1a00567e?w=1900&q=70&auto=format&fit=crop") center/cover no-repeat;position:relative}
+  .hero::before{content:"";position:absolute;inset:0;background:rgba(20,21,24,.72)}
+  .hero .wrap{position:relative;padding-top:120px;padding-bottom:110px;color:#fff}
+  .hero h1{font-size:clamp(44px,6vw,80px);text-transform:uppercase;max-width:800px}
+  .hero p{font-size:19px;color:#e6e2dc;max-width:600px;margin:24px 0 34px}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 26px;background:var(--brick);color:#fff}
+  .btn:hover{background:var(--rust)}
+  .btn.w{background:transparent;border:1.5px solid #fff;margin-left:10px}
+
+  section{padding:90px 0}
+  h2{font-size:clamp(34px,4.4vw,56px);color:var(--char);text-transform:uppercase}
+  .sub{color:var(--soft);max-width:620px;margin:14px 0 0}
+
+  .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border-left:1px solid var(--line)}
+  .cols div{padding:6px 30px 10px;border-right:1px solid var(--line)}
+  .cols b{display:block;font-family:"Archivo Narrow",sans-serif;font-size:15px;letter-spacing:.14em;color:var(--rust);margin-bottom:10px}
+  .cols h3{font-size:30px;text-transform:uppercase;margin-bottom:10px}
+  .cols p{margin:0;color:var(--soft)}
+
+  #steps{background:var(--bone)}
+  #steps .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+  .st{margin:0;padding:0;list-style:none}
+  .st li{display:grid;grid-template-columns:70px 1fr;padding:20px 0;border-bottom:1px solid var(--line)}
+  .st li:first-child{padding-top:0}
+  .st li:last-child{border-bottom:0}
+  .st span{font-family:"Archivo Narrow",sans-serif;font-size:40px;font-weight:700;color:var(--brick);line-height:1}
+  .st h3{font-size:24px;text-transform:uppercase;margin-bottom:4px}
+  .st p{margin:0;color:var(--soft)}
+
+  #about .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:start}
+  #about p{color:var(--soft)}
+  .panel{background:var(--slate);color:#fff;padding:34px}
+  .panel div{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+  .panel div:last-child{border-bottom:0}
+  .panel span{display:block;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#e28a6d}
+
+  #reviews{background:var(--char);color:#fff}
+  #reviews h2{color:#fff}
+  .rq{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+  .rq div{border-top:3px solid var(--brick);padding-top:20px}
+  .rq p{margin:0;font-size:19px;line-height:1.55;color:#f0ede8}
+  .rq cite{display:block;margin-top:12px;font-style:normal;font-size:13px;color:#a9a6a0}
+
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:var(--soft)}
+  .det{border:2px solid var(--char);padding:8px 30px}
+  .det div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .det div:last-child{border-bottom:0}
+  .det span{display:block;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--rust)}
+  .det a{text-decoration:none;border-bottom:1px solid var(--rust)}
+
+  footer{background:var(--bone);padding:24px 0;font-size:13.5px;color:var(--soft);text-align:center}
+
+  @media (max-width:900px){
+    .nm{font-size:22px}
+    nav a:not(.tel){display:none}
+    .hero .wrap{padding-top:70px;padding-bottom:64px}
+    .btn.w{margin:12px 0 0}
+    section{padding:62px 0}
+    .cols,#steps .wrap,#about .wrap,.rq,#contact .wrap{grid-template-columns:1fr;gap:28px}
+    .cols{border-left:0;gap:0}
+    .cols div{border-right:0;border-bottom:1px solid var(--line);padding:22px 0}
+    .cols div:last-child{border-bottom:0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="nm" href="#">Jeffrey A. <span>Berndt</span></a>
+    <nav>
+      <a href="#practice">Practice</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:+16143719300">614-371-9300</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" role="img" aria-label="Downtown Columbus, Ohio">
+  <div class="wrap">
+    <p class="lbl" style="color:#e28a6d">Criminal defense · Columbus, Ohio</p>
+    <h1>Straight answers when you're facing a charge.</h1>
+    <p>Jeff Berndt defends people in criminal cases in Columbus and helps clients restore their gun rights. Clients say he tells them the truth about their case, without sugarcoating, and then fights for the best result.</p>
+    <a class="btn" href="tel:+16143719300">Call 614-371-9300</a><a class="btn w" href="#steps">What to do first</a>
+  </div>
+</div>
+
+<section id="practice">
+  <div class="wrap">
+    <p class="lbl">Practice</p>
+    <h2>How he can help</h2>
+    <p class="sub">An office on South High Street, close to the Franklin County courts.</p>
+    <div class="cols">
+      <div><b>01</b><h3>Criminal defense</h3><p>Defense for misdemeanor and felony charges, with honest advice from the first meeting.</p></div>
+      <div><b>02</b><h3>Federal cases</h3><p>He has been on the list of lawyers the federal court in Columbus appoints to defend people in federal criminal cases.</p></div>
+      <div><b>03</b><h3>Gun rights restoration</h3><p>Help for people who want to get their right to own a firearm back after a past case.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="steps">
+  <div class="wrap">
+    <div>
+      <p class="lbl">Getting started</p>
+      <h2>What to do first</h2>
+      <p class="sub">The sooner you talk with a lawyer, the more options you usually have.</p>
+    </div>
+    <ul class="st">
+      <li><span>1</span><div><h3>Call the office</h3><p>Call 614-371-9300 and briefly explain what happened.</p></div></li>
+      <li><span>2</span><div><h3>Meet with Jeff</h3><p>Sit down at the office on South High Street.</p></div></li>
+      <li><span>3</span><div><h3>Bring your paperwork</h3><p>Citations, court notices, bond papers, or old case records for a gun rights matter.</p></div></li>
+      <li><span>4</span><div><h3>Get the honest picture</h3><p>Hear where your case stands and what can be done about it.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="lbl">About</p>
+      <h2>Jeffrey A. Berndt</h2>
+      <p style="margin-top:22px">Jeff Berndt practices criminal defense in Columbus. He has been part of the Criminal Justice Act panel for the U.S. District Court for the Southern District of Ohio in Columbus, the group of private lawyers the court appoints in federal criminal cases.</p>
+      <p>His clients describe him as direct and straightforward. They say he treats their families with patience and compassion during a difficult time, answers their questions, and explains every step.</p>
+    </div>
+    <div class="panel">
+      <div><span>Focus</span>Criminal defense</div>
+      <div><span>Also</span>Gun rights restoration</div>
+      <div><span>Federal panel</span>CJA panel, Southern District of Ohio</div>
+      <div><span>Office</span>536 S High St, Columbus</div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="lbl" style="color:#e28a6d">Reviews</p>
+    <h2>What clients say</h2>
+    <div class="rq">
+      <div><p>Jeff is an absolute beast of an attorney! He retained my gun rights back in 2023 and recently helped me with something else in 2025 and both were wins!</p><cite>Google review</cite></div>
+      <div><p>From the very beginning, he treated my family with kindness, patience, and genuine compassion during a very difficult time.</p><cite>Google review</cite></div>
+      <div><p>If you want an attorney that's going to sugarcoat, find someone else.</p><cite>Google review</cite></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="lbl">Contact</p>
+      <h2>Talk with Jeff Berndt</h2>
+      <p>Call the office to talk about your case, or send an email with a short description and the best number to reach you.</p>
+      <a class="btn" href="tel:+16143719300">Call 614-371-9300</a>
+    </div>
+    <div class="det">
+      <div><span>Phone</span><a href="tel:+16143719300">614-371-9300</a></div>
+      <div><span>Email</span><a href="mailto:jberndt84@yahoo.com">jberndt84@yahoo.com</a></div>
+      <div><span>Office</span>536 S High St<br>Columbus, OH 43215</div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of Jeffrey A. Berndt. This page is not legal advice.</div></footer>
+
+</body>
+</html>

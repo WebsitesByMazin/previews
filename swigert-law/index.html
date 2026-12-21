@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Brett L. Swigert, P.A. · Eustis, Florida</title>
+<meta name="description" content="Brett L. Swigert, P.A., at the Lake Eustis Professional Center. Wills, trusts, estate planning, probate, guardianship, elder law, real estate and mediation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--teal:#1f4d4a;--deep:#143533;--peel:#d9822b;--cream:#fbf8f2;--sand:#f3ecdf;--ink:#1d2423;--soft:#58625f;--line:#e1d9ca}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:var(--cream);color:var(--ink);font:400 16.5px/1.72 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Lora",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 26px}
+  .pre{font-size:12.5px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--peel);margin:0 0 12px}
+
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+  .brand{text-decoration:none;display:flex;align-items:center;gap:14px}
+  .brand i{width:44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-style:normal;font-family:"Lora",serif;font-size:19px;font-weight:600}
+  .brand b{font-family:"Lora",serif;font-size:23px;font-weight:600;color:var(--deep);display:block;line-height:1.1}
+  .brand small{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+  nav{display:flex;gap:26px;align-items:center;font-weight:600;font-size:15px}
+  nav a{text-decoration:none}
+  nav .tel{border:1.5px solid var(--teal);padding:8px 14px;color:var(--teal)}
+
+  .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:30px;padding-bottom:84px}
+  .hero h1{font-size:clamp(36px,4.3vw,54px);color:var(--deep)}
+  .hero p{color:var(--soft);font-size:18px;margin:20px 0 30px;max-width:500px}
+  .photo{height:460px;background:var(--teal) url("https://images.unsplash.com/photo-1735343152027-9d9f6de0f7bf?w=1300&q=70&auto=format&fit=crop") center/cover no-repeat;border-radius:0 120px 0 0}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 24px;background:var(--teal);color:#fff}
+  .btn:hover{background:var(--deep)}
+  .more{display:inline-block;margin-left:18px;font-weight:700;color:var(--teal);text-decoration:none;border-bottom:2px solid var(--peel)}
+
+  section{padding:92px 0}
+  h2{font-size:clamp(30px,3.7vw,46px);color:var(--deep)}
+  .sub{color:var(--soft);max-width:620px;margin:14px 0 0}
+
+  #practice{background:var(--sand)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+  .cell{background:var(--cream);padding:30px 28px}
+  .cell h3{font-size:23px;color:var(--teal);margin-bottom:8px}
+  .cell p{margin:0;color:var(--soft)}
+  .also{margin-top:28px;color:var(--soft)}
+  .also b{color:var(--ink)}
+
+  #begin .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px}
+  .tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+  .tl li{position:relative;padding:0 0 30px 32px}
+  .tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--peel)}
+  .tl li:last-child{padding-bottom:0}
+  .tl h3{font-size:21px;color:var(--deep);margin-bottom:4px}
+  .tl p{margin:0;color:var(--soft)}
+
+  #about{background:var(--teal);color:#fff}
+  #about h2{color:#fff}
+  #about .pre{color:#f2b778}
+  #about .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:start}
+  #about p{color:rgba(255,255,255,.82)}
+  .cred div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+  .cred div:last-child{border-bottom:0}
+  .cred span{display:block;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#f2b778}
+
+  .quotes{display:grid;grid-template-columns:1.3fr 1fr;gap:26px;margin-top:44px}
+  .quotes figure{margin:0;padding:30px;border:1px solid var(--line);background:#fff}
+  .quotes figure.big{grid-row:span 2;background:var(--sand);border:0}
+  .quotes blockquote{margin:0;font-family:"Lora",serif;font-style:italic;font-size:21px;line-height:1.5;color:var(--deep)}
+  .quotes figure.big blockquote{font-size:25px}
+  .quotes figcaption{margin-top:12px;font-size:13.5px;color:var(--soft)}
+
+  #contact{background:var(--sand)}
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  #contact p{color:var(--soft)}
+  .det{background:var(--cream);padding:8px 30px}
+  .det div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .det div:last-child{border-bottom:0}
+  .det span{display:block;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--peel)}
+  .det a{text-decoration:none;border-bottom:1px solid var(--teal)}
+
+  footer{padding:24px 0;font-size:13.5px;color:var(--soft);text-align:center}
+
+  @media (max-width:900px){
+    nav a:not(.tel){display:none}
+    .brand b{font-size:20px}
+    .hero .wrap{grid-template-columns:1fr;gap:30px;padding-bottom:56px}
+    .photo{height:240px;border-radius:0 70px 0 0;order:-1}
+    .more{margin:14px 0 0;display:table}
+    section{padding:62px 0}
+    .grid,#begin .wrap,#about .wrap,.quotes,#contact .wrap{grid-template-columns:1fr;gap:28px}
+    .quotes figure.big{grid-row:auto}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#"><i>BS</i><span><b>Brett L. Swigert, P.A.</b><small>Attorney at Law · Eustis</small></span></a>
+    <nav>
+      <a href="#practice">Practice</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:+13523570770">352-357-0770</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="pre">Wills · Trusts · Probate</p>
+      <h1>Plan ahead for the people you love, with an attorney who listens.</h1>
+      <p>Brett Swigert has practiced law in Florida since 1991. From the Lake Eustis Professional Center, he helps families with wills, trusts, estate planning and probate, and with the property and guardianship questions that come with them.</p>
+      <a class="btn" href="tel:+13523570770">Call 352-357-0770</a><a class="more" href="#begin">How to get started</a>
+    </div>
+    <div class="photo" role="img" aria-label="An orange tree heavy with ripe fruit"></div>
+  </div>
+</div>
+
+<section id="practice">
+  <div class="wrap">
+    <p class="pre">Practice</p>
+    <h2>How he can help</h2>
+    <p class="sub">Most of his work centers on protecting a family's plans, property and future.</p>
+    <div class="grid">
+      <div class="cell"><h3>Wills and trusts</h3><p>Wills and trusts that put your wishes in writing and make things easier for your family later.</p></div>
+      <div class="cell"><h3>Estate planning</h3><p>A plan built around your family, with honest advice about the choices you have.</p></div>
+      <div class="cell"><h3>Probate</h3><p>Help for families settling an estate, including disputes over a will or trust.</p></div>
+      <div class="cell"><h3>Guardianship and elder law</h3><p>Guidance for families caring for an aging parent or a loved one who needs help making decisions.</p></div>
+      <div class="cell"><h3>Real estate</h3><p>Property matters, from deeds to the real estate side of an estate.</p></div>
+      <div class="cell"><h3>Mediation</h3><p>A calmer path for working out disagreements without a long fight in court.</p></div>
+    </div>
+    <p class="also"><b>Also:</b> contracts, corporate matters and civil litigation.</p>
+  </div>
+</section>
+
+<section id="begin">
+  <div class="wrap">
+    <div>
+      <p class="pre">Getting started</p>
+      <h2>How to get started</h2>
+      <p class="sub">A first conversation is the easiest way to see where you stand.</p>
+    </div>
+    <ul class="tl">
+      <li><h3>Call the office</h3><p>Call 352-357-0770 and say a few words about what you need.</p></li>
+      <li><h3>Meet in Eustis</h3><p>Visit the office at the Lake Eustis Professional Center on County Road 452.</p></li>
+      <li><h3>Bring what you have</h3><p>An existing will or trust, deeds, account lists, or court papers.</p></li>
+      <li><h3>Leave with a plan</h3><p>Know what should be done, and in what order.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="pre">About</p>
+      <h2>Brett L. Swigert</h2>
+      <p style="margin-top:22px">Brett Swigert earned his law degree at Stetson University College of Law in 1990 and was admitted to The Florida Bar in 1991. Before law school he earned a business degree from the University of Florida and an MBA from Nova University.</p>
+      <p>Clients describe him as kind, knowledgeable and very approachable, an attorney who listens and gives practical advice.</p>
+    </div>
+    <div class="cred">
+      <div><span>Admitted</span>The Florida Bar, 1991<br>U.S. Supreme Court, 1995</div>
+      <div><span>Law school</span>Stetson University, J.D. 1990</div>
+      <div><span>Education</span>University of Florida, B.S.B.A.<br>Nova University, M.B.A.</div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="pre">Reviews</p>
+    <h2>What clients say</h2>
+    <div class="quotes">
+      <figure class="big"><blockquote>Brett Swigert handles our wills. He is knowledgeable, very approachable, listens and gives awesome advice.</blockquote><figcaption>Google review</figcaption></figure>
+      <figure><blockquote>Professional and knowledgeable. We were pleased.</blockquote><figcaption>Google review</figcaption></figure>
+      <figure><blockquote>He was very kind and efficient.</blockquote><figcaption>Client review</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="pre">Contact</p>
+      <h2>Talk with Brett Swigert</h2>
+      <p>Call the office to set up a time to meet, or send a short email with the best number to reach you.</p>
+      <a class="btn" href="tel:+13523570770">Call 352-357-0770</a>
+    </div>
+    <div class="det">
+      <div><span>Phone</span><a href="tel:+13523570770">352-357-0770</a></div>
+      <div><span>Email</span><a href="mailto:bswigertlaw@aol.com">bswigertlaw@aol.com</a></div>
+      <div><span>Office</span>Lake Eustis Professional Center<br>1231 County Road 452, Eustis, FL</div>
+      <div><span>Mail</span>PO Box 680, Eustis, FL 32727</div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of Brett L. Swigert, P.A. This page is not legal advice.</div></footer>
+
+</body>
+</html>
