@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Law Office of Lee Mercado · Family Law · New Smyrna Beach</title>
+<meta name="description" content="Lee Mercado, family law attorney on Canal Street in New Smyrna Beach. Divorce, custody, adoption and family mediation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--tide:#2f5d5a;--deep:#1e3d3b;--glass:#dfeae4;--foam:#f7faf7;--sun:#d9a441;--ink:#1f2a29;--soft:#566463;--line:#cfdcd5}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{margin:0;overflow-x:hidden;background:var(--foam);color:var(--ink);font:400 17px/1.72 "Work Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 26px}
+  .over{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--tide);margin:0 0 12px}
+
+  .top{background:var(--deep);color:#d9e8e2;font-size:14px}
+  .top .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px}
+  .top a{color:#fff;font-weight:600;text-decoration:none}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+  .brand{text-decoration:none}
+  .brand b{font-family:"DM Serif Display",serif;font-weight:400;font-size:28px;color:var(--deep);display:block;line-height:1.1}
+  .brand span{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+  nav{display:flex;gap:28px;font-weight:600;font-size:15px}
+  nav a{text-decoration:none}
+  nav a:hover{color:var(--tide)}
+
+  .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+  .hero .copy{background:var(--glass);padding:70px 56px 66px}
+  .hero h1{font-size:clamp(38px,4.4vw,56px);color:var(--deep)}
+  .hero h1 i{color:var(--tide)}
+  .hero p{color:var(--soft);font-size:18.5px;margin:20px 0 28px}
+  .hero .img{min-height:460px;background:var(--tide) url("https://images.unsplash.com/photo-1623008419390-081c706a60d4?w=1400&q=70&auto=format&fit=crop") center/cover no-repeat}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:30px;background:var(--tide);color:#fff;margin:0 10px 10px 0}
+  .btn:hover{background:var(--deep)}
+  .btn.o{background:transparent;border:1.5px solid var(--tide);color:var(--tide)}
+
+  section{padding:94px 0}
+  h2{font-size:clamp(32px,3.8vw,46px);color:var(--deep)}
+  .note{color:var(--soft);max-width:620px;margin:14px 0 0}
+
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:46px}
+  .cards div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:28px 24px}
+  .cards div:first-child{background:var(--deep);color:#eaf3ef;border-color:var(--deep)}
+  .cards div:first-child h3{color:#fff}
+  .cards div:first-child p{color:rgba(234,243,239,.82)}
+  .cards h3{font-size:25px;color:var(--deep);margin-bottom:8px}
+  .cards p{margin:0;color:var(--soft);font-size:16px}
+
+  #steps{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  #steps .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px}
+  .tl{margin:0;padding:0;list-style:none;border-left:2px solid var(--line)}
+  .tl li{position:relative;padding:0 0 28px 30px}
+  .tl li:before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--sun)}
+  .tl h3{font-size:22px;color:var(--deep);margin-bottom:4px}
+  .tl p{margin:0;color:var(--soft)}
+
+  #about .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:66px;align-items:start}
+  #about p{color:var(--soft)}
+  .facts{background:var(--glass);border-radius:6px;padding:32px}
+  .facts dt{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--tide);margin-top:16px}
+  .facts dt:first-child{margin-top:0}
+  .facts dd{margin:3px 0 0}
+
+  #reviews{background:var(--deep);color:#eaf3ef}
+  #reviews h2{color:#fff}
+  #reviews .over{color:var(--sun)}
+  .rv{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:42px}
+  .rv figure{margin:0;border-top:1px solid rgba(255,255,255,.25);padding-top:20px}
+  .rv blockquote{margin:0;font-family:"DM Serif Display",serif;font-size:22px;line-height:1.4}
+  .rv figcaption{margin-top:10px;font-size:13.5px;color:rgba(234,243,239,.7)}
+
+  #contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  #contact p{color:var(--soft)}
+  .info{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 30px}
+  .info div{padding:18px 0;border-bottom:1px solid var(--line)}
+  .info div:last-child{border-bottom:0}
+  .info span{display:block;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--tide)}
+  .info a{text-decoration:none;border-bottom:1px solid var(--sun)}
+
+  footer{padding:24px 0;text-align:center;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+
+  @media (max-width:960px){
+    .top .hide{display:none}
+    nav a:not(.ph){display:none}
+    .hero .wrap{grid-template-columns:1fr;padding:0}
+    .hero .img{min-height:240px;order:-1}
+    .hero .copy{padding:42px 26px 48px}
+    section{padding:64px 0}
+    .cards{grid-template-columns:1fr 1fr}
+    #steps .wrap,#about .wrap,#contact .wrap,.rv{grid-template-columns:1fr;gap:30px}
+  }
+  @media (max-width:560px){.cards{grid-template-columns:1fr}.brand b{font-size:23px}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap"><span class="hide">500 Canal Street · New Smyrna Beach</span><a href="tel:+13862699799">Call 386-269-9799</a></div></div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#"><b>Lee Mercado</b><span>Family Law &amp; Mediation</span></a>
+    <nav>
+      <a href="#practice">Practice</a>
+      <a href="#steps">Getting started</a>
+      <a href="#about">About</a>
+      <a class="ph" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="copy">
+      <p class="over">Canal Street · New Smyrna Beach</p>
+      <h1>A strong advocate for you and your family, <i>right here in town</i>.</h1>
+      <p>Lee Mercado has been a Florida attorney since 1994. She guides people through divorce, custody, adoption and family mediation, and she stays in your corner until it's settled.</p>
+      <a class="btn" href="tel:+13862699799">Call 386-269-9799</a><a class="btn o" href="#steps">How to get started</a>
+    </div>
+    <div class="img" role="img" aria-label="A wide sandy beach and the ocean under a clear blue sky"></div>
+  </div>
+</div>
+
+<section id="practice">
+  <div class="wrap">
+    <p class="over">Practice</p>
+    <h2>Family law, handled with care</h2>
+    <p class="note">Whether your case calls for negotiation, mediation or the courtroom, you'll know what to expect at each step.</p>
+    <div class="cards">
+      <div><h3>Divorce</h3><p>Representation from the first filing to the final agreement, including the hard, drawn-out cases.</p></div>
+      <div><h3>Custody</h3><p>Parenting plans and time-sharing arrangements built around your children.</p></div>
+      <div><h3>Adoption</h3><p>Guidance through the legal steps of growing your family.</p></div>
+      <div><h3>Mediation</h3><p>A path to agreement that can save time, money and conflict.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="steps">
+  <div class="wrap">
+    <div>
+      <p class="over">Getting started</p>
+      <h2>Your first steps</h2>
+      <p class="note">Most people call feeling overwhelmed. That's normal, and it's where she starts.</p>
+    </div>
+    <ol class="tl">
+      <li><h3>Call the office</h3><p>Reach the office at 386-269-9799 and share a quick summary of your situation.</p></li>
+      <li><h3>Meet on Canal Street</h3><p>Sit down in downtown New Smyrna Beach and talk through your goals.</p></li>
+      <li><h3>Bring your paperwork</h3><p>Court papers, agreements and financial records help her give you real answers.</p></li>
+      <li><h3>Know the plan</h3><p>Leave with a clear sense of your options and what happens next.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="over">About</p>
+      <h2>Lee Taylor Mercado</h2>
+      <p style="margin-top:20px">Lee Mercado earned her law degree at the University of Florida Levin College of Law and was admitted to The Florida Bar in 1994. Her practice on Canal Street focuses on family law, with mediation as part of how she helps families reach agreement.</p>
+      <p>Clients describe her as constantly professional, a steady guide through intense divorces, and someone who listens, explains what to expect and works quickly.</p>
+    </div>
+    <dl class="facts">
+      <dt>Admitted</dt><dd>The Florida Bar, 1994</dd>
+      <dt>Law school</dt><dd>University of Florida, J.D.</dd>
+      <dt>Focus</dt><dd>Family law and mediation</dd>
+      <dt>Office</dt><dd>Downtown New Smyrna Beach</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="over">Reviews</p>
+    <h2>What her clients say</h2>
+    <div class="rv">
+      <figure><blockquote>"Lee was a constant professional and the best advocate for my interests."</blockquote><figcaption>Google review, divorce client</figcaption></figure>
+      <figure><blockquote>"She listened to what I wanted, let me know what to expect, and worked quickly and diligently."</blockquote><figcaption>Google review</figcaption></figure>
+      <figure><blockquote>"Personal wisdom and legal expertise beyond my expectations."</blockquote><figcaption>Google review</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <p class="over">Contact</p>
+      <h2>Talk with Lee Mercado</h2>
+      <p>Call to set up a time to meet, or send an email with a short description of your situation and the best way to reach you.</p>
+      <a class="btn" href="tel:+13862699799">Call 386-269-9799</a><a class="btn o" href="mailto:akaltmercado@yahoo.com">Send an email</a>
+    </div>
+    <div class="info">
+      <div><span>Phone</span><a href="tel:+13862699799">386-269-9799</a></div>
+      <div><span>Email</span><a href="mailto:akaltmercado@yahoo.com">akaltmercado@yahoo.com</a></div>
+      <div><span>Office</span>500 Canal St<br>New Smyrna Beach, FL 32168</div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Design preview, not the official website of The Law Office of Lee Mercado. This page is not legal advice.</div></footer>
+
+</body>
+</html>
