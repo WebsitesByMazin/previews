@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Trask Law · Mary Elizabeth Trask, Attorney · Punta Gorda, Florida</title>
+<meta name="description" content="Trask Law, the office of attorney Mary Elizabeth Trask in Turtle Crossing Plaza on Burnt Store Road, Punta Gorda, Florida. Call 941-916-4082.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#f5f0e7;
+  --sand2:#ebe3d4;
+  --slate:#1d3438;
+  --slate2:#2a4a4f;
+  --brass:#8a6a3b;
+  --ink:#22292a;
+  --muted:#5b6464;
+  --line:#d8cfbf;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.7 "Karla",system-ui,sans-serif}
+img{max-width:100%;display:block}
+a{color:var(--slate2)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15;color:var(--slate);margin:0}
+h2{font-size:clamp(1.9rem,3.6vw,2.5rem);margin-bottom:.6rem}
+h3{font-size:1.4rem;margin-bottom:.35rem}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9}
+.eyebrow{font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:700;margin:0 0 10px}
+
+/* header */
+header{background:var(--slate);color:#efe9dd}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.brand{color:#fff;text-decoration:none;font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-weight:600;letter-spacing:.04em;line-height:1.1}
+.brand small{display:block;font:500 .7rem/1.3 "Karla",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#c9bfa9}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:24px}
+nav a{color:#e6dfd0;text-decoration:none;font-size:.93rem}
+nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.tel{color:#fff;text-decoration:none;font-weight:700;border:1px solid #b79c6c;padding:10px 16px;border-radius:2px;white-space:nowrap}
+.tel:hover{background:#b79c6c;color:var(--slate)}
+
+/* hero */
+.hero{background:var(--slate);color:#efe9dd;padding:30px 0 0}
+.hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.hero-text{padding:40px 48px 56px 0}
+.hero h1{color:#fff;font-size:clamp(2.3rem,5vw,3.5rem);font-weight:500;margin-bottom:20px}
+.hero h1 i{color:#d8c29a}
+.hero p{color:#d6d9d4;max-width:30em;margin:0 0 28px;font-size:1.08rem}
+.hero .eyebrow{color:#cdb07c}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;background:#d8c29a;color:var(--slate);font-weight:700;text-decoration:none;padding:13px 20px;border-radius:2px}
+.btn:hover{background:#e8d6b3}
+.btn.alt{background:transparent;color:#fff;border:1px solid #87999b}
+.btn.alt:hover{border-color:#fff}
+.hero-img{min-height:380px;background:#33504f}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+
+/* services */
+section{padding:72px 0}
+.lead{max-width:38em;color:var(--muted);margin:0 0 36px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.svc article{padding:28px 26px 30px 0;border-right:1px solid var(--line)}
+.svc article+article{padding-left:26px}
+.svc article:last-child{border-right:0}
+.svc p{margin:0;color:#3b4444}
+.fine{margin-top:28px;font-size:.92rem;color:var(--muted);max-width:44em}
+
+/* steps */
+.steps{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps ol{list-style:none;margin:0;padding:0;counter-reset:s;max-width:760px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:72px 1fr;gap:10px;padding:22px 0;border-bottom:1px solid var(--line)}
+.steps li:last-child{border-bottom:0}
+.steps li::before{content:counter(s,upper-roman);font-family:"Cormorant Garamond",serif;font-size:2rem;color:var(--brass);line-height:1}
+.steps li p{margin:0;color:#3b4444}
+
+/* about */
+.about{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}
+.facts{background:var(--sand2);padding:26px 28px;border-left:3px solid var(--brass)}
+.facts h3{margin-bottom:12px}
+.facts dl{margin:0}
+.facts dt{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:14px}
+.facts dt:first-child{margin-top:0}
+.facts dd{margin:3px 0 0}
+
+/* reviews */
+.reviews{background:var(--slate2);color:#e9e4d8}
+.reviews h2{color:#fff}
+.rating{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:30px;color:#d6d9d4}
+.rating b{font-family:"Cormorant Garamond",serif;font-size:2.6rem;color:#fff;font-weight:500}
+.stars{color:#d8c29a;letter-spacing:3px}
+.rev{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.rev figure{margin:0;border-top:1px solid rgba(255,255,255,.25);padding-top:20px}
+.rev blockquote{margin:0 0 12px;font-family:"Cormorant Garamond",serif;font-size:1.45rem;line-height:1.4;color:#fff;font-style:italic}
+.rev figcaption{font-size:.88rem;color:#c3cbc8}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.big{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4.4vw,2.7rem);color:var(--slate);text-decoration:none;display:inline-block;margin:4px 0 6px}
+.mail{font-size:1.1rem}
+.addr{background:#fff;border:1px solid var(--line);padding:26px 28px}
+.addr p{margin:0 0 14px}
+.addr p:last-child{margin:0}
+.lbl{display:block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+
+.site-foot{padding:24px 0 92px;text-align:center;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+.mobile-call{display:none}
+
+@media (max-width:880px){
+  nav{display:none}
+  .hero{padding-top:6px}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-text{padding:30px 0 34px}
+  .hero-img{min-height:240px;margin:0 -24px}
+  .hero-img img{max-height:300px}
+  .svc{grid-template-columns:1fr}
+  .svc article,.svc article+article{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .about,.contact,.rev{grid-template-columns:1fr;gap:32px}
+  .steps li{grid-template-columns:52px 1fr}
+  section{padding:52px 0}
+  .mobile-call{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--slate);color:#fff;text-align:center;padding:15px;font-weight:700;text-decoration:none;z-index:6;border-top:2px solid #d8c29a}
+}
+@media (max-width:420px){
+  .brand{font-size:1.35rem}
+  .tel{padding:9px 11px;font-size:.88rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Trask Law<small>Punta Gorda, Florida</small></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">How I help</a></li>
+        <li><a href="#start">Getting started</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="tel" href="tel:+19419164082">941-916-4082</a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Mary Elizabeth Trask, Attorney at Law</p>
+      <h1>Steady legal guidance when life <i>takes a hard turn.</i></h1>
+      <p>A small law office on Burnt Store Road in Punta Gorda. Whether you've lost someone and don't know where to begin, or you simply need a clear answer about a legal problem, you'll sit down with an attorney who listens and tells you what to do next.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+19419164082">Call 941-916-4082</a>
+        <a class="btn alt" href="mailto:metesq@yahoo.com">Send an email</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1583347206137-72b551975260?auto=format&amp;fit=crop&amp;w=1400&amp;q=70" alt="A palm tree beside calm water at a waterfront dock on a sunny day" width="1400" height="1000">
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">How I help</p>
+    <h2>Practical help with matters that feel overwhelming</h2>
+    <p class="lead">Legal trouble rarely arrives at a convenient time. My job is to make the next step clear, take care of what needs taking care of, and keep you informed along the way.</p>
+    <div class="svc">
+      <article>
+        <h3>Guidance for families after a loss</h3>
+        <p>When a spouse or family member dies, the paperwork and decisions can pile up fast. I help you understand what has to be handled, in what order, and walk you through the financial and household matters that follow.</p>
+      </article>
+      <article>
+        <h3>Estate and financial matters</h3>
+        <p>Help sorting out a loved one's affairs and getting your own in order, so the people you care about aren't left guessing later.</p>
+      </article>
+      <article>
+        <h3>Direction on a legal issue</h3>
+        <p>Not sure whether you have a problem, or how to handle the one you have? Talk it through with me. You'll leave with an honest read of where you stand and practical options.</p>
+      </article>
+    </div>
+    <p class="fine">Not sure if your situation fits? Call and ask whether I can help.</p>
+  </div>
+</section>
+
+<section class="steps" id="start">
+  <div class="wrap">
+    <p class="eyebrow">Getting started</p>
+    <h2>Three simple steps</h2>
+    <ol>
+      <li><div><h3>Call or email</h3><p>Reach me at <a href="tel:+19419164082">941-916-4082</a> or <a href="mailto:metesq@yahoo.com">metesq@yahoo.com</a>. A few sentences about what's going on is plenty to begin.</p></div></li>
+      <li><div><h3>Sit down and talk it through</h3><p>We'll meet at the office in Turtle Crossing Plaza. Bring any papers, letters or documents you have; we'll sort through them together.</p></div></li>
+      <li><div><h3>Leave with a plan</h3><p>You'll know what needs to happen next, what I'll take care of, and what, if anything, you need to do.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>Mary Elizabeth Trask</h2>
+      <p>Mary Elizabeth Trask has been a member of The Florida Bar since 2005 and practices from her own office, Trask Law, in Punta Gorda. She earned her law degree at Loyola University New Orleans and is also admitted to practice in Massachusetts.</p>
+      <p>Her clients describe someone who is kind and genuinely helpful. One woman who came to her after the sudden death of her husband wrote that Mary showed her the way through every financial and household concern, and was a friend to her along the way. Others say simply that she gave them real direction on how to handle their issue.</p>
+    </div>
+    <aside class="facts">
+      <h3>At a glance</h3>
+      <dl>
+        <dt>Florida Bar</dt><dd>Admitted 2005, in good standing</dd>
+        <dt>Also admitted</dt><dd>Massachusetts</dd>
+        <dt>Law school</dt><dd>Loyola University New Orleans</dd>
+        <dt>Office</dt><dd>Turtle Crossing Plaza, Burnt Store Road, Punta Gorda</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>From clients</h2>
+    <div class="rating"><b>5.0</b><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>from 3 reviews on Google</span></div>
+    <div class="rev">
+      <figure>
+        <blockquote>&ldquo;VERY nice and actually gave me some direction on how to handle my issue.&rdquo;</blockquote>
+        <figcaption>Marley Caballero &middot; Google review</figcaption>
+      </figure>
+      <figure>
+        <blockquote>After the sudden death of her husband, Mary showed her the path to taking care of all her financial and household concerns, went above and beyond, and was a friend.</blockquote>
+        <figcaption>Summary of a Google review by Ali Bruno</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Let's talk about what's going on</h2>
+      <p>Call or email to tell me a little about your situation and set up a time to meet.</p>
+      <a class="big" href="tel:+19419164082">941-916-4082</a><br>
+      <a class="mail" href="mailto:metesq@yahoo.com">metesq@yahoo.com</a>
+    </div>
+    <div class="addr">
+      <p><span class="lbl">Office</span>Trask Law<br>16500 Burnt Store Rd, Suite A-104<br>Turtle Crossing Plaza<br>Punta Gorda, FL 33955</p>
+      <p><span class="lbl">Directions</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Trask%20Law%2C%2016500%20Burnt%20Store%20Rd%20Ste%20A-104%2C%20Punta%20Gorda%2C%20FL%2033955">Open in Google Maps</a></p>
+      <p><span class="lbl">Meetings</span>Please call or email to set up a time.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">Design preview, not the official website of Trask Law. This page is not legal advice.</div>
+</footer>
+<a class="mobile-call" href="tel:+19419164082">Call Trask Law: 941-916-4082</a>
+</body>
+</html>

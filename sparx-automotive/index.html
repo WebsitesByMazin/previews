@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sparx Automotive | Auto Repair on W Houston St, Sherman TX</title>
+<meta name="description" content="Oil changes, brakes, tires and general auto repair at 1504 W Houston St in Sherman, Texas. Call 903-816-8330.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--asphalt:#17181a;--steel:#26282c;--concrete:#e9e7e2;--line:#3a3d42;--yellow:#f5c400;--text:#1d1e20;--muted:#5d6066}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,Arial,sans-serif;color:var(--text);background:var(--concrete);line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1.02;margin:0 0 .5em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+/* top bar */
+.bar{background:var(--yellow);color:var(--asphalt);font-weight:600;font-size:15px}
+.bar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+header{background:var(--asphalt);color:#fff;position:sticky;top:0;z-index:10;border-bottom:3px solid var(--yellow)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:30px;text-transform:uppercase;text-decoration:none;letter-spacing:.02em}
+.logo span{color:var(--yellow)}
+nav{display:flex;gap:22px;font-weight:500}
+nav a{text-decoration:none;color:#d6d6d6}
+nav a:hover{color:var(--yellow)}
+.call{background:var(--yellow);color:var(--asphalt);font-weight:700;text-decoration:none;padding:12px 16px;border-radius:3px;white-space:nowrap}
+.call:hover{background:#ffd633}
+/* hero */
+.hero{position:relative;color:#fff;background:var(--asphalt)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.38}
+.hero .wrap{position:relative;padding-top:96px;padding-bottom:88px}
+.hero .kicker{display:inline-block;background:var(--yellow);color:var(--asphalt);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.08em;padding:4px 10px;margin-bottom:18px}
+.hero h1{font-size:clamp(46px,8vw,92px);font-weight:800;max-width:12ch}
+.hero p{font-size:20px;max-width:34em;color:#ececec;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 22px;font-weight:700;text-decoration:none;border-radius:3px;border:2px solid var(--yellow)}
+.btn.solid{background:var(--yellow);color:var(--asphalt)}
+.btn.ghost{color:#fff}
+.btn.ghost:hover{background:rgba(245,196,0,.15)}
+.stamp{margin-top:34px;font-size:15px;color:#cfcfcf}
+.stamp b{color:var(--yellow);font-size:18px}
+section{padding:72px 0}
+h2{font-size:clamp(36px,5vw,54px);font-weight:800}
+.lead{font-size:19px;color:var(--muted);max-width:40em;margin:0 0 36px}
+/* services: board list */
+.services{background:#fff}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));border-top:4px solid var(--asphalt)}
+.job{padding:26px 24px 26px 0;border-bottom:1px solid #d5d3cd;display:grid;grid-template-columns:54px 1fr;gap:4px 14px}
+.job .no{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:34px;color:var(--yellow);-webkit-text-stroke:1px var(--asphalt);line-height:1}
+.job h3{font-size:26px;margin:0}
+.job p{grid-column:2;margin:0;color:var(--muted)}
+/* steps */
+.steps{background:var(--steel);color:#fff}
+.steps .lead{color:#bdbfc3}
+.steps ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2px;background:var(--line)}
+.steps li{background:var(--steel);padding:28px 24px}
+.steps li b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:15px;letter-spacing:.12em;color:var(--yellow);text-transform:uppercase;margin-bottom:8px}
+.steps li h3{font-size:28px}
+.steps li p{margin:0;color:#d0d1d4}
+.steps a{color:var(--yellow)}
+/* about */
+.about .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.about img{border:6px solid #fff;box-shadow:0 2px 0 #c9c6bf;aspect-ratio:4/3;object-fit:cover;width:100%}
+.about p{margin:0 0 16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding:0;list-style:none}
+.tags li{border:2px solid var(--asphalt);padding:5px 10px;font-weight:600;font-size:15px}
+/* reviews */
+.reviews{background:#fff;border-top:1px solid #d5d3cd}
+.score{display:flex;align-items:baseline;gap:14px;margin-bottom:30px;flex-wrap:wrap}
+.score .big{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:64px;line-height:1}
+.stars{color:#c99a00;font-size:22px;letter-spacing:2px}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+blockquote{margin:0;background:var(--concrete);padding:22px 22px 18px;border-left:5px solid var(--yellow)}
+blockquote p{margin:0 0 12px;font-size:18px}
+blockquote cite{font-style:normal;font-size:14px;color:var(--muted);font-weight:600}
+/* contact */
+.contact{background:var(--asphalt);color:#fff}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact h2{color:#fff}
+.phone-big{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(40px,7vw,64px);color:var(--yellow);text-decoration:none;display:inline-block;margin:6px 0 18px}
+.contact address{font-style:normal;font-size:19px;margin-bottom:16px}
+.contact .maplink{color:var(--yellow);font-weight:600}
+table{border-collapse:collapse;width:100%;max-width:380px;font-size:18px}
+td{padding:10px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:600}
+footer{background:#0e0f10;color:#9a9da2;font-size:14px;text-align:center;padding:18px 20px}
+@media (max-width:860px){
+ nav{display:none}
+ .about .grid,.contact .grid{grid-template-columns:1fr}
+ .hero .wrap{padding-top:64px;padding-bottom:60px}
+ section{padding:56px 0}
+ .logo{font-size:25px}
+ .call{padding:11px 12px;font-size:15px}
+}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap"><span>1504 W Houston St, Sherman</span><span>Mon–Fri 8–6 · Sat 8–5</span></div></div>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#top">Spar<span>x</span> Automotive</a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#how">Getting started</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+  <a class="call" href="tel:+19038168330">Call 903-816-8330</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+ <img src="https://images.unsplash.com/photo-1730743676575-0438b5b54390?auto=format&fit=crop&w=1600&q=70" alt="Stack of tires in a repair shop">
+ <div class="wrap">
+  <span class="kicker">Auto repair · Sherman, Texas</span>
+  <h1>Honest work on the car you drive every day.</h1>
+  <p>Oil changes, brakes, tires and repairs on West Houston Street. We'll tell you what your car needs, and we won't push the work it doesn't.</p>
+  <div class="btns">
+   <a class="btn solid" href="tel:+19038168330">Call the shop</a>
+   <a class="btn ghost" href="#services">See what we do</a>
+  </div>
+  <p class="stamp"><b>4.9</b> stars from 750 Google reviews</p>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="wrap">
+  <h2>What we work on</h2>
+  <p class="lead">Cars, trucks and the whole family's fleet. If it's on this list, bring it by.</p>
+  <div class="board">
+   <div class="job"><span class="no">01</span><h3>Oil changes</h3><p>Quick, regular oil service so the engine stays happy between bigger visits.</p></div>
+   <div class="job"><span class="no">02</span><h3>Brakes</h3><p>Brake system work, from noises and soft pedals to pads and parts.</p></div>
+   <div class="job"><span class="no">03</span><h3>Tires</h3><p>Flat repairs and tire changes, so you feel safe on the road again.</p></div>
+   <div class="job"><span class="no">04</span><h3>Fluids &amp; coolant</h3><p>Coolant flushes and fluid checks to keep things running cool in a Texas summer.</p></div>
+   <div class="job"><span class="no">05</span><h3>Full system checks</h3><p>A look over the whole vehicle so you know where it stands.</p></div>
+   <div class="job"><span class="no">06</span><h3>General repair</h3><p>Trucks, sedans, SUVs. Tell us what it's doing and we'll track it down.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="steps" id="how">
+ <div class="wrap">
+  <h2>Getting started</h2>
+  <p class="lead">No forms, no apps. Just a phone call.</p>
+  <ol>
+   <li><b>Step 1</b><h3>Give us a call</h3><p>Tell us what's going on at <a href="tel:+19038168330">903-816-8330</a> and we'll find a time to look at it.</p></li>
+   <li><b>Step 2</b><h3>Bring it in</h3><p>Drop it at 1504 W Houston St and we'll take a look.</p></li>
+   <li><b>Step 3</b><h3>Hear it straight</h3><p>We explain what it needs, what can wait, and what it'll cost, with no pressure.</p></li>
+   <li><b>Step 4</b><h3>Back on the road</h3><p>We get the work done and give you a call when it's ready.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap grid">
+  <div>
+   <h2>A neighborhood shop in Sherman</h2>
+   <p>Sparx Automotive is a working garage on West Houston Street. People come back because the prices are fair and nobody tries to sell them a repair they don't need.</p>
+   <p>A lot of our customers found us the same way: a daughter tells her parents, a neighbor tells a coworker, and pretty soon we're working on every car in the family. We'd like to keep earning that.</p>
+   <ul class="tags" aria-label="What customers mention most">
+    <li>Fair pricing</li><li>Oil changes</li><li>Kind staff</li><li>Tire repair</li>
+   </ul>
+  </div>
+  <img src="https://images.unsplash.com/photo-1650501662347-284973714a68?auto=format&fit=crop&w=1200&q=70" alt="Two wrenches resting on a metal workbench" loading="lazy">
+ </div>
+</section>
+
+<section class="reviews" id="reviews">
+ <div class="wrap">
+  <h2>What customers say</h2>
+  <div class="score"><span class="big">4.9</span><span class="stars" aria-hidden="true">★★★★★</span><span>from 750 reviews on Google</span></div>
+  <div class="quotes">
+   <blockquote><p>“Great service, great prices, great people.”</p><cite>Google review</cite></blockquote>
+   <blockquote><p>“Beau goes above and beyond.”</p><cite>Brianna Kennedy · Google review</cite></blockquote>
+   <blockquote><p>“They are extremely helpful and work on all the cars in my family.”</p><cite>Google review</cite></blockquote>
+   <blockquote><p>“Very fair with pricing, and even gave me a free inspection.”</p><cite>Google review</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap grid">
+  <div>
+   <h2>Call or come by</h2>
+   <a class="phone-big" href="tel:+19038168330">903-816-8330</a>
+   <address>1504 W Houston St<br>Sherman, TX 75092</address>
+   <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Sparx%20Automotive%2C%201504%20W%20Houston%20St%2C%20Sherman%2C%20TX%2075092">Get directions on Google Maps</a>
+  </div>
+  <div>
+   <h3 style="font-size:30px">Shop hours</h3>
+   <table>
+    <tr><td>Monday – Friday</td><td>8 am – 6 pm</td></tr>
+    <tr><td>Saturday</td><td>8 am – 5 pm</td></tr>
+    <tr><td>Sunday</td><td>Closed</td></tr>
+   </table>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>Design preview, not the official website of Sparx Automotive.</footer>
+</body>
+</html>
