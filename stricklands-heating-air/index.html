@@ -28,14 +28,14 @@ nav a:hover{color:#fff}
 .call{display:inline-block;background:var(--sun);color:#1b1b14;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:999px;white-space:nowrap}
 .call:hover{background:#ecb355}
 .hero{background:var(--deep);color:#fff;padding:70px 0 90px;overflow:hidden}
-.hgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
 .eyebrow{color:var(--sun);font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:.82rem;margin:0 0 16px}
 .hero h1{font-size:clamp(2.4rem,6vw,4.4rem);text-transform:uppercase}
 .hero h1 em{font-style:normal;color:var(--sun)}
 .hero p{color:#cfe2e0;font-size:1.13rem;max-width:33em}
 .hero .row{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:24px}
 .hero .ghost{color:#fff;text-decoration:underline;text-underline-offset:4px}
-.photo{position:relative}
+.photo{position:relative;min-width:0;max-width:440px;justify-self:end;width:100%}
 .photo:before{content:"";position:absolute;right:-22px;top:26px;width:70%;height:100%;background:var(--sun);border-radius:14px}
 .photo img{position:relative;border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%}
 .facts{background:var(--ice);border-bottom:1px solid var(--ice2)}
@@ -125,7 +125,7 @@ footer{background:#0d282d;color:#9fbab6;text-align:center;font-size:.85rem;paddi
    </div>
   </div>
   <div class="photo">
-   <img src="https://images.unsplash.com/photo-1545259741-2ea3ebf61fa3?auto=format&fit=crop&w=1000&q=70" alt="A round wall thermostat showing a cool indoor temperature" width="1000" height="1250">
+   <img src="https://images.unsplash.com/photo-1545259741-2ea3ebf61fa3?auto=format&fit=crop&w=1000&q=70" alt="A round wall thermostat with a blue display" width="1000" height="1250">
   </div>
  </div>
 </section>
