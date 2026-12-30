@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Marshall Lube &amp; Auto Center · Oil Changes &amp; Texas Inspections in Marshall, TX</title>
+<meta name="description" content="Family-owned quick lube in Marshall, Texas. Oil changes, tire rotations, tire checks and Texas state inspections at 1016 E End Blvd N.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f6f1;--white:#fff;--ink:#1f2427;--steel:#4a545a;--line:#d9d8cf;--lane:#f4c20d;--green:#1d5a43;--green-d:#15432f;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Source Sans 3",system-ui,sans-serif}
+img{max-width:100%;display:block}
+a{color:var(--green)}
+h1,h2,h3{font-family:"Saira Condensed",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0 0 .4em;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(2rem,4.4vw,2.8rem)}
+h3{font-size:1.45rem;font-weight:600}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:9}
+
+/* header */
+header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:5;border-bottom:5px solid var(--lane)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.brand{color:#fff;text-decoration:none;font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:1.45rem;text-transform:uppercase;line-height:1}
+.brand small{display:block;font-weight:600;font-size:.72rem;letter-spacing:.18em;color:var(--lane)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:22px}
+nav a{color:#e9ebec;text-decoration:none;font-weight:600}
+nav a:hover{color:var(--lane)}
+.call{background:var(--lane);color:var(--ink);text-decoration:none;font-weight:700;padding:10px 16px;border-radius:4px;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+.call:hover{background:#ffd43b}
+
+/* hero */
+.hero{background:var(--white);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:56px;padding-bottom:56px}
+.kicker{display:inline-block;background:var(--green);color:#fff;font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:3px;margin-bottom:16px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.3rem)}
+.hero p.lead{font-size:1.18rem;color:var(--steel);max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:4px;font-weight:700;text-decoration:none}
+.btn-g{background:var(--green);color:#fff}.btn-g:hover{background:var(--green-d)}
+.btn-o{border:2px solid var(--ink);color:var(--ink)}.btn-o:hover{background:var(--ink);color:#fff}
+.shot{position:relative}
+.shot img{border-radius:6px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hours-card{position:absolute;left:-18px;bottom:-22px;background:var(--ink);color:#fff;padding:16px 20px;border-radius:4px;border-left:6px solid var(--lane);font-size:.95rem;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.hours-card b{font-family:"Saira Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--lane);display:block;font-size:1.05rem}
+
+/* lane divider */
+.lane{height:14px;background:repeating-linear-gradient(90deg,var(--lane) 0 60px,transparent 60px 100px);opacity:.9}
+
+section{padding:68px 0}
+
+/* services */
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.svc-head p{margin:0;color:var(--steel);max-width:30em}
+.board{background:var(--white);border:1px solid var(--line);border-radius:6px}
+.board li{display:grid;grid-template-columns:64px 1fr;gap:6px 18px;padding:22px 24px;border-top:1px solid var(--line)}
+.board li:first-child{border-top:0}
+.board ol{list-style:none;margin:0;padding:0}
+.num{font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:2rem;color:var(--green);line-height:1}
+.board h3{margin:0 0 4px}
+.board p{margin:0;color:var(--steel)}
+
+/* steps */
+.steps{background:var(--ink);color:#fff}
+.steps h2{color:#fff}
+.steps ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.steps li{padding:22px 22px 6px;border-left:4px solid var(--lane)}
+.steps li span{font-family:"Saira Condensed",sans-serif;font-weight:800;color:var(--lane);font-size:1.05rem;letter-spacing:.1em}
+.steps li h3{color:#fff;margin:6px 0}
+.steps li p{color:#cfd4d6;margin:0}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.facts{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:24px 26px;align-self:start}
+.facts h3{margin-top:0}
+.facts ul{margin:0;padding-left:1.1em}
+.facts li{margin:.35em 0}
+
+/* reviews */
+.reviews{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.score{font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:1.3rem;color:var(--steel);margin:-6px 0 26px;text-transform:uppercase;letter-spacing:.04em}
+.score em{font-style:normal;color:var(--ink);font-size:1.9rem}
+.stars{color:#b88a00;letter-spacing:2px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+blockquote{margin:0;padding:20px 22px;background:var(--bg);border-radius:4px;border-top:4px solid var(--green)}
+blockquote p{margin:0 0 10px}
+cite{font-style:normal;font-weight:700;font-size:.92rem;color:var(--steel)}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.big-phone{font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:clamp(2.3rem,6vw,3.4rem);color:var(--ink);text-decoration:none;display:inline-block;border-bottom:5px solid var(--lane);line-height:1.1}
+.hours{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--line)}
+.hours th,.hours td{padding:12px 16px;border-top:1px solid var(--line);text-align:left}
+.hours th{font-weight:600}
+.hours caption{text-align:left;font-family:"Saira Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.4rem;padding-bottom:8px}
+
+footer{background:var(--ink);color:#aab2b6;font-size:.85rem;padding:22px 0;text-align:center}
+
+@media (max-width:900px){
+ nav{display:none}
+ .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr}
+ .hero .wrap{padding-top:36px;gap:40px}
+ .hours-card{left:12px}
+ .steps ol{grid-template-columns:1fr 1fr;gap:18px 0}
+ .quotes{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+ body{font-size:16px}
+ .brand{font-size:1.15rem}
+ .call{padding:8px 12px;font-size:.95rem}
+ .steps ol{grid-template-columns:1fr}
+ .board li{grid-template-columns:44px 1fr;padding:18px}
+ section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top">Marshall Lube<small>&amp; Auto Center</small></a>
+  <nav aria-label="Main"><ul>
+   <li><a href="#services">Services</a></li>
+   <li><a href="#how">How it works</a></li>
+   <li><a href="#about">About</a></li>
+   <li><a href="#reviews">Reviews</a></li>
+   <li><a href="#contact">Hours &amp; directions</a></li>
+  </ul></nav>
+  <a class="call" href="tel:+19039349797">Call 903-934-9797</a>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+ <div class="wrap">
+  <div>
+   <span class="kicker">Family-owned in Marshall, TX</span>
+   <h1>Oil changes and state inspections, quick and friendly</h1>
+   <p class="lead">A small quick-lube shop on East End Boulevard at Lowe's. Bring in the car, the truck or the whole family fleet for an oil change, a tire rotation or your Texas inspection, and get back to your day.</p>
+   <div class="btns">
+    <a class="btn btn-g" href="tel:+19039349797">Call the shop</a>
+    <a class="btn btn-o" href="#contact">Hours &amp; directions</a>
+   </div>
+  </div>
+  <div class="shot">
+   <img src="https://images.unsplash.com/photo-1585824856765-0cab8940a879?auto=format&amp;fit=crop&amp;w=1600&amp;q=70" alt="Close-up of a car tire and alloy wheel" width="800" height="600">
+   <div class="hours-card"><b>Hours</b>Mon&ndash;Fri 8&ndash;5:30 &middot; Sat 8&ndash;12</div>
+  </div>
+ </div>
+</section>
+
+<div class="lane" aria-hidden="true"></div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="svc-head">
+   <h2>What we do</h2>
+   <p>The everyday upkeep that keeps a vehicle on the road. No guesswork, no runaround.</p>
+  </div>
+  <div class="board">
+   <ol>
+    <li><span class="num">01</span><div><h3>Oil changes</h3><p>Fast, careful oil service while you wait. Plenty of local families bring every vehicle they own.</p></div></li>
+    <li><span class="num">02</span><div><h3>Texas state inspections</h3><p>Get your inspection done in town, alongside your oil change or on its own.</p></div></li>
+    <li><span class="num">03</span><div><h3>Tire rotation</h3><p>Rotate your tires with your oil change so they wear evenly.</p></div></li>
+    <li><span class="num">04</span><div><h3>Tire checks</h3><p>We look your tires over. If one is low we'll check all four, and we've caught screws other shops missed.</p></div></li>
+    <li><span class="num">05</span><div><h3>Help when you're passing through</h3><p>Car acting up on a road trip through Marshall? Give us a call and we'll do what we can to help.</p></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="steps" id="how">
+ <div class="wrap">
+  <h2>How it works</h2>
+  <ol>
+   <li><span>STEP 1</span><h3>Call or come by</h3><p>We're open weekdays and Saturday mornings. Call ahead if you have a question.</p></li>
+   <li><span>STEP 2</span><h3>Tell us what you need</h3><p>Oil change, inspection, a tire that keeps going low. Just tell the front desk.</p></li>
+   <li><span>STEP 3</span><h3>Sit tight</h3><p>Customers say you never have to leave your vehicle. Or wait in our clean lobby.</p></li>
+   <li><span>STEP 4</span><h3>Back on the road</h3><p>We'll tell you honestly what we found, then you're on your way.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap">
+  <div>
+   <h2>A family shop with a friendly front desk</h2>
+   <p>Marshall Lube &amp; Auto Center is family-owned and run by a husband and wife. Customers talk about the greeting at the front desk, the friendly crew in the bays and the clean lobby as much as the service.</p>
+   <p>We keep it simple: do the work well, be honest about what we see, and don't keep you waiting longer than we have to. That's why so many Marshall families bring all their vehicles here for oil changes and inspections.</p>
+  </div>
+  <div class="facts">
+   <h3>Good to know</h3>
+   <ul>
+    <li>At Lowe's Home Improvement, 1016 E End Blvd N</li>
+    <li>Wheelchair-accessible entrance, parking and restroom</li>
+    <li>Credit, debit and tap-to-pay accepted</li>
+    <li>Closed Sundays</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="reviews" id="reviews">
+ <div class="wrap">
+  <h2>What customers say</h2>
+  <p class="score"><em>4.5</em> <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> from 132 Google reviews</p>
+  <div class="quotes">
+   <blockquote><p>&ldquo;The service was fast and professional. They found a screw in my tire that a different tire shop missed twice.&rdquo;</p><cite>Karen Nenninger &middot; Google review</cite></blockquote>
+   <blockquote><p>&ldquo;I bring all my vehicles here! The guys are fast and friendly! &hellip; The inside lobby is always neat and clean.&rdquo;</p><cite>Samantha Menchue &middot; Google review</cite></blockquote>
+   <blockquote><p>&ldquo;The husband and wife owners were great. &hellip; What I really appreciated how very honest they were.&rdquo;</p><cite>Pat Aikins &middot; Google review</cite></blockquote>
+   <blockquote><p>&ldquo;We really appreciated their kindness and for going above and beyond to help us!&rdquo;</p><cite>Google review</cite></blockquote>
+   <blockquote><p>&ldquo;Always fast and friendly. They even noticed my tire was low and checked all four.&rdquo;</p><cite>Julie Squyres &middot; Google review</cite></blockquote>
+   <blockquote><p>&ldquo;Quick, fast, and accurate service. &hellip; Definitely recommend.&rdquo;</p><cite>Lindsey Johnson &middot; Google review</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Stop by or give us a call</h2>
+   <p><a class="big-phone" href="tel:+19039349797">903-934-9797</a></p>
+   <p><strong>Marshall Lube &amp; Auto Center</strong><br>1016 E End Blvd N<br>Marshall, TX 75670<br>At Lowe's Home Improvement</p>
+   <div class="btns">
+    <a class="btn btn-g" href="tel:+19039349797">Call now</a>
+    <a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=Marshall+Lube+%26+Auto+Center%2C+1016+E+End+Blvd+N%2C+Marshall%2C+TX+75670" target="_blank" rel="noopener">Get directions</a>
+   </div>
+  </div>
+  <table class="hours">
+   <caption>Shop hours</caption>
+   <tbody>
+    <tr><th scope="row">Monday &ndash; Friday</th><td>8:00 AM &ndash; 5:30 PM</td></tr>
+    <tr><th scope="row">Saturday</th><td>8:00 AM &ndash; 12:00 PM</td></tr>
+    <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+   </tbody>
+  </table>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">Design preview, not the official website of Marshall Lube &amp; Auto Center.</div></footer>
+</body>
+</html>
